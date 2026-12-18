@@ -1,0 +1,76 @@
+{
+  "videoId": "bd69bc5a-9b23-4c28-9f13-6c00784094b1",
+  "createdAt": "2026-12-18T08:58:47.769Z",
+  "clips": [
+    {
+      "title": "Dynamic UI Demo: No Text Needed",
+      "startTime": 27,
+      "endTime": 48.399998,
+      "duration": 21.399997999999997,
+      "hook": "Which is our experiment for Dynamic UI on canvas without text prompt.",
+      "description": "Introduces the system’s core idea: using image analysis to generate dynamic UI elements without typing prompts, showing object detection and property suggestions.",
+      "reason": "Sets the stage for the entire demo, highlighting the innovation and ease of use.",
+      "score": 8,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "From Couch to Chair in Seconds",
+      "startTime": 117.819405,
+      "endTime": 144.2794,
+      "duration": 26.459995000000006,
+      "hook": "So if I open this photo, the image analysis for this couch will be different.",
+      "description": "Shows how the tool can transform furniture by editing properties like couch length, dragging sides, and previewing changes before final application.",
+      "reason": "Demonstrates a tangible, real‑world use case that viewers can relate to and inspires creative product design.",
+      "score": 9,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Puppet‑Warp Body Posing",
+      "startTime": 169.1994,
+      "endTime": 198.87881,
+      "duration": 29.67940999999999,
+      "hook": "And then we create control points Almost like a light version of Puppet Warp.",
+      "description": "Illustrates body pose editing by selecting arms position, creating control points, and previewing adjustments, akin to a simplified puppet warp.",
+      "reason": "Shows the tool’s versatility for fine‑tuning human figures, appealing to artists and marketers alike.",
+      "score": 8,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Multi‑Object Edit: Beer, Burger, Head",
+      "startTime": 263.29883,
+      "endTime": 307.4982,
+      "duration": 44.19936999999999,
+      "hook": "by performing multiple changes at the same time.",
+      "description": "Demonstrates simultaneous edits on multiple objects—beer volume, burger size, head orientation—highlighting the system’s ability to handle complex scenes.",
+      "reason": "Highlights the power and efficiency of the tool in handling multi‑object scenarios, a key selling point for advanced users.",
+      "score": 9,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Custom Gym Ad: Muscle & Foam Boost",
+      "startTime": 319.51822,
+      "endTime": 346.3782,
+      "duration": 26.859980000000007,
+      "hook": "I want more muscles on my pictures.",
+      "description": "Shows detailed editing of a person’s muscles, foam on beer, and expression to create a compelling gym advertisement.",
+      "reason": "Provides a concrete marketing example, showcasing fine‑grained control and creative possibilities.",
+      "score": 8,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    }
+  ]
+}

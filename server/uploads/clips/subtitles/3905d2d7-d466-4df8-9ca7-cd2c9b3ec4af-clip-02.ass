@@ -1,0 +1,55 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Highlight,Arial,48,&H0000D7FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,1,3,2,2,140,140,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.26,Highlight,,0,0,0,,{\kf4}Let's {\kf10}say {\kf12}I
+Dialogue: 0,0:00:00.26,0:00:00.60,Highlight,,0,0,0,,{\kf12}want {\kf12}to {\kf10}do
+Dialogue: 0,0:00:00.60,0:00:01.28,Highlight,,0,0,0,,{\kf30}something {\kf24}like {\kf14}a
+Dialogue: 0,0:00:01.28,0:00:03.84,Highlight,,0,0,0,,{\kf38}diamond {\kf196}shape. {\kf62}And
+Dialogue: 0,0:00:03.84,0:00:04.48,Highlight,,0,0,0,,{\kf14}you {\kf14}know {\kf36}it
+Dialogue: 0,0:00:04.48,0:00:05.12,Highlight,,0,0,0,,{\kf30}will {\kf10}be {\kf24}hard
+Dialogue: 0,0:00:05.12,0:00:05.71,Highlight,,0,0,0,,{\kf18}to {\kf12}do {\kf30}this
+Dialogue: 0,0:00:05.71,0:00:06.51,Highlight,,0,0,0,,{\kf36}with {\kf20}this {\kf24}level
+Dialogue: 0,0:00:06.51,0:00:07.87,Highlight,,0,0,0,,{\kf18}of {\kf40}detail {\kf78}with
+Dialogue: 0,0:00:07.87,0:00:09.34,Highlight,,0,0,0,,{\kf34}text {\kf58}prompt. {\kf64}So
+Dialogue: 0,0:00:09.34,0:00:09.84,Highlight,,0,0,0,,{\kf20}when {\kf12}I {\kf18}click
+Dialogue: 0,0:00:09.84,0:00:11.20,Highlight,,0,0,0,,{\kf56}apply, {\kf44}we {\kf36}send
+Dialogue: 0,0:00:11.20,0:00:11.60,Highlight,,0,0,0,,{\kf24}all {\kf16}that
+Dialogue: 0,0:00:11.60,0:00:12.46,Highlight,,0,0,0,,{\kf44}information {\kf30}to {\kf12}the
+Dialogue: 0,0:00:12.46,0:00:14.28,Highlight,,0,0,0,,{\kf34}image {\kf80}models. {\kf4}And
+Dialogue: 0,0:00:14.28,0:00:14.85,Highlight,,0,0,0,,{\kf12}you {\kf30}know, {\kf16}image
+Dialogue: 0,0:00:14.85,0:00:15.60,Highlight,,0,0,0,,{\kf32}generation {\kf28}takes {\kf14}a
+Dialogue: 0,0:00:15.60,0:00:16.60,Highlight,,0,0,0,,{\kf16}little {\kf40}while, {\kf44}so
+Dialogue: 0,0:00:16.60,0:00:17.26,Highlight,,0,0,0,,{\kf30}I {\kf20}will {\kf16}wait
+Dialogue: 0,0:00:17.26,0:00:17.82,Highlight,,0,0,0,,{\kf18}for {\kf18}this {\kf20}first
+Dialogue: 0,0:00:17.82,0:00:18.56,Highlight,,0,0,0,,{\kf64}one, {\kf28}then {\kf10}but
+Dialogue: 0,0:00:18.68,0:00:19.50,Highlight,,0,0,0,,{\kf34}later {\kf34}we {\kf14}will
+Dialogue: 0,0:00:19.50,0:00:20.35,Highlight,,0,0,0,,{\kf32}fast {\kf24}forward {\kf30}just
+Dialogue: 0,0:00:20.35,0:00:21.06,Highlight,,0,0,0,,{\kf26}for {\kf18}the {\kf26}sake
+Dialogue: 0,0:00:21.06,0:00:22.50,Highlight,,0,0,0,,{\kf20}of {\kf74}time. {\kf64}And,
+Dialogue: 0,0:00:22.50,0:00:24.48,Highlight,,0,0,0,,{\kf106}oops, {\kf14}of {\kf78}course.
+Dialogue: 0,0:00:24.21,0:00:25.56,Highlight,,0,0,0,,{\kf60}So, {\kf14}my {\kf60}demo,
+Dialogue: 0,0:00:25.56,0:00:26.50,Highlight,,0,0,0,,{\kf36}guys. {\kf54}Yeah, {\kf10}the
+Dialogue: 0,0:00:26.50,0:00:27.04,Highlight,,0,0,0,,{\kf14}last {\kf18}one {\kf22}has
+Dialogue: 0,0:00:27.04,0:00:27.67,Highlight,,0,0,0,,{\kf14}to {\kf2}all {\kf6}right.
+Dialogue: 0,0:00:28.33,0:00:30.27,Highlight,,0,0,0,,{\kf60}So {\kf120}again, {\kf14}we
+Dialogue: 0,0:00:30.27,0:00:31.01,Highlight,,0,0,0,,{\kf42}go {\kf16}to {\kf16}the
+Dialogue: 0,0:00:31.01,0:00:32.01,Highlight,,0,0,0,,{\kf44}shape, {\kf44}and {\kf12}I
+Dialogue: 0,0:00:32.01,0:00:33.49,Highlight,,0,0,0,,{\kf16}do {\kf22}my {\kf110}diamond.
+Dialogue: 0,0:00:33.75,0:00:34.69,Highlight,,0,0,0,,{\kf24}Sorry {\kf18}about {\kf52}that.
+Dialogue: 0,0:00:34.95,0:00:36.89,Highlight,,0,0,0,,{\kf40}You're {\kf2}okay. {\kf72}Here,
+Dialogue: 0,0:00:36.89,0:00:37.67,Highlight,,0,0,0,,{\kf18}and {\kf14}we {\kf46}apply.
+Dialogue: 0,0:00:38.73,0:00:39.63,Highlight,,0,0,0,,{\kf30}And {\kf38}now {\kf22}I
+Dialogue: 0,0:00:39.63,0:00:40.01,Highlight,,0,0,0,,{\kf14}think {\kf10}I {\kf14}need
+Dialogue: 0,0:00:40.01,0:00:40.87,Highlight,,0,0,0,,{\kf12}to {\kf24}fast {\kf50}forward,
+Dialogue: 0,0:00:40.87,0:00:42.21,Highlight,,0,0,0,,{\kf28}right? {\kf66}Yeah, {\kf26}there
+Dialogue: 0,0:00:42.21,0:00:42.85,Highlight,,0,0,0,,{\kf14}it {\kf50}is.

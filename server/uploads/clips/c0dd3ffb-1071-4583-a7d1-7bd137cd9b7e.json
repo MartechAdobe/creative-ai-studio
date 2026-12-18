@@ -1,0 +1,96 @@
+{
+  "videoId": "c0dd3ffb-1071-4583-a7d1-7bd137cd9b7e",
+  "createdAt": "2026-12-18T09:31:02.481Z",
+  "clips": [
+    {
+      "title": "Hook: Describe What You Want",
+      "startTime": 0,
+      "endTime": 27,
+      "duration": 27,
+      "hook": "Have you ever tried to describe exactly what you want?",
+      "description": "Presenter Celso Gomes introduces the session, setting the stage for a demo of dynamic UI without text prompts.",
+      "reason": "Starts with a relatable question that immediately engages viewers and introduces the speaker.",
+      "score": 8,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts",
+        "TikTok"
+      ]
+    },
+    {
+      "title": "Image Analysis & Property Suggestions",
+      "startTime": 27,
+      "endTime": 60,
+      "duration": 33,
+      "hook": "If I open a photo, we have two image analysis.",
+      "description": "Celso explains how the tool detects objects and provides property suggestions for dynamic UI, eliminating the need for text prompts.",
+      "reason": "Shows the core technology in a concise, educational way that viewers can immediately grasp.",
+      "score": 9,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts",
+        "TikTok"
+      ]
+    },
+    {
+      "title": "Create a Diamond Shape Without Text",
+      "startTime": 60,
+      "endTime": 97.65941,
+      "duration": 37.659409999999994,
+      "hook": "So you don't have to type text anymore.",
+      "description": "Demonstrates dragging control points to form a diamond shape, waiting for image generation, and fast‑forwarding to show the result.",
+      "reason": "Highlights the ease of use and visual workflow, making the tech feel approachable.",
+      "score": 9,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts",
+        "TikTok"
+      ]
+    },
+    {
+      "title": "Dynamic UI on Furniture",
+      "startTime": 117.819405,
+      "endTime": 140.2794,
+      "duration": 22.459995000000006,
+      "hook": "So if I open this photo, the image analysis for this couch will be different.",
+      "description": "Shows how the tool adapts to a couch image, allowing the user to adjust length and preview changes in real time.",
+      "reason": "Provides a tangible product‑design example that resonates with designers and creators.",
+      "score": 8,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts",
+        "TikTok"
+      ]
+    },
+    {
+      "title": "Body Posing with Control Points",
+      "startTime": 169.0394,
+      "endTime": 190.87881,
+      "duration": 21.839409999999987,
+      "hook": "I can go to the person, select Arms Position.",
+      "description": "Illustrates tweaking a person’s pose using control points, akin to a light version of Puppet Warp.",
+      "reason": "Shows creative editing possibilities that can inspire artists and content creators.",
+      "score": 8,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts",
+        "TikTok"
+      ]
+    },
+    {
+      "title": "Simultaneous Multi‑Object Editing",
+      "startTime": 263.29883,
+      "endTime": 307.4982,
+      "duration": 44.19936999999999,
+      "hook": "By performing multiple changes at the same time.",
+      "description": "Demonstrates editing beer volume, burger size, head orientation, and expression all in one go, then applying the changes.",
+      "reason": "Showcases advanced capabilities and the wow factor of the tool, encouraging viewers to try complex edits.",
+      "score": 9,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts",
+        "TikTok"
+      ]
+    }
+  ]
+}

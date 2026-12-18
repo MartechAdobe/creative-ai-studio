@@ -1,0 +1,51 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Highlight,Arial,48,&H0000D7FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,1,3,2,2,140,140,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.07,0:00:00.87,Highlight,,0,0,0,,{\kf14}Can {\kf16}you {\kf50}imagine
+Dialogue: 0,0:00:00.87,0:00:01.69,Highlight,,0,0,0,,{\kf26}this {\kf18}for {\kf38}product
+Dialogue: 0,0:00:01.69,0:00:02.97,Highlight,,0,0,0,,{\kf38}design? {\kf28}I'm {\kf18}telling
+Dialogue: 0,0:00:02.97,0:00:04.19,Highlight,,0,0,0,,{\kf44}you, {\kf40}again, {\kf38}that
+Dialogue: 0,0:00:04.19,0:00:04.93,Highlight,,0,0,0,,{\kf24}full {\kf50}control,
+Dialogue: 0,0:00:05.07,0:00:05.65,Highlight,,0,0,0,,{\kf30}that's {\kf14}been {\kf14}the
+Dialogue: 0,0:00:05.65,0:00:06.11,Highlight,,0,0,0,,{\kf22}theme {\kf24}throughout
+Dialogue: 0,0:00:06.11,0:00:07.51,Highlight,,0,0,0,,{\kf22}the {\kf20}night. {\kf84}Wow.
+Dialogue: 0,0:00:07.89,0:00:08.35,Highlight,,0,0,0,,{\kf12}But {\kf18}this {\kf16}is
+Dialogue: 0,0:00:08.35,0:00:09.09,Highlight,,0,0,0,,{\kf38}not {\kf20}just {\kf16}for
+Dialogue: 0,0:00:09.09,0:00:10.49,Highlight,,0,0,0,,{\kf62}shapes. {\kf14}So {\kf34}if
+Dialogue: 0,0:00:10.49,0:00:11.05,Highlight,,0,0,0,,{\kf8}I {\kf26}open {\kf22}this
+Dialogue: 0,0:00:11.05,0:00:12.23,Highlight,,0,0,0,,{\kf42}photo, {\kf48}the {\kf28}image
+Dialogue: 0,0:00:12.23,0:00:13.29,Highlight,,0,0,0,,{\kf38}analysis {\kf36}for {\kf32}this
+Dialogue: 0,0:00:13.29,0:00:13.85,Highlight,,0,0,0,,{\kf26}couch {\kf20}will {\kf10}be
+Dialogue: 0,0:00:13.85,0:00:14.85,Highlight,,0,0,0,,{\kf38}different. {\kf14}And {\kf10}we
+Dialogue: 0,0:00:14.85,0:00:15.55,Highlight,,0,0,0,,{\kf34}provide {\kf36}different
+Dialogue: 0,0:00:15.55,0:00:16.45,Highlight,,0,0,0,,{\kf52}properties. {\kf22}So
+Dialogue: 0,0:00:16.45,0:00:17.37,Highlight,,0,0,0,,{\kf56}let's {\kf14}say {\kf22}that
+Dialogue: 0,0:00:17.37,0:00:18.51,Highlight,,0,0,0,,{\kf20}I {\kf48}select {\kf46}couch
+Dialogue: 0,0:00:18.51,0:00:20.65,Highlight,,0,0,0,,{\kf84}length, {\kf76}which {\kf54}gives
+Dialogue: 0,0:00:20.65,0:00:21.47,Highlight,,0,0,0,,{\kf18}me {\kf28}this {\kf36}dynamic
+Dialogue: 0,0:00:21.47,0:00:22.17,Highlight,,0,0,0,,{\kf32}UI. {\kf16}And {\kf14}now
+Dialogue: 0,0:00:22.17,0:00:22.89,Highlight,,0,0,0,,{\kf28}I {\kf16}can {\kf28}actually
+Dialogue: 0,0:00:22.89,0:00:23.85,Highlight,,0,0,0,,{\kf52}drag {\kf34}one {\kf10}of
+Dialogue: 0,0:00:23.85,0:00:25.31,Highlight,,0,0,0,,{\kf14}the {\kf38}sides. {\kf84}Oh,
+Dialogue: 0,0:00:25.31,0:00:27.11,Highlight,,0,0,0,,{\kf50}man! {\kf14}And {\kf12}we
+Dialogue: 0,0:00:27.11,0:00:27.79,Highlight,,0,0,0,,{\kf14}have {\kf14}a {\kf40}simulation
+Dialogue: 0,0:00:27.79,0:00:28.85,Highlight,,0,0,0,,{\kf54}of {\kf16}the {\kf36}real-time
+Dialogue: 0,0:00:28.85,0:00:29.53,Highlight,,0,0,0,,{\kf36}editing. {\kf18}It's {\kf10}not
+Dialogue: 0,0:00:29.53,0:00:30.25,Highlight,,0,0,0,,{\kf58}perfect, {\kf14}right?
+Dialogue: 0,0:00:30.67,0:00:31.21,Highlight,,0,0,0,,{\kf24}It's {\kf10}just {\kf20}a
+Dialogue: 0,0:00:31.21,0:00:32.51,Highlight,,0,0,0,,{\kf30}preview. {\kf16}And {\kf16}then
+Dialogue: 0,0:00:32.51,0:00:33.15,Highlight,,0,0,0,,{\kf28}when {\kf10}I {\kf26}click
+Dialogue: 0,0:00:33.15,0:00:34.63,Highlight,,0,0,0,,{\kf34}Apply, {\kf88}we {\kf26}send
+Dialogue: 0,0:00:34.63,0:00:35.07,Highlight,,0,0,0,,{\kf16}that {\kf28}information
+Dialogue: 0,0:00:35.07,0:00:35.89,Highlight,,0,0,0,,{\kf44}again {\kf26}to {\kf12}the
+Dialogue: 0,0:00:35.89,0:00:36.51,Highlight,,0,0,0,,{\kf16}image {\kf46}models.

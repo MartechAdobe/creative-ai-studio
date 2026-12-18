@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Highlight,Arial,48,&H0000D7FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,1,3,2,2,140,140,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.86,Highlight,,0,0,0,,{\kf4}level. {\kf6}by
+Dialogue: 0,0:00:00.86,0:00:01.70,Highlight,,0,0,0,,{\kf46}performing {\kf38}multiple
+Dialogue: 0,0:00:01.70,0:00:03.00,Highlight,,0,0,0,,{\kf100}changes {\kf20}at {\kf10}the
+Dialogue: 0,0:00:03.00,0:00:03.94,Highlight,,0,0,0,,{\kf16}same {\kf44}time. {\kf36}So
+Dialogue: 0,0:00:03.94,0:00:04.20,Highlight,,0,0,0,,{\kf4}I {\kf12}have {\kf10}a
+Dialogue: 0,0:00:04.20,0:00:04.70,Highlight,,0,0,0,,{\kf20}photo {\kf14}of {\kf16}my
+Dialogue: 0,0:00:04.70,0:00:05.76,Highlight,,0,0,0,,{\kf30}cousin {\kf44}here, {\kf32}he's
+Dialogue: 0,0:00:05.76,0:00:06.68,Highlight,,0,0,0,,{\kf24}not {\kf38}happy {\kf30}with
+Dialogue: 0,0:00:06.68,0:00:08.00,Highlight,,0,0,0,,{\kf20}his {\kf66}order, {\kf46}so
+Dialogue: 0,0:00:08.00,0:00:08.78,Highlight,,0,0,0,,{\kf54}let's {\kf10}see {\kf14}if
+Dialogue: 0,0:00:08.78,0:00:09.26,Highlight,,0,0,0,,{\kf8}we {\kf14}can {\kf26}help
+Dialogue: 0,0:00:09.26,0:00:10.04,Highlight,,0,0,0,,{\kf30}him. {\kf64}I {\kf14}can
+Dialogue: 0,0:00:10.04,0:00:10.46,Highlight,,0,0,0,,{\kf12}go {\kf16}to {\kf14}the
+Dialogue: 0,0:00:10.46,0:00:11.56,Highlight,,0,0,0,,{\kf14}beer {\kf56}and {\kf40}select
+Dialogue: 0,0:00:11.50,0:00:13.08,Highlight,,0,0,0,,{\kf44}beer {\kf50}volume. {\kf16}And
+Dialogue: 0,0:00:13.08,0:00:13.64,Highlight,,0,0,0,,{\kf10}we {\kf16}can {\kf30}see
+Dialogue: 0,0:00:13.64,0:00:14.72,Highlight,,0,0,0,,{\kf44}where {\kf40}the {\kf24}beer
+Dialogue: 0,0:00:14.72,0:00:15.80,Highlight,,0,0,0,,{\kf40}is {\kf56}and {\kf12}then
+Dialogue: 0,0:00:15.80,0:00:16.36,Highlight,,0,0,0,,{\kf20}just {\kf26}move {\kf10}it
+Dialogue: 0,0:00:16.36,0:00:17.92,Highlight,,0,0,0,,{\kf26}up. {\kf22}For {\kf28}the
+Dialogue: 0,0:00:17.92,0:00:19.06,Highlight,,0,0,0,,{\kf80}burger, {\kf16}just {\kf18}like
+Dialogue: 0,0:00:19.06,0:00:19.98,Highlight,,0,0,0,,{\kf14}the {\kf48}couch, {\kf30}I
+Dialogue: 0,0:00:19.98,0:00:20.56,Highlight,,0,0,0,,{\kf14}can {\kf24}change {\kf20}the
+Dialogue: 0,0:00:20.56,0:00:21.44,Highlight,,0,0,0,,{\kf36}size {\kf40}of {\kf12}the
+Dialogue: 0,0:00:21.44,0:00:23.10,Highlight,,0,0,0,,{\kf86}object. {\kf18}And {\kf34}here,
+Dialogue: 0,0:00:23.10,0:00:24.08,Highlight,,0,0,0,,{\kf30}a {\kf12}new {\kf56}feature,
+Dialogue: 0,0:00:24.08,0:00:24.94,Highlight,,0,0,0,,{\kf28}head {\kf58}orientation.
+Dialogue: 0,0:00:25.56,0:00:26.08,Highlight,,0,0,0,,{\kf16}We {\kf10}can {\kf26}create
+Dialogue: 0,0:00:26.08,0:00:26.86,Highlight,,0,0,0,,{\kf16}a {\kf24}3D {\kf38}mesh
+Dialogue: 0,0:00:26.86,0:00:27.66,Highlight,,0,0,0,,{\kf38}of {\kf14}the {\kf28}head.
+Dialogue: 0,0:00:28.12,0:00:28.68,Highlight,,0,0,0,,{\kf16}And {\kf14}then {\kf26}I
+Dialogue: 0,0:00:28.68,0:00:30.02,Highlight,,0,0,0,,{\kf18}can {\kf32}just {\kf84}rotate
+Dialogue: 0,0:00:30.02,0:00:32.80,Highlight,,0,0,0,,{\kf54}around. {\kf24}Whoa! {\kf24}Looks
+Dialogue: 0,0:00:32.80,0:00:33.52,Highlight,,0,0,0,,{\kf18}a {\kf4}little {\kf50}funky.
+Dialogue: 0,0:00:34.50,0:00:35.06,Highlight,,0,0,0,,{\kf18}And {\kf26}again, {\kf12}this
+Dialogue: 0,0:00:35.06,0:00:35.50,Highlight,,0,0,0,,{\kf8}is {\kf10}a {\kf26}preview.
+Dialogue: 0,0:00:35.50,0:00:36.12,Highlight,,0,0,0,,{\kf22}It's {\kf12}not {\kf28}pixel
+Dialogue: 0,0:00:36.12,0:00:37.24,Highlight,,0,0,0,,{\kf40}perfect. {\kf6}But {\kf16}then
+Dialogue: 0,0:00:37.24,0:00:38.00,Highlight,,0,0,0,,{\kf24}when {\kf10}I {\kf42}apply,
+Dialogue: 0,0:00:38.00,0:00:39.88,Highlight,,0,0,0,,{\kf38}I'm {\kf110}sending {\kf40}all
+Dialogue: 0,0:00:39.88,0:00:40.38,Highlight,,0,0,0,,{\kf28}those {\kf22}three
+Dialogue: 0,0:00:40.38,0:00:41.72,Highlight,,0,0,0,,{\kf84}instructions {\kf32}to {\kf18}the
+Dialogue: 0,0:00:41.72,0:00:42.84,Highlight,,0,0,0,,{\kf26}image {\kf52}model, {\kf34}and
+Dialogue: 0,0:00:42.84,0:00:43.60,Highlight,,0,0,0,,{\kf26}we {\kf20}get {\kf30}the
+Dialogue: 0,0:00:43.60,0:00:44.19,Highlight,,0,0,0,,{\kf18}right {\kf50}Oh, {\kf42}result.

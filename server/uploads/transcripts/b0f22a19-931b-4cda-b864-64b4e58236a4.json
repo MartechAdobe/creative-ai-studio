@@ -1,0 +1,7784 @@
+{
+  "videoId": "b0f22a19-931b-4cda-b864-64b4e58236a4",
+  "createdAt": "2026-12-15T16:22:07.817Z",
+  "text": " Have you ever tried to describe exactly what you want? Sneak number 10 skips that part. Let's give it up for our final presenter Celso Gomes with Project Hands On! Yeah! Let's give it up! Final! Let's go Celso! Thanks so much Kelsey, Terry, you guys so much energy and I'm so glad to be here closing the Max Sneaks with Project Hands On which is our experiment for Dynamic UI on canvas without text prompt. So how does this work? If I open a photo, we have two image analysis. First, we detect objects like you see here. And then for each object, we give property suggestions that make sense for Dynamic UI. For example, for the bottom, we have shape. If I click here, we run image analysis that positions the dynamic UI on the object. So you don't have to type text anymore. You can come here and just drag the control points. Let's say I want to do something like a diamond shape. And you know it will be hard to do this with this level of detail with text prompt. So when I click apply, we send all that information to the image models. And you know, image generation takes a little while, so I will wait for this first one, but then later we will fast forward just for the sake of time. And oops of course So my demo guys Yeah the last one has to all right So again we go to the shape and I do my diamond Sorry about that. You're okay. Here, and we apply. And now I think I need to fast forward, right? Yeah, there it is. Can you imagine this for product design? I'm telling you, again, that full control, that's been the theme throughout the night. Wow. But this is not just for shapes. So if I open this photo, the image analysis for this couch will be different. And we provide different properties. So let's say that I select couch length, which gives me this dynamic UI. And now I can actually drag one of the sides. Oh, man! And we have a simulation of the real-time editing. It's not perfect, right? It's just a preview. And then when I click Apply, we send that information again to the image models. and the result is pixel perfect. What? Kelsey, I design furniture. Yeah. And usually trying to change a sofa to a chair takes a room full of people and agreements and all this stuff. But to be able to do it with a... Imagine. Time to make a new furniture collection. Just to drag it into a chair. It's crazy. This is also great for body posing. So let's say I have this image. It's almost perfect. But to do small tweaks, I can go to the person, select Arms Position, and then we create control points Almost like a light version of Puppet Warp What And it fun It like those paper dolls right that people play with And then also this side, let's change a little bit. Again, it's not perfect, but it's just a preview that we send all the information to the image models, and the result follows. What? That control is insane. Can you give me more muscles? I want more muscles on my pictures. Okay, you got it. So for this one, I'm doing an advertisement for a gym. This is the second time you've done that. I know. You got it. Then they want to change his muscles. So I click on the person and select biceps size. Yeah, that's the first thing I thought of. So here we have two different dynamic QI. They want something different here, okay? The one side will be small, the other one will be bigger. When we click Apply, we're sending those different instructions for the image model. And there you go. You know, it's crazy. I thought about it, and he had it up next. This is crazy. I swear, I didn't know anything about this. This is nuts. I want more muscles in all my photos. Nice. So, the last one. Let's take this to the next level. by performing multiple changes at the same time. So I have a photo of my cousin here he not happy with his order so let see if we can help him I can go to the beer and select beer volume And we can see where the beer is and then just move it up For the burger just like the couch I can change the size of the object And here, a new feature, head orientation. We can create a 3D mesh of the head. And then I can just rotate around. Whoa! Looks a little funky. And again, this is a preview. It's not pixel perfect. But then when I apply, I'm sending all those three instructions to the image model, and we get the right result. Oh, my goodness. What? But Projects hands-on can go deeper, right? So let's see if we can help him a little more. I can go to the beer again and say, now I want the foam of the beer to be more foam. I can go to the burger and find where the cheese is on the burger and then smear something around And then after all that he'll probably be happy so I can go to expression And again we create control points and then I can just move up to show that he'll be smiling and then apply And after a little while there you go Foam! Oh my goodness! So all this bad thing made me very hungry, so I'm ready for the Max McBash. I hope everybody's ready to. I want that burger too, man. I want that burger. Yeah. Oh, that's incredible.",
+  "language": "English",
+  "duration": 367.75765273400003,
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0,
+      "end": 9,
+      "text": " Have you ever tried to describe exactly what you want? Sneak number 10 skips that part.",
+      "tokens": [
+        50365,
+        3560,
+        291,
+        1562,
+        3031,
+        281,
+        6786,
+        2293,
+        437,
+        291,
+        528,
+        30,
+        41336,
+        514,
+        1230,
+        1266,
+        1110,
+        2600,
+        300,
+        644,
+        13,
+        50815
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.24248655,
+      "compression_ratio": 1.5318182,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 9,
+      "end": 14,
+      "text": " Let's give it up for our final presenter Celso Gomes with Project Hands On!",
+      "tokens": [
+        50815,
+        961,
+        311,
+        976,
+        309,
+        493,
+        337,
+        527,
+        2572,
+        35594,
+        19967,
+        539,
+        460,
+        18168,
+        365,
+        9849,
+        21369,
+        1282,
+        0,
+        51065
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.24248655,
+      "compression_ratio": 1.5318182,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 14,
+      "end": 17,
+      "text": " Yeah! Let's give it up! Final!",
+      "tokens": [
+        51065,
+        865,
+        0,
+        961,
+        311,
+        976,
+        309,
+        493,
+        0,
+        13443,
+        0,
+        51215
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.24248655,
+      "compression_ratio": 1.5318182,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 17,
+      "end": 18,
+      "text": " Let's go Celso!",
+      "tokens": [
+        51215,
+        961,
+        311,
+        352,
+        19967,
+        539,
+        0,
+        51265
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.24248655,
+      "compression_ratio": 1.5318182,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 18,
+      "end": 27,
+      "text": " Thanks so much Kelsey, Terry, you guys so much energy and I'm so glad to be here closing the Max Sneaks with Project Hands On",
+      "tokens": [
+        51265,
+        2561,
+        370,
+        709,
+        44714,
+        11,
+        21983,
+        11,
+        291,
+        1074,
+        370,
+        709,
+        2281,
+        293,
+        286,
+        478,
+        370,
+        5404,
+        281,
+        312,
+        510,
+        10377,
+        264,
+        7402,
+        41336,
+        5461,
+        365,
+        9849,
+        21369,
+        1282,
+        51715
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.24248655,
+      "compression_ratio": 1.5318182,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 5,
+      "seek": 2700,
+      "start": 27,
+      "end": 32.44,
+      "text": " which is our experiment for Dynamic UI on canvas without text prompt.",
+      "tokens": [
+        50365,
+        597,
+        307,
+        527,
+        5120,
+        337,
+        45440,
+        15682,
+        322,
+        16267,
+        1553,
+        2487,
+        12391,
+        13,
+        50637
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.23026715,
+      "compression_ratio": 1.5,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 6,
+      "seek": 2700,
+      "start": 32.92,
+      "end": 33.96,
+      "text": " So how does this work?",
+      "tokens": [
+        50661,
+        407,
+        577,
+        775,
+        341,
+        589,
+        30,
+        50713
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.23026715,
+      "compression_ratio": 1.5,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 7,
+      "seek": 2700,
+      "start": 34.36,
+      "end": 38.04,
+      "text": " If I open a photo, we have two image analysis.",
+      "tokens": [
+        50733,
+        759,
+        286,
+        1269,
+        257,
+        5052,
+        11,
+        321,
+        362,
+        732,
+        3256,
+        5215,
+        13,
+        50917
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.23026715,
+      "compression_ratio": 1.5,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 8,
+      "seek": 2700,
+      "start": 38.579998,
+      "end": 42.239998,
+      "text": " First, we detect objects like you see here.",
+      "tokens": [
+        50944,
+        2386,
+        11,
+        321,
+        5531,
+        6565,
+        411,
+        291,
+        536,
+        510,
+        13,
+        51127
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.23026715,
+      "compression_ratio": 1.5,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 9,
+      "seek": 2700,
+      "start": 42.239998,
+      "end": 48.399998,
+      "text": " And then for each object, we give property suggestions that make sense for Dynamic UI.",
+      "tokens": [
+        51127,
+        400,
+        550,
+        337,
+        1184,
+        2657,
+        11,
+        321,
+        976,
+        4707,
+        13396,
+        300,
+        652,
+        2020,
+        337,
+        45440,
+        15682,
+        13,
+        51435
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.23026715,
+      "compression_ratio": 1.5,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 10,
+      "seek": 2700,
+      "start": 48.899998,
+      "end": 51.079998,
+      "text": " For example, for the bottom, we have shape.",
+      "tokens": [
+        51460,
+        1171,
+        1365,
+        11,
+        337,
+        264,
+        2767,
+        11,
+        321,
+        362,
+        3909,
+        13,
+        51569
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.23026715,
+      "compression_ratio": 1.5,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 11,
+      "seek": 5108,
+      "start": 51.079998,
+      "end": 58.78,
+      "text": " If I click here, we run image analysis that positions the dynamic UI on the object.",
+      "tokens": [
+        50365,
+        759,
+        286,
+        2052,
+        510,
+        11,
+        321,
+        1190,
+        3256,
+        5215,
+        300,
+        8432,
+        264,
+        8546,
+        15682,
+        322,
+        264,
+        2657,
+        13,
+        50750
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.15868306,
+      "compression_ratio": 1.5582329,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 12,
+      "seek": 5108,
+      "start": 58.78,
+      "end": 60.76,
+      "text": " So you don't have to type text anymore.",
+      "tokens": [
+        50750,
+        407,
+        291,
+        500,
+        380,
+        362,
+        281,
+        2010,
+        2487,
+        3602,
+        13,
+        50849
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.15868306,
+      "compression_ratio": 1.5582329,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 13,
+      "seek": 5108,
+      "start": 60.76,
+      "end": 64.439995,
+      "text": " You can come here and just drag the control points.",
+      "tokens": [
+        50849,
+        509,
+        393,
+        808,
+        510,
+        293,
+        445,
+        5286,
+        264,
+        1969,
+        2793,
+        13,
+        51033
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.15868306,
+      "compression_ratio": 1.5582329,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 14,
+      "seek": 5108,
+      "start": 64.439995,
+      "end": 68.159996,
+      "text": " Let's say I want to do something like a diamond shape.",
+      "tokens": [
+        51033,
+        961,
+        311,
+        584,
+        286,
+        528,
+        281,
+        360,
+        746,
+        411,
+        257,
+        16059,
+        3909,
+        13,
+        51219
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.15868306,
+      "compression_ratio": 1.5582329,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 15,
+      "seek": 5108,
+      "start": 68.159996,
+      "end": 73.64,
+      "text": " And you know it will be hard to do this with this level of detail with text prompt.",
+      "tokens": [
+        51219,
+        400,
+        291,
+        458,
+        309,
+        486,
+        312,
+        1152,
+        281,
+        360,
+        341,
+        365,
+        341,
+        1496,
+        295,
+        2607,
+        365,
+        2487,
+        12391,
+        13,
+        51493
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.15868306,
+      "compression_ratio": 1.5582329,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 16,
+      "seek": 5108,
+      "start": 73.64,
+      "end": 78.68,
+      "text": " So when I click apply, we send all that information to the image models.",
+      "tokens": [
+        51493,
+        407,
+        562,
+        286,
+        2052,
+        3079,
+        11,
+        321,
+        2845,
+        439,
+        300,
+        1589,
+        281,
+        264,
+        3256,
+        5245,
+        13,
+        51745
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.15868306,
+      "compression_ratio": 1.5582329,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 17,
+      "seek": 7868,
+      "start": 78.68,
+      "end": 83,
+      "text": " And you know, image generation takes a little while, so I will wait for this first one, but",
+      "tokens": [
+        50365,
+        400,
+        291,
+        458,
+        11,
+        3256,
+        5125,
+        2516,
+        257,
+        707,
+        1339,
+        11,
+        370,
+        286,
+        486,
+        1699,
+        337,
+        341,
+        700,
+        472,
+        11,
+        457,
+        50581
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.44071782,
+      "compression_ratio": 1.4684211,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 18,
+      "seek": 7868,
+      "start": 83,
+      "end": 86.54,
+      "text": " then later we will fast forward just for the sake of time.",
+      "tokens": [
+        50581,
+        550,
+        1780,
+        321,
+        486,
+        2370,
+        2128,
+        445,
+        337,
+        264,
+        9717,
+        295,
+        565,
+        13,
+        50758
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.44071782,
+      "compression_ratio": 1.4684211,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 19,
+      "seek": 86,
+      "start": 86.54,
+      "end": 97.65941,
+      "text": " And oops of course So my demo guys Yeah the last one has to all right So again we go to the shape and I do my diamond",
+      "tokens": [
+        50758,
+        400,
+        11,
+        34166,
+        11,
+        295,
+        1164,
+        13,
+        50871,
+        50871,
+        407,
+        11,
+        452,
+        10723,
+        11,
+        1074,
+        13,
+        50971,
+        50971,
+        865,
+        11,
+        264,
+        1036,
+        472,
+        575,
+        13,
+        50595,
+        50605,
+        663,
+        311,
+        439,
+        558,
+        13,
+        50627,
+        50661,
+        407,
+        797,
+        11,
+        321,
+        352,
+        281,
+        264,
+        3909,
+        11,
+        293,
+        286,
+        360,
+        452,
+        16059,
+        13,
+        50901
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3538548,
+      "compression_ratio": 1.5826446,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 20,
+      "seek": 86,
+      "start": 98.139404,
+      "end": 99.219406,
+      "text": " Sorry about that.",
+      "tokens": [
+        50925,
+        4919,
+        466,
+        300,
+        13,
+        50979
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3538548,
+      "compression_ratio": 1.5826446,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 21,
+      "seek": 86,
+      "start": 99.4194,
+      "end": 99.9194,
+      "text": " You're okay.",
+      "tokens": [
+        50989,
+        509,
+        434,
+        1392,
+        13,
+        51014
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3538548,
+      "compression_ratio": 1.5826446,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 22,
+      "seek": 86,
+      "start": 100.57941,
+      "end": 102.4194,
+      "text": " Here, and we apply.",
+      "tokens": [
+        51047,
+        1692,
+        11,
+        293,
+        321,
+        3079,
+        13,
+        51139
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3538548,
+      "compression_ratio": 1.5826446,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 23,
+      "seek": 86,
+      "start": 103.15941,
+      "end": 105.499405,
+      "text": " And now I think I need to fast forward, right?",
+      "tokens": [
+        51176,
+        400,
+        586,
+        286,
+        519,
+        286,
+        643,
+        281,
+        2370,
+        2128,
+        11,
+        558,
+        30,
+        51293
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3538548,
+      "compression_ratio": 1.5826446,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 24,
+      "seek": 86,
+      "start": 105.65941,
+      "end": 107.37941,
+      "text": " Yeah, there it is.",
+      "tokens": [
+        51301,
+        865,
+        11,
+        456,
+        309,
+        307,
+        13,
+        51387
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3538548,
+      "compression_ratio": 1.5826446,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 25,
+      "seek": 86,
+      "start": 107.75941,
+      "end": 110.07941,
+      "text": " Can you imagine this for product design?",
+      "tokens": [
+        51406,
+        1664,
+        291,
+        3811,
+        341,
+        337,
+        1674,
+        1715,
+        30,
+        51522
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3538548,
+      "compression_ratio": 1.5826446,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 26,
+      "seek": 86,
+      "start": 110.319405,
+      "end": 112.719406,
+      "text": " I'm telling you, again, that full control,",
+      "tokens": [
+        51534,
+        286,
+        478,
+        3585,
+        291,
+        11,
+        797,
+        11,
+        300,
+        1577,
+        1969,
+        11,
+        51654
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3538548,
+      "compression_ratio": 1.5826446,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 27,
+      "seek": 86,
+      "start": 112.87941,
+      "end": 114.359406,
+      "text": " that's been the theme throughout the night.",
+      "tokens": [
+        51662,
+        300,
+        311,
+        668,
+        264,
+        6314,
+        3710,
+        264,
+        1818,
+        13,
+        51736
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3538548,
+      "compression_ratio": 1.5826446,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 28,
+      "seek": 86,
+      "start": 114.499405,
+      "end": 114.859406,
+      "text": " Wow.",
+      "tokens": [
+        51743,
+        3153,
+        13,
+        51761
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.3538548,
+      "compression_ratio": 1.5826446,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 29,
+      "seek": 2878,
+      "start": 114.859406,
+      "end": 117.29941,
+      "text": " But this is not just for shapes.",
+      "tokens": [
+        50365,
+        583,
+        341,
+        307,
+        406,
+        445,
+        337,
+        10854,
+        13,
+        50487
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.26639977,
+      "compression_ratio": 1.6330935,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 30,
+      "seek": 2878,
+      "start": 117.819405,
+      "end": 121.999405,
+      "text": " So if I open this photo, the image analysis for this couch will be different.",
+      "tokens": [
+        50513,
+        407,
+        498,
+        286,
+        1269,
+        341,
+        5052,
+        11,
+        264,
+        3256,
+        5215,
+        337,
+        341,
+        16511,
+        486,
+        312,
+        819,
+        13,
+        50722
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.26639977,
+      "compression_ratio": 1.6330935,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 31,
+      "seek": 2878,
+      "start": 122.37941,
+      "end": 123.83941,
+      "text": " And we provide different properties.",
+      "tokens": [
+        50741,
+        400,
+        321,
+        2893,
+        819,
+        7221,
+        13,
+        50814
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.26639977,
+      "compression_ratio": 1.6330935,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 32,
+      "seek": 2878,
+      "start": 124.0594,
+      "end": 129.4794,
+      "text": " So let's say that I select couch length, which gives me this dynamic UI.",
+      "tokens": [
+        50825,
+        407,
+        718,
+        311,
+        584,
+        300,
+        286,
+        3048,
+        16511,
+        4641,
+        11,
+        597,
+        2709,
+        385,
+        341,
+        8546,
+        15682,
+        13,
+        51096
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.26639977,
+      "compression_ratio": 1.6330935,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 33,
+      "seek": 2878,
+      "start": 129.65941,
+      "end": 132.1394,
+      "text": " And now I can actually drag one of the sides.",
+      "tokens": [
+        51105,
+        400,
+        586,
+        286,
+        393,
+        767,
+        5286,
+        472,
+        295,
+        264,
+        4881,
+        13,
+        51229
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.26639977,
+      "compression_ratio": 1.6330935,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 34,
+      "seek": 2878,
+      "start": 132.29941,
+      "end": 133.5794,
+      "text": " Oh, man!",
+      "tokens": [
+        51237,
+        876,
+        11,
+        587,
+        0,
+        51301
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.26639977,
+      "compression_ratio": 1.6330935,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 35,
+      "seek": 2878,
+      "start": 134.5794,
+      "end": 136.9994,
+      "text": " And we have a simulation of the real-time editing.",
+      "tokens": [
+        51351,
+        400,
+        321,
+        362,
+        257,
+        16575,
+        295,
+        264,
+        957,
+        12,
+        3766,
+        10000,
+        13,
+        51472
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.26639977,
+      "compression_ratio": 1.6330935,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 36,
+      "seek": 2878,
+      "start": 137.0594,
+      "end": 138.0794,
+      "text": " It's not perfect, right?",
+      "tokens": [
+        51475,
+        467,
+        311,
+        406,
+        2176,
+        11,
+        558,
+        30,
+        51526
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.26639977,
+      "compression_ratio": 1.6330935,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 37,
+      "seek": 2878,
+      "start": 138.39941,
+      "end": 139.3394,
+      "text": " It's just a preview.",
+      "tokens": [
+        51542,
+        467,
+        311,
+        445,
+        257,
+        14281,
+        13,
+        51589
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.26639977,
+      "compression_ratio": 1.6330935,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 38,
+      "seek": 2878,
+      "start": 139.59941,
+      "end": 144.2794,
+      "text": " And then when I click Apply, we send that information again to the image models.",
+      "tokens": [
+        51602,
+        400,
+        550,
+        562,
+        286,
+        2052,
+        25264,
+        11,
+        321,
+        2845,
+        300,
+        1589,
+        797,
+        281,
+        264,
+        3256,
+        5245,
+        13,
+        51836
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.26639977,
+      "compression_ratio": 1.6330935,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 39,
+      "seek": 5820,
+      "start": 144.2794,
+      "end": 146.15941,
+      "text": " and the result is pixel perfect.",
+      "tokens": [
+        50365,
+        293,
+        264,
+        1874,
+        307,
+        19261,
+        2176,
+        13,
+        50459
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25868747,
+      "compression_ratio": 1.5746269,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 40,
+      "seek": 5820,
+      "start": 146.37941,
+      "end": 146.7594,
+      "text": " What?",
+      "tokens": [
+        50470,
+        708,
+        30,
+        50489
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25868747,
+      "compression_ratio": 1.5746269,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 41,
+      "seek": 5820,
+      "start": 148.7594,
+      "end": 150.59941,
+      "text": " Kelsey, I design furniture.",
+      "tokens": [
+        50589,
+        44714,
+        11,
+        286,
+        1715,
+        15671,
+        13,
+        50681
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25868747,
+      "compression_ratio": 1.5746269,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 42,
+      "seek": 5820,
+      "start": 150.87941,
+      "end": 151.17941,
+      "text": " Yeah.",
+      "tokens": [
+        50695,
+        865,
+        13,
+        50710
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25868747,
+      "compression_ratio": 1.5746269,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 43,
+      "seek": 5820,
+      "start": 151.2794,
+      "end": 153.89941,
+      "text": " And usually trying to change a sofa to a chair",
+      "tokens": [
+        50715,
+        400,
+        2673,
+        1382,
+        281,
+        1319,
+        257,
+        28668,
+        281,
+        257,
+        6090,
+        50846
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25868747,
+      "compression_ratio": 1.5746269,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 44,
+      "seek": 5820,
+      "start": 153.89941,
+      "end": 156.9394,
+      "text": " takes a room full of people and agreements and all this stuff.",
+      "tokens": [
+        50846,
+        2516,
+        257,
+        1808,
+        1577,
+        295,
+        561,
+        293,
+        21422,
+        293,
+        439,
+        341,
+        1507,
+        13,
+        50998
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25868747,
+      "compression_ratio": 1.5746269,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 45,
+      "seek": 5820,
+      "start": 157.29941,
+      "end": 159.3194,
+      "text": " But to be able to do it with a...",
+      "tokens": [
+        51016,
+        583,
+        281,
+        312,
+        1075,
+        281,
+        360,
+        309,
+        365,
+        257,
+        485,
+        51117
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25868747,
+      "compression_ratio": 1.5746269,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 46,
+      "seek": 5820,
+      "start": 159.3194,
+      "end": 159.9194,
+      "text": " Imagine.",
+      "tokens": [
+        51117,
+        11739,
+        13,
+        51147
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25868747,
+      "compression_ratio": 1.5746269,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 47,
+      "seek": 5820,
+      "start": 160.6394,
+      "end": 162.23941,
+      "text": " Time to make a new furniture collection.",
+      "tokens": [
+        51183,
+        6161,
+        281,
+        652,
+        257,
+        777,
+        15671,
+        5765,
+        13,
+        51263
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25868747,
+      "compression_ratio": 1.5746269,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 48,
+      "seek": 5820,
+      "start": 162.55942,
+      "end": 164.73941,
+      "text": " Just to drag it into a chair.",
+      "tokens": [
+        51279,
+        1449,
+        281,
+        5286,
+        309,
+        666,
+        257,
+        6090,
+        13,
+        51388
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25868747,
+      "compression_ratio": 1.5746269,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 49,
+      "seek": 5820,
+      "start": 164.9994,
+      "end": 165.73941,
+      "text": " It's crazy.",
+      "tokens": [
+        51401,
+        467,
+        311,
+        3219,
+        13,
+        51438
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25868747,
+      "compression_ratio": 1.5746269,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 50,
+      "seek": 5820,
+      "start": 166.15941,
+      "end": 168.4794,
+      "text": " This is also great for body posing.",
+      "tokens": [
+        51459,
+        639,
+        307,
+        611,
+        869,
+        337,
+        1772,
+        40378,
+        13,
+        51575
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25868747,
+      "compression_ratio": 1.5746269,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 51,
+      "seek": 5820,
+      "start": 169.0394,
+      "end": 170.87941,
+      "text": " So let's say I have this image.",
+      "tokens": [
+        51603,
+        407,
+        718,
+        311,
+        584,
+        286,
+        362,
+        341,
+        3256,
+        13,
+        51695
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25868747,
+      "compression_ratio": 1.5746269,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 52,
+      "seek": 5820,
+      "start": 171.1994,
+      "end": 172.2594,
+      "text": " It's almost perfect.",
+      "tokens": [
+        51711,
+        467,
+        311,
+        1920,
+        2176,
+        13,
+        51764
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25868747,
+      "compression_ratio": 1.5746269,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 53,
+      "seek": 5820,
+      "start": 172.2594,
+      "end": 174.17941,
+      "text": " But to do small tweaks,",
+      "tokens": [
+        51764,
+        583,
+        281,
+        360,
+        1359,
+        46664,
+        11,
+        51860
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25868747,
+      "compression_ratio": 1.5746269,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 54,
+      "seek": 8820,
+      "start": 174.2794,
+      "end": 177.4794,
+      "text": " I can go to the person, select Arms Position,",
+      "tokens": [
+        50365,
+        286,
+        393,
+        352,
+        281,
+        264,
+        954,
+        11,
+        3048,
+        42561,
+        29780,
+        11,
+        50525
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2801928,
+      "compression_ratio": 1.3421053,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 55,
+      "seek": 178,
+      "start": 177.4794,
+      "end": 188.87881,
+      "text": " and then we create control points Almost like a light version of Puppet Warp What And it fun It like those paper dolls right that people play with",
+      "tokens": [
+        50525,
+        293,
+        550,
+        321,
+        1884,
+        1969,
+        2793,
+        13,
+        50640,
+        50640,
+        12627,
+        411,
+        257,
+        1442,
+        3037,
+        295,
+        430,
+        10504,
+        302,
+        3630,
+        79,
+        13,
+        50795,
+        50795,
+        708,
+        30,
+        50900,
+        50900,
+        400,
+        309,
+        311,
+        1019,
+        13,
+        50715,
+        50715,
+        467,
+        311,
+        411,
+        729,
+        3035,
+        29134,
+        11,
+        558,
+        11,
+        300,
+        561,
+        862,
+        365,
+        13,
+        50865
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.22323789,
+      "compression_ratio": 1.575,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 56,
+      "seek": 178,
+      "start": 188.87881,
+      "end": 191.87881,
+      "text": " And then also this side, let's change a little bit.",
+      "tokens": [
+        50865,
+        400,
+        550,
+        611,
+        341,
+        1252,
+        11,
+        718,
+        311,
+        1319,
+        257,
+        707,
+        857,
+        13,
+        51015
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.22323789,
+      "compression_ratio": 1.575,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 57,
+      "seek": 178,
+      "start": 191.87881,
+      "end": 198.87881,
+      "text": " Again, it's not perfect, but it's just a preview that we send all the information to the image models, and the result follows.",
+      "tokens": [
+        51015,
+        3764,
+        11,
+        309,
+        311,
+        406,
+        2176,
+        11,
+        457,
+        309,
+        311,
+        445,
+        257,
+        14281,
+        300,
+        321,
+        2845,
+        439,
+        264,
+        1589,
+        281,
+        264,
+        3256,
+        5245,
+        11,
+        293,
+        264,
+        1874,
+        10002,
+        13,
+        51365
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.22323789,
+      "compression_ratio": 1.575,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 58,
+      "seek": 178,
+      "start": 198.87881,
+      "end": 200.87881,
+      "text": " What?",
+      "tokens": [
+        51365,
+        708,
+        30,
+        51465
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.22323789,
+      "compression_ratio": 1.575,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 59,
+      "seek": 178,
+      "start": 200.87881,
+      "end": 203.87881,
+      "text": " That control is insane.",
+      "tokens": [
+        51465,
+        663,
+        1969,
+        307,
+        10838,
+        13,
+        51615
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.22323789,
+      "compression_ratio": 1.575,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 60,
+      "seek": 178,
+      "start": 203.87881,
+      "end": 206.87881,
+      "text": " Can you give me more muscles?",
+      "tokens": [
+        51615,
+        1664,
+        291,
+        976,
+        385,
+        544,
+        9530,
+        30,
+        51765
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.22323789,
+      "compression_ratio": 1.575,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 61,
+      "seek": 2978,
+      "start": 206.87881,
+      "end": 208.67882,
+      "text": " I want more muscles on my pictures.",
+      "tokens": [
+        50365,
+        286,
+        528,
+        544,
+        9530,
+        322,
+        452,
+        5242,
+        13,
+        50455
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2710874,
+      "compression_ratio": 1.5778688,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 62,
+      "seek": 2978,
+      "start": 208.67882,
+      "end": 209.91881,
+      "text": " Okay, you got it.",
+      "tokens": [
+        50455,
+        1033,
+        11,
+        291,
+        658,
+        309,
+        13,
+        50517
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2710874,
+      "compression_ratio": 1.5778688,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 63,
+      "seek": 2978,
+      "start": 209.91881,
+      "end": 214.91882,
+      "text": " So for this one, I'm doing an advertisement for a gym.",
+      "tokens": [
+        50517,
+        407,
+        337,
+        341,
+        472,
+        11,
+        286,
+        478,
+        884,
+        364,
+        31370,
+        337,
+        257,
+        9222,
+        13,
+        50767
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2710874,
+      "compression_ratio": 1.5778688,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 64,
+      "seek": 2978,
+      "start": 216.07881,
+      "end": 217.47882,
+      "text": " This is the second time you've done that.",
+      "tokens": [
+        50825,
+        639,
+        307,
+        264,
+        1150,
+        565,
+        291,
+        600,
+        1096,
+        300,
+        13,
+        50895
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2710874,
+      "compression_ratio": 1.5778688,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 65,
+      "seek": 2978,
+      "start": 217.47882,
+      "end": 218.39882,
+      "text": " I know.",
+      "tokens": [
+        50895,
+        286,
+        458,
+        13,
+        50941
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2710874,
+      "compression_ratio": 1.5778688,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 66,
+      "seek": 2978,
+      "start": 218.39882,
+      "end": 220.0588,
+      "text": " You got it.",
+      "tokens": [
+        50941,
+        509,
+        658,
+        309,
+        13,
+        51024
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2710874,
+      "compression_ratio": 1.5778688,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 67,
+      "seek": 2978,
+      "start": 220.0588,
+      "end": 222.19882,
+      "text": " Then they want to change his muscles.",
+      "tokens": [
+        51024,
+        1396,
+        436,
+        528,
+        281,
+        1319,
+        702,
+        9530,
+        13,
+        51131
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2710874,
+      "compression_ratio": 1.5778688,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 68,
+      "seek": 2978,
+      "start": 222.19882,
+      "end": 226.27881,
+      "text": " So I click on the person and select biceps size.",
+      "tokens": [
+        51131,
+        407,
+        286,
+        2052,
+        322,
+        264,
+        954,
+        293,
+        3048,
+        272,
+        35552,
+        2744,
+        13,
+        51335
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2710874,
+      "compression_ratio": 1.5778688,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 69,
+      "seek": 2978,
+      "start": 226.27881,
+      "end": 229.1188,
+      "text": " Yeah, that's the first thing I thought of.",
+      "tokens": [
+        51335,
+        865,
+        11,
+        300,
+        311,
+        264,
+        700,
+        551,
+        286,
+        1194,
+        295,
+        13,
+        51477
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2710874,
+      "compression_ratio": 1.5778688,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 70,
+      "seek": 2978,
+      "start": 229.1188,
+      "end": 232.59882,
+      "text": " So here we have two different dynamic QI.",
+      "tokens": [
+        51477,
+        407,
+        510,
+        321,
+        362,
+        732,
+        819,
+        8546,
+        1249,
+        40,
+        13,
+        51651
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2710874,
+      "compression_ratio": 1.5778688,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 71,
+      "seek": 2978,
+      "start": 232.59882,
+      "end": 234.81882,
+      "text": " They want something different here, okay?",
+      "tokens": [
+        51651,
+        814,
+        528,
+        746,
+        819,
+        510,
+        11,
+        1392,
+        30,
+        51762
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2710874,
+      "compression_ratio": 1.5778688,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 72,
+      "seek": 5772,
+      "start": 234.81882,
+      "end": 238.09882,
+      "text": " The one side will be small, the other one will be bigger.",
+      "tokens": [
+        50365,
+        440,
+        472,
+        1252,
+        486,
+        312,
+        1359,
+        11,
+        264,
+        661,
+        472,
+        486,
+        312,
+        3801,
+        13,
+        50529
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25875482,
+      "compression_ratio": 1.5590551,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 73,
+      "seek": 5772,
+      "start": 240.13881,
+      "end": 245.21881,
+      "text": " When we click Apply, we're sending those different instructions for the image model.",
+      "tokens": [
+        50631,
+        1133,
+        321,
+        2052,
+        25264,
+        11,
+        321,
+        434,
+        7750,
+        729,
+        819,
+        9415,
+        337,
+        264,
+        3256,
+        2316,
+        13,
+        50885
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25875482,
+      "compression_ratio": 1.5590551,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 74,
+      "seek": 5772,
+      "start": 245.5588,
+      "end": 246.1188,
+      "text": " And there you go.",
+      "tokens": [
+        50902,
+        400,
+        456,
+        291,
+        352,
+        13,
+        50930
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25875482,
+      "compression_ratio": 1.5590551,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 75,
+      "seek": 5772,
+      "start": 246.65881,
+      "end": 248.43881,
+      "text": " You know, it's crazy.",
+      "tokens": [
+        50957,
+        509,
+        458,
+        11,
+        309,
+        311,
+        3219,
+        13,
+        51046
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25875482,
+      "compression_ratio": 1.5590551,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 76,
+      "seek": 5772,
+      "start": 248.63881,
+      "end": 250.93881,
+      "text": " I thought about it, and he had it up next.",
+      "tokens": [
+        51056,
+        286,
+        1194,
+        466,
+        309,
+        11,
+        293,
+        415,
+        632,
+        309,
+        493,
+        958,
+        13,
+        51171
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25875482,
+      "compression_ratio": 1.5590551,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 77,
+      "seek": 5772,
+      "start": 251.03882,
+      "end": 251.91882,
+      "text": " This is crazy.",
+      "tokens": [
+        51176,
+        639,
+        307,
+        3219,
+        13,
+        51220
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25875482,
+      "compression_ratio": 1.5590551,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 78,
+      "seek": 5772,
+      "start": 252.51881,
+      "end": 254.71881,
+      "text": " I swear, I didn't know anything about this.",
+      "tokens": [
+        51250,
+        286,
+        11902,
+        11,
+        286,
+        994,
+        380,
+        458,
+        1340,
+        466,
+        341,
+        13,
+        51360
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25875482,
+      "compression_ratio": 1.5590551,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 79,
+      "seek": 5772,
+      "start": 254.71881,
+      "end": 255.1788,
+      "text": " This is nuts.",
+      "tokens": [
+        51360,
+        639,
+        307,
+        10483,
+        13,
+        51383
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25875482,
+      "compression_ratio": 1.5590551,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 80,
+      "seek": 5772,
+      "start": 255.27881,
+      "end": 257.1188,
+      "text": " I want more muscles in all my photos.",
+      "tokens": [
+        51388,
+        286,
+        528,
+        544,
+        9530,
+        294,
+        439,
+        452,
+        5787,
+        13,
+        51480
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25875482,
+      "compression_ratio": 1.5590551,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 81,
+      "seek": 5772,
+      "start": 259.9988,
+      "end": 260.4388,
+      "text": " Nice.",
+      "tokens": [
+        51624,
+        5490,
+        13,
+        51646
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25875482,
+      "compression_ratio": 1.5590551,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 82,
+      "seek": 5772,
+      "start": 260.6388,
+      "end": 261.8988,
+      "text": " So, the last one.",
+      "tokens": [
+        51656,
+        407,
+        11,
+        264,
+        1036,
+        472,
+        13,
+        51719
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25875482,
+      "compression_ratio": 1.5590551,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 83,
+      "seek": 5772,
+      "start": 261.9988,
+      "end": 263.29883,
+      "text": " Let's take this to the next level.",
+      "tokens": [
+        51724,
+        961,
+        311,
+        747,
+        341,
+        281,
+        264,
+        958,
+        1496,
+        13,
+        51789
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.25875482,
+      "compression_ratio": 1.5590551,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 84,
+      "seek": 8620,
+      "start": 263.29883,
+      "end": 267.0588,
+      "text": " by performing multiple changes at the same time.",
+      "tokens": [
+        50365,
+        538,
+        10205,
+        3866,
+        2962,
+        412,
+        264,
+        912,
+        565,
+        13,
+        50553
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.18105486,
+      "compression_ratio": 1.5,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 85,
+      "seek": 270,
+      "start": 267.0588,
+      "end": 285.1182,
+      "text": " So I have a photo of my cousin here he not happy with his order so let see if we can help him I can go to the beer and select beer volume And we can see where the beer is and then just move it up For the burger just like the couch I can change the size of the object",
+      "tokens": [
+        50553,
+        407,
+        286,
+        362,
+        257,
+        5052,
+        295,
+        452,
+        16207,
+        510,
+        11,
+        415,
+        311,
+        406,
+        2055,
+        365,
+        702,
+        1668,
+        11,
+        370,
+        718,
+        311,
+        536,
+        498,
+        321,
+        393,
+        854,
+        796,
+        13,
+        50853,
+        50853,
+        286,
+        393,
+        352,
+        281,
+        264,
+        8795,
+        293,
+        3048,
+        8795,
+        5523,
+        13,
+        50610,
+        50633,
+        400,
+        321,
+        393,
+        536,
+        689,
+        264,
+        8795,
+        307,
+        293,
+        550,
+        445,
+        1286,
+        309,
+        493,
+        13,
+        50819,
+        50846,
+        1171,
+        264,
+        16393,
+        11,
+        445,
+        411,
+        264,
+        16511,
+        11,
+        286,
+        393,
+        1319,
+        264,
+        2744,
+        295,
+        264,
+        2657,
+        13,
+        51080
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.24695915,
+      "compression_ratio": 1.6451613,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 86,
+      "seek": 270,
+      "start": 285.8982,
+      "end": 288.3782,
+      "text": " And here, a new feature, head orientation.",
+      "tokens": [
+        51119,
+        400,
+        510,
+        11,
+        257,
+        777,
+        4111,
+        11,
+        1378,
+        14764,
+        13,
+        51243
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.24695915,
+      "compression_ratio": 1.6451613,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 87,
+      "seek": 270,
+      "start": 288.8782,
+      "end": 290.9582,
+      "text": " We can create a 3D mesh of the head.",
+      "tokens": [
+        51268,
+        492,
+        393,
+        1884,
+        257,
+        805,
+        35,
+        17407,
+        295,
+        264,
+        1378,
+        13,
+        51372
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.24695915,
+      "compression_ratio": 1.6451613,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 88,
+      "seek": 270,
+      "start": 291.3782,
+      "end": 293.79822,
+      "text": " And then I can just rotate around.",
+      "tokens": [
+        51393,
+        400,
+        550,
+        286,
+        393,
+        445,
+        13121,
+        926,
+        13,
+        51514
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.24695915,
+      "compression_ratio": 1.6451613,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 89,
+      "seek": 270,
+      "start": 294.0382,
+      "end": 294.35822,
+      "text": " Whoa!",
+      "tokens": [
+        51526,
+        7521,
+        0,
+        51542
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.24695915,
+      "compression_ratio": 1.6451613,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 90,
+      "seek": 270,
+      "start": 295.6182,
+      "end": 296.85822,
+      "text": " Looks a little funky.",
+      "tokens": [
+        51605,
+        10027,
+        257,
+        707,
+        33499,
+        13,
+        51667
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.24695915,
+      "compression_ratio": 1.6451613,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 91,
+      "seek": 270,
+      "start": 297.7582,
+      "end": 299.8182,
+      "text": " And again, this is a preview. It's not pixel perfect.",
+      "tokens": [
+        51712,
+        400,
+        797,
+        11,
+        341,
+        307,
+        257,
+        14281,
+        13,
+        467,
+        311,
+        406,
+        19261,
+        2176,
+        13,
+        51815
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.24695915,
+      "compression_ratio": 1.6451613,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 92,
+      "seek": 3170,
+      "start": 299.8182,
+      "end": 307.4982,
+      "text": " But then when I apply, I'm sending all those three instructions to the image model, and we get the right result.",
+      "tokens": [
+        50365,
+        583,
+        550,
+        562,
+        286,
+        3079,
+        11,
+        286,
+        478,
+        7750,
+        439,
+        729,
+        1045,
+        9415,
+        281,
+        264,
+        3256,
+        2316,
+        11,
+        293,
+        321,
+        483,
+        264,
+        558,
+        1874,
+        13,
+        50749
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2765702,
+      "compression_ratio": 1.5145631,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 93,
+      "seek": 3170,
+      "start": 307.4982,
+      "end": 308.57822,
+      "text": " Oh, my goodness.",
+      "tokens": [
+        50749,
+        876,
+        11,
+        452,
+        8387,
+        13,
+        50803
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2765702,
+      "compression_ratio": 1.5145631,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 94,
+      "seek": 3170,
+      "start": 310.85822,
+      "end": 311.3382,
+      "text": " What?",
+      "tokens": [
+        50917,
+        708,
+        30,
+        50941
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2765702,
+      "compression_ratio": 1.5145631,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 95,
+      "seek": 3170,
+      "start": 313.5582,
+      "end": 317.07822,
+      "text": " But Projects hands-on can go deeper, right?",
+      "tokens": [
+        51052,
+        583,
+        9849,
+        82,
+        2377,
+        12,
+        266,
+        393,
+        352,
+        7731,
+        11,
+        558,
+        30,
+        51228
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2765702,
+      "compression_ratio": 1.5145631,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 96,
+      "seek": 3170,
+      "start": 317.3382,
+      "end": 319.1982,
+      "text": " So let's see if we can help him a little more.",
+      "tokens": [
+        51241,
+        407,
+        718,
+        311,
+        536,
+        498,
+        321,
+        393,
+        854,
+        796,
+        257,
+        707,
+        544,
+        13,
+        51334
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2765702,
+      "compression_ratio": 1.5145631,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 97,
+      "seek": 3170,
+      "start": 319.51822,
+      "end": 325.4982,
+      "text": " I can go to the beer again and say, now I want the foam of the beer to be more foam.",
+      "tokens": [
+        51350,
+        286,
+        393,
+        352,
+        281,
+        264,
+        8795,
+        797,
+        293,
+        584,
+        11,
+        586,
+        286,
+        528,
+        264,
+        12958,
+        295,
+        264,
+        8795,
+        281,
+        312,
+        544,
+        12958,
+        13,
+        51649
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.2765702,
+      "compression_ratio": 1.5145631,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 98,
+      "seek": 5738,
+      "start": 325.4982,
+      "end": 331.7582,
+      "text": " I can go to the burger and find where the cheese is on the burger and then smear something around",
+      "tokens": [
+        50365,
+        286,
+        393,
+        352,
+        281,
+        264,
+        16393,
+        293,
+        915,
+        689,
+        264,
+        5399,
+        307,
+        322,
+        264,
+        16393,
+        293,
+        550,
+        899,
+        14881,
+        746,
+        926,
+        50678
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.4007942,
+      "compression_ratio": 1.6831683,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 99,
+      "seek": 5738,
+      "start": 331.8982,
+      "end": 336.8782,
+      "text": " And then after all that he'll probably be happy so I can go to expression",
+      "tokens": [
+        50685,
+        400,
+        550,
+        934,
+        439,
+        300,
+        415,
+        603,
+        1391,
+        312,
+        2055,
+        370,
+        286,
+        393,
+        352,
+        281,
+        6114,
+        50934
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.4007942,
+      "compression_ratio": 1.6831683,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 100,
+      "seek": 5738,
+      "start": 336.8782,
+      "end": 343.73822,
+      "text": " And again we create control points and then I can just move up to show that he'll be smiling and then apply",
+      "tokens": [
+        50934,
+        400,
+        797,
+        321,
+        1884,
+        1969,
+        2793,
+        293,
+        550,
+        286,
+        393,
+        445,
+        1286,
+        493,
+        281,
+        855,
+        300,
+        415,
+        603,
+        312,
+        16005,
+        293,
+        550,
+        3079,
+        51277
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.4007942,
+      "compression_ratio": 1.6831683,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 101,
+      "seek": 5738,
+      "start": 344.3782,
+      "end": 346.3782,
+      "text": " And after a little while there you go",
+      "tokens": [
+        51309,
+        400,
+        934,
+        257,
+        707,
+        1339,
+        456,
+        291,
+        352,
+        51409
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.4007942,
+      "compression_ratio": 1.6831683,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 102,
+      "seek": 5738,
+      "start": 346.3782,
+      "end": 348.3782,
+      "text": " Foam!",
+      "tokens": [
+        51409,
+        8564,
+        335,
+        0,
+        51509
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.4007942,
+      "compression_ratio": 1.6831683,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 103,
+      "seek": 5738,
+      "start": 348.3782,
+      "end": 350.3782,
+      "text": " Oh my goodness!",
+      "tokens": [
+        51509,
+        876,
+        452,
+        8387,
+        0,
+        51609
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.4007942,
+      "compression_ratio": 1.6831683,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 104,
+      "seek": 8226,
+      "start": 350.3782,
+      "end": 357.23822,
+      "text": " So all this bad thing made me very hungry, so I'm ready for the Max McBash.",
+      "tokens": [
+        50365,
+        407,
+        439,
+        341,
+        1578,
+        551,
+        1027,
+        385,
+        588,
+        8067,
+        11,
+        370,
+        286,
+        478,
+        1919,
+        337,
+        264,
+        7402,
+        4050,
+        33,
+        1299,
+        13,
+        50708
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.32170728,
+      "compression_ratio": 1.3656716,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 105,
+      "seek": 8226,
+      "start": 357.3182,
+      "end": 358.4782,
+      "text": " I hope everybody's ready to.",
+      "tokens": [
+        50712,
+        286,
+        1454,
+        2201,
+        311,
+        1919,
+        281,
+        13,
+        50770
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.32170728,
+      "compression_ratio": 1.3656716,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 106,
+      "seek": 8226,
+      "start": 358.7582,
+      "end": 360.6582,
+      "text": " I want that burger too, man.",
+      "tokens": [
+        50784,
+        286,
+        528,
+        300,
+        16393,
+        886,
+        11,
+        587,
+        13,
+        50879
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.32170728,
+      "compression_ratio": 1.3656716,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 107,
+      "seek": 8226,
+      "start": 360.7182,
+      "end": 361.6982,
+      "text": " I want that burger.",
+      "tokens": [
+        50882,
+        286,
+        528,
+        300,
+        16393,
+        13,
+        50931
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.32170728,
+      "compression_ratio": 1.3656716,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 108,
+      "seek": 8226,
+      "start": 362.29822,
+      "end": 362.8182,
+      "text": " Yeah.",
+      "tokens": [
+        50961,
+        865,
+        13,
+        50987
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.32170728,
+      "compression_ratio": 1.3656716,
+      "no_speech_prob": 0
+    },
+    {
+      "id": 109,
+      "seek": 8226,
+      "start": 363.2182,
+      "end": 364.3382,
+      "text": " Oh, that's incredible.",
+      "tokens": [
+        51007,
+        876,
+        11,
+        300,
+        311,
+        4651,
+        13,
+        51063
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.32170728,
+      "compression_ratio": 1.3656716,
+      "no_speech_prob": 0
+    }
+  ],
+  "words": [
+    {
+      "word": "Have",
+      "start": 3,
+      "end": 3.04
+    },
+    {
+      "word": "you",
+      "start": 3.04,
+      "end": 3.18
+    },
+    {
+      "word": "ever",
+      "start": 3.18,
+      "end": 3.5
+    },
+    {
+      "word": "tried",
+      "start": 3.5,
+      "end": 4.34
+    },
+    {
+      "word": "to",
+      "start": 4.34,
+      "end": 4.62
+    },
+    {
+      "word": "describe",
+      "start": 4.62,
+      "end": 5
+    },
+    {
+      "word": "exactly",
+      "start": 5,
+      "end": 5.44
+    },
+    {
+      "word": "what",
+      "start": 5.44,
+      "end": 5.9
+    },
+    {
+      "word": "you",
+      "start": 5.9,
+      "end": 6.04
+    },
+    {
+      "word": "want?",
+      "start": 6.04,
+      "end": 6.54
+    },
+    {
+      "word": "Sneak",
+      "start": 6.54,
+      "end": 6.96
+    },
+    {
+      "word": "number",
+      "start": 6.96,
+      "end": 7.2
+    },
+    {
+      "word": "10",
+      "start": 7.2,
+      "end": 7.5
+    },
+    {
+      "word": "skips",
+      "start": 7.5,
+      "end": 8.04
+    },
+    {
+      "word": "that",
+      "start": 8.04,
+      "end": 8.26
+    },
+    {
+      "word": "part.",
+      "start": 8.26,
+      "end": 8.7
+    },
+    {
+      "word": "Let's",
+      "start": 8.9,
+      "end": 9.28
+    },
+    {
+      "word": "give",
+      "start": 9.28,
+      "end": 9.38
+    },
+    {
+      "word": "it",
+      "start": 9.38,
+      "end": 9.48
+    },
+    {
+      "word": "up",
+      "start": 9.48,
+      "end": 9.56
+    },
+    {
+      "word": "for",
+      "start": 9.56,
+      "end": 9.72
+    },
+    {
+      "word": "our",
+      "start": 9.72,
+      "end": 9.82
+    },
+    {
+      "word": "final",
+      "start": 9.82,
+      "end": 10.28
+    },
+    {
+      "word": "presenter",
+      "start": 10.28,
+      "end": 10.82
+    },
+    {
+      "word": "Celso",
+      "start": 10.82,
+      "end": 11.38
+    },
+    {
+      "word": "Gomes",
+      "start": 11.38,
+      "end": 11.74
+    },
+    {
+      "word": "with",
+      "start": 11.74,
+      "end": 12.02
+    },
+    {
+      "word": "Project",
+      "start": 12.02,
+      "end": 12.44
+    },
+    {
+      "word": "Hands",
+      "start": 12.44,
+      "end": 12.86
+    },
+    {
+      "word": "On!",
+      "start": 12.86,
+      "end": 13.44
+    },
+    {
+      "word": "Yeah!",
+      "start": 13.5,
+      "end": 14.08
+    },
+    {
+      "word": "Let's",
+      "start": 14.08,
+      "end": 14.96
+    },
+    {
+      "word": "give",
+      "start": 14.96,
+      "end": 15.1
+    },
+    {
+      "word": "it",
+      "start": 15.1,
+      "end": 15.2
+    },
+    {
+      "word": "up!",
+      "start": 15.2,
+      "end": 15.96
+    },
+    {
+      "word": "Final!",
+      "start": 15.96,
+      "end": 16.22
+    },
+    {
+      "word": "Let's",
+      "start": 16.5,
+      "end": 16.62
+    },
+    {
+      "word": "go",
+      "start": 16.62,
+      "end": 16.8
+    },
+    {
+      "word": "Celso!",
+      "start": 16.8,
+      "end": 17.6
+    },
+    {
+      "word": "Thanks",
+      "start": 18,
+      "end": 18.24
+    },
+    {
+      "word": "so",
+      "start": 18.24,
+      "end": 18.42
+    },
+    {
+      "word": "much",
+      "start": 18.42,
+      "end": 18.62
+    },
+    {
+      "word": "Kelsey,",
+      "start": 18.62,
+      "end": 19.44
+    },
+    {
+      "word": "Terry,",
+      "start": 19.44,
+      "end": 20.4
+    },
+    {
+      "word": "you",
+      "start": 20.4,
+      "end": 20.42
+    },
+    {
+      "word": "guys",
+      "start": 20.42,
+      "end": 20.54
+    },
+    {
+      "word": "so",
+      "start": 20.54,
+      "end": 20.76
+    },
+    {
+      "word": "much",
+      "start": 20.76,
+      "end": 20.92
+    },
+    {
+      "word": "energy",
+      "start": 20.92,
+      "end": 21.42
+    },
+    {
+      "word": "and",
+      "start": 21.42,
+      "end": 22.14
+    },
+    {
+      "word": "I'm",
+      "start": 22.14,
+      "end": 22.36
+    },
+    {
+      "word": "so",
+      "start": 22.36,
+      "end": 22.48
+    },
+    {
+      "word": "glad",
+      "start": 22.48,
+      "end": 22.68
+    },
+    {
+      "word": "to",
+      "start": 22.68,
+      "end": 22.86
+    },
+    {
+      "word": "be",
+      "start": 22.86,
+      "end": 23
+    },
+    {
+      "word": "here",
+      "start": 23,
+      "end": 23.22
+    },
+    {
+      "word": "closing",
+      "start": 23.22,
+      "end": 24.22
+    },
+    {
+      "word": "the",
+      "start": 24.22,
+      "end": 24.56
+    },
+    {
+      "word": "Max",
+      "start": 24.56,
+      "end": 24.82
+    },
+    {
+      "word": "Sneaks",
+      "start": 24.82,
+      "end": 25.2
+    },
+    {
+      "word": "with",
+      "start": 25.2,
+      "end": 25.7
+    },
+    {
+      "word": "Project",
+      "start": 25.7,
+      "end": 26.04
+    },
+    {
+      "word": "Hands",
+      "start": 26.04,
+      "end": 26.36
+    },
+    {
+      "word": "On",
+      "start": 26.36,
+      "end": 26.68
+    },
+    {
+      "word": "which",
+      "start": 27.04,
+      "end": 27.24
+    },
+    {
+      "word": "is",
+      "start": 27.24,
+      "end": 27.42
+    },
+    {
+      "word": "our",
+      "start": 27.42,
+      "end": 27.72
+    },
+    {
+      "word": "experiment",
+      "start": 27.72,
+      "end": 28.38
+    },
+    {
+      "word": "for",
+      "start": 28.38,
+      "end": 29.1
+    },
+    {
+      "word": "Dynamic",
+      "start": 29.1,
+      "end": 29.54
+    },
+    {
+      "word": "UI",
+      "start": 29.54,
+      "end": 29.78
+    },
+    {
+      "word": "on",
+      "start": 29.78,
+      "end": 30.38
+    },
+    {
+      "word": "canvas",
+      "start": 30.38,
+      "end": 30.76
+    },
+    {
+      "word": "without",
+      "start": 30.76,
+      "end": 31.46
+    },
+    {
+      "word": "text",
+      "start": 31.46,
+      "end": 31.98
+    },
+    {
+      "word": "prompt.",
+      "start": 31.98,
+      "end": 32.64
+    },
+    {
+      "word": "So",
+      "start": 32.96,
+      "end": 33.14
+    },
+    {
+      "word": "how",
+      "start": 33.14,
+      "end": 33.3
+    },
+    {
+      "word": "does",
+      "start": 33.3,
+      "end": 33.5
+    },
+    {
+      "word": "this",
+      "start": 33.5,
+      "end": 33.66
+    },
+    {
+      "word": "work?",
+      "start": 33.66,
+      "end": 34.06
+    },
+    {
+      "word": "If",
+      "start": 34.38,
+      "end": 34.62
+    },
+    {
+      "word": "I",
+      "start": 34.62,
+      "end": 34.72
+    },
+    {
+      "word": "open",
+      "start": 34.72,
+      "end": 35.06
+    },
+    {
+      "word": "a",
+      "start": 35.06,
+      "end": 35.2
+    },
+    {
+      "word": "photo,",
+      "start": 35.2,
+      "end": 35.58
+    },
+    {
+      "word": "we",
+      "start": 35.58,
+      "end": 36.04
+    },
+    {
+      "word": "have",
+      "start": 36.04,
+      "end": 36.4
+    },
+    {
+      "word": "two",
+      "start": 36.4,
+      "end": 36.68
+    },
+    {
+      "word": "image",
+      "start": 36.68,
+      "end": 37.24
+    },
+    {
+      "word": "analysis.",
+      "start": 37.24,
+      "end": 38.28
+    },
+    {
+      "word": "First,",
+      "start": 38.64,
+      "end": 39.2
+    },
+    {
+      "word": "we",
+      "start": 39.2,
+      "end": 39.36
+    },
+    {
+      "word": "detect",
+      "start": 39.36,
+      "end": 40.64
+    },
+    {
+      "word": "objects",
+      "start": 40.64,
+      "end": 41.32
+    },
+    {
+      "word": "like",
+      "start": 41.32,
+      "end": 41.7
+    },
+    {
+      "word": "you",
+      "start": 41.7,
+      "end": 41.82
+    },
+    {
+      "word": "see",
+      "start": 41.82,
+      "end": 41.98
+    },
+    {
+      "word": "here.",
+      "start": 41.98,
+      "end": 42.36
+    },
+    {
+      "word": "And",
+      "start": 41.74,
+      "end": 42.92
+    },
+    {
+      "word": "then",
+      "start": 42.92,
+      "end": 43.04
+    },
+    {
+      "word": "for",
+      "start": 43.04,
+      "end": 43.44
+    },
+    {
+      "word": "each",
+      "start": 43.44,
+      "end": 43.72
+    },
+    {
+      "word": "object,",
+      "start": 43.72,
+      "end": 44.08
+    },
+    {
+      "word": "we",
+      "start": 44.08,
+      "end": 44.4
+    },
+    {
+      "word": "give",
+      "start": 44.4,
+      "end": 44.74
+    },
+    {
+      "word": "property",
+      "start": 44.74,
+      "end": 45.6
+    },
+    {
+      "word": "suggestions",
+      "start": 45.6,
+      "end": 46.12
+    },
+    {
+      "word": "that",
+      "start": 46.12,
+      "end": 46.82
+    },
+    {
+      "word": "make",
+      "start": 46.82,
+      "end": 47.02
+    },
+    {
+      "word": "sense",
+      "start": 47.02,
+      "end": 47.34
+    },
+    {
+      "word": "for",
+      "start": 47.34,
+      "end": 47.78
+    },
+    {
+      "word": "Dynamic",
+      "start": 47.78,
+      "end": 48.14
+    },
+    {
+      "word": "UI.",
+      "start": 48.14,
+      "end": 48.5
+    },
+    {
+      "word": "For",
+      "start": 48.98,
+      "end": 49.14
+    },
+    {
+      "word": "example,",
+      "start": 49.14,
+      "end": 49.5
+    },
+    {
+      "word": "for",
+      "start": 49.5,
+      "end": 49.64
+    },
+    {
+      "word": "the",
+      "start": 49.64,
+      "end": 49.74
+    },
+    {
+      "word": "bottom,",
+      "start": 49.74,
+      "end": 50.06
+    },
+    {
+      "word": "we",
+      "start": 50.06,
+      "end": 50.48
+    },
+    {
+      "word": "have",
+      "start": 50.48,
+      "end": 50.68
+    },
+    {
+      "word": "shape.",
+      "start": 50.68,
+      "end": 51.2
+    },
+    {
+      "word": "If",
+      "start": 51.72,
+      "end": 51.76
+    },
+    {
+      "word": "I",
+      "start": 51.76,
+      "end": 51.92
+    },
+    {
+      "word": "click",
+      "start": 51.92,
+      "end": 52.12
+    },
+    {
+      "word": "here,",
+      "start": 52.12,
+      "end": 52.82
+    },
+    {
+      "word": "we",
+      "start": 52.82,
+      "end": 52.96
+    },
+    {
+      "word": "run",
+      "start": 52.96,
+      "end": 53.38
+    },
+    {
+      "word": "image",
+      "start": 53.38,
+      "end": 53.74
+    },
+    {
+      "word": "analysis",
+      "start": 53.74,
+      "end": 54.2
+    },
+    {
+      "word": "that",
+      "start": 54.2,
+      "end": 54.94
+    },
+    {
+      "word": "positions",
+      "start": 54.94,
+      "end": 55.78
+    },
+    {
+      "word": "the",
+      "start": 55.78,
+      "end": 56.22
+    },
+    {
+      "word": "dynamic",
+      "start": 56.22,
+      "end": 56.56
+    },
+    {
+      "word": "UI",
+      "start": 56.56,
+      "end": 56.78
+    },
+    {
+      "word": "on",
+      "start": 56.78,
+      "end": 57.38
+    },
+    {
+      "word": "the",
+      "start": 57.38,
+      "end": 57.64
+    },
+    {
+      "word": "object.",
+      "start": 57.64,
+      "end": 58.38
+    },
+    {
+      "word": "So",
+      "start": 58.28,
+      "end": 58.84
+    },
+    {
+      "word": "you",
+      "start": 58.84,
+      "end": 58.92
+    },
+    {
+      "word": "don't",
+      "start": 58.92,
+      "end": 59
+    },
+    {
+      "word": "have",
+      "start": 59,
+      "end": 59.12
+    },
+    {
+      "word": "to",
+      "start": 59.12,
+      "end": 59.28
+    },
+    {
+      "word": "type",
+      "start": 59.28,
+      "end": 59.48
+    },
+    {
+      "word": "text",
+      "start": 59.48,
+      "end": 59.84
+    },
+    {
+      "word": "anymore.",
+      "start": 59.84,
+      "end": 60.4
+    },
+    {
+      "word": "You",
+      "start": 60.26,
+      "end": 60.86
+    },
+    {
+      "word": "can",
+      "start": 60.86,
+      "end": 61.04
+    },
+    {
+      "word": "come",
+      "start": 61.04,
+      "end": 61.26
+    },
+    {
+      "word": "here",
+      "start": 61.26,
+      "end": 61.5
+    },
+    {
+      "word": "and",
+      "start": 61.5,
+      "end": 61.76
+    },
+    {
+      "word": "just",
+      "start": 61.76,
+      "end": 62.14
+    },
+    {
+      "word": "drag",
+      "start": 62.14,
+      "end": 62.56
+    },
+    {
+      "word": "the",
+      "start": 62.56,
+      "end": 63.18
+    },
+    {
+      "word": "control",
+      "start": 63.18,
+      "end": 63.52
+    },
+    {
+      "word": "points.",
+      "start": 63.52,
+      "end": 64.04
+    },
+    {
+      "word": "Let's",
+      "start": 63.94,
+      "end": 64.48
+    },
+    {
+      "word": "say",
+      "start": 64.48,
+      "end": 64.58
+    },
+    {
+      "word": "I",
+      "start": 64.58,
+      "end": 64.7
+    },
+    {
+      "word": "want",
+      "start": 64.7,
+      "end": 64.82
+    },
+    {
+      "word": "to",
+      "start": 64.82,
+      "end": 64.94
+    },
+    {
+      "word": "do",
+      "start": 64.94,
+      "end": 65.04
+    },
+    {
+      "word": "something",
+      "start": 65.04,
+      "end": 65.34
+    },
+    {
+      "word": "like",
+      "start": 65.34,
+      "end": 65.58
+    },
+    {
+      "word": "a",
+      "start": 65.58,
+      "end": 65.72
+    },
+    {
+      "word": "diamond",
+      "start": 65.72,
+      "end": 66.1
+    },
+    {
+      "word": "shape.",
+      "start": 66.1,
+      "end": 68.06
+    },
+    {
+      "word": "And",
+      "start": 67.66,
+      "end": 68.28
+    },
+    {
+      "word": "you",
+      "start": 68.28,
+      "end": 68.42
+    },
+    {
+      "word": "know",
+      "start": 68.42,
+      "end": 68.56
+    },
+    {
+      "word": "it",
+      "start": 68.56,
+      "end": 68.92
+    },
+    {
+      "word": "will",
+      "start": 68.92,
+      "end": 69.22
+    },
+    {
+      "word": "be",
+      "start": 69.22,
+      "end": 69.32
+    },
+    {
+      "word": "hard",
+      "start": 69.32,
+      "end": 69.56
+    },
+    {
+      "word": "to",
+      "start": 69.56,
+      "end": 69.74
+    },
+    {
+      "word": "do",
+      "start": 69.74,
+      "end": 69.86
+    },
+    {
+      "word": "this",
+      "start": 69.86,
+      "end": 70.16
+    },
+    {
+      "word": "with",
+      "start": 70.16,
+      "end": 70.52
+    },
+    {
+      "word": "this",
+      "start": 70.52,
+      "end": 70.72
+    },
+    {
+      "word": "level",
+      "start": 70.72,
+      "end": 70.96
+    },
+    {
+      "word": "of",
+      "start": 70.96,
+      "end": 71.14
+    },
+    {
+      "word": "detail",
+      "start": 71.14,
+      "end": 71.54
+    },
+    {
+      "word": "with",
+      "start": 71.54,
+      "end": 72.32
+    },
+    {
+      "word": "text",
+      "start": 72.32,
+      "end": 72.66
+    },
+    {
+      "word": "prompt.",
+      "start": 72.66,
+      "end": 73.24
+    },
+    {
+      "word": "So",
+      "start": 73.14,
+      "end": 73.78
+    },
+    {
+      "word": "when",
+      "start": 73.78,
+      "end": 73.98
+    },
+    {
+      "word": "I",
+      "start": 73.98,
+      "end": 74.1
+    },
+    {
+      "word": "click",
+      "start": 74.1,
+      "end": 74.28
+    },
+    {
+      "word": "apply,",
+      "start": 74.28,
+      "end": 74.84
+    },
+    {
+      "word": "we",
+      "start": 74.84,
+      "end": 75.28
+    },
+    {
+      "word": "send",
+      "start": 75.28,
+      "end": 75.64
+    },
+    {
+      "word": "all",
+      "start": 75.64,
+      "end": 75.88
+    },
+    {
+      "word": "that",
+      "start": 75.88,
+      "end": 76.04
+    },
+    {
+      "word": "information",
+      "start": 76.04,
+      "end": 76.48
+    },
+    {
+      "word": "to",
+      "start": 76.48,
+      "end": 76.78
+    },
+    {
+      "word": "the",
+      "start": 76.78,
+      "end": 76.9
+    },
+    {
+      "word": "image",
+      "start": 76.9,
+      "end": 77.24
+    },
+    {
+      "word": "models.",
+      "start": 77.24,
+      "end": 78.04
+    },
+    {
+      "word": "And",
+      "start": 78.68,
+      "end": 78.72
+    },
+    {
+      "word": "you",
+      "start": 78.72,
+      "end": 78.84
+    },
+    {
+      "word": "know,",
+      "start": 78.84,
+      "end": 79.14
+    },
+    {
+      "word": "image",
+      "start": 79.14,
+      "end": 79.3
+    },
+    {
+      "word": "generation",
+      "start": 79.3,
+      "end": 79.62
+    },
+    {
+      "word": "takes",
+      "start": 79.62,
+      "end": 79.9
+    },
+    {
+      "word": "a",
+      "start": 79.9,
+      "end": 80.04
+    },
+    {
+      "word": "little",
+      "start": 80.04,
+      "end": 80.2
+    },
+    {
+      "word": "while,",
+      "start": 80.2,
+      "end": 80.6
+    },
+    {
+      "word": "so",
+      "start": 80.6,
+      "end": 81.04
+    },
+    {
+      "word": "I",
+      "start": 81.04,
+      "end": 81.34
+    },
+    {
+      "word": "will",
+      "start": 81.34,
+      "end": 81.54
+    },
+    {
+      "word": "wait",
+      "start": 81.54,
+      "end": 81.7
+    },
+    {
+      "word": "for",
+      "start": 81.7,
+      "end": 81.88
+    },
+    {
+      "word": "this",
+      "start": 81.88,
+      "end": 82.06
+    },
+    {
+      "word": "first",
+      "start": 82.06,
+      "end": 82.26
+    },
+    {
+      "word": "one,",
+      "start": 82.26,
+      "end": 82.9
+    },
+    {
+      "word": "but",
+      "start": 82.9,
+      "end": 83
+    },
+    {
+      "word": "then",
+      "start": 82.84,
+      "end": 83.12
+    },
+    {
+      "word": "later",
+      "start": 83.12,
+      "end": 83.46
+    },
+    {
+      "word": "we",
+      "start": 83.46,
+      "end": 83.8
+    },
+    {
+      "word": "will",
+      "start": 83.8,
+      "end": 83.94
+    },
+    {
+      "word": "fast",
+      "start": 83.94,
+      "end": 84.26
+    },
+    {
+      "word": "forward",
+      "start": 84.26,
+      "end": 84.5
+    },
+    {
+      "word": "just",
+      "start": 84.5,
+      "end": 84.8
+    },
+    {
+      "word": "for",
+      "start": 84.8,
+      "end": 85.06
+    },
+    {
+      "word": "the",
+      "start": 85.06,
+      "end": 85.24
+    },
+    {
+      "word": "sake",
+      "start": 85.24,
+      "end": 85.5
+    },
+    {
+      "word": "of",
+      "start": 85.5,
+      "end": 85.7
+    },
+    {
+      "word": "time.",
+      "start": 85.7,
+      "end": 86.44
+    },
+    {
+      "word": "And,",
+      "start": 86.3,
+      "end": 86.94
+    },
+    {
+      "word": "oops,",
+      "start": 86.94,
+      "end": 88
+    },
+    {
+      "word": "of",
+      "start": 88,
+      "end": 88.14
+    },
+    {
+      "word": "course.",
+      "start": 88.14,
+      "end": 88.92
+    },
+    {
+      "word": "So,",
+      "start": 88.66,
+      "end": 89.26
+    },
+    {
+      "word": "my",
+      "start": 89.26,
+      "end": 89.4
+    },
+    {
+      "word": "demo,",
+      "start": 89.4,
+      "end": 90
+    },
+    {
+      "word": "guys.",
+      "start": 90,
+      "end": 90.36
+    },
+    {
+      "word": "Yeah,",
+      "start": 90.3,
+      "end": 90.84
+    },
+    {
+      "word": "the",
+      "start": 90.84,
+      "end": 90.94
+    },
+    {
+      "word": "last",
+      "start": 90.94,
+      "end": 91.08
+    },
+    {
+      "word": "one",
+      "start": 91.08,
+      "end": 91.26
+    },
+    {
+      "word": "has",
+      "start": 91.26,
+      "end": 91.48
+    },
+    {
+      "word": "to",
+      "start": 91.48,
+      "end": 91.62
+    },
+    {
+      "word": "all",
+      "start": 92.039406,
+      "end": 92.05941
+    },
+    {
+      "word": "right.",
+      "start": 92.05941,
+      "end": 92.11941
+    },
+    {
+      "word": "So",
+      "start": 92.7794,
+      "end": 93.37941
+    },
+    {
+      "word": "again,",
+      "start": 93.37941,
+      "end": 94.57941
+    },
+    {
+      "word": "we",
+      "start": 94.57941,
+      "end": 94.719406
+    },
+    {
+      "word": "go",
+      "start": 94.719406,
+      "end": 95.139404
+    },
+    {
+      "word": "to",
+      "start": 95.139404,
+      "end": 95.29941
+    },
+    {
+      "word": "the",
+      "start": 95.29941,
+      "end": 95.45941
+    },
+    {
+      "word": "shape,",
+      "start": 95.45941,
+      "end": 95.89941
+    },
+    {
+      "word": "and",
+      "start": 95.89941,
+      "end": 96.33941
+    },
+    {
+      "word": "I",
+      "start": 96.33941,
+      "end": 96.45941
+    },
+    {
+      "word": "do",
+      "start": 96.45941,
+      "end": 96.61941
+    },
+    {
+      "word": "my",
+      "start": 96.61941,
+      "end": 96.83941
+    },
+    {
+      "word": "diamond.",
+      "start": 96.83941,
+      "end": 97.93941
+    },
+    {
+      "word": "Sorry",
+      "start": 98.19941,
+      "end": 98.43941
+    },
+    {
+      "word": "about",
+      "start": 98.43941,
+      "end": 98.61941
+    },
+    {
+      "word": "that.",
+      "start": 98.61941,
+      "end": 99.139404
+    },
+    {
+      "word": "You're",
+      "start": 99.39941,
+      "end": 99.79941
+    },
+    {
+      "word": "okay.",
+      "start": 99.79941,
+      "end": 99.819405
+    },
+    {
+      "word": "Here,",
+      "start": 100.61941,
+      "end": 101.33941
+    },
+    {
+      "word": "and",
+      "start": 101.33941,
+      "end": 101.51941
+    },
+    {
+      "word": "we",
+      "start": 101.51941,
+      "end": 101.65941
+    },
+    {
+      "word": "apply.",
+      "start": 101.65941,
+      "end": 102.11941
+    },
+    {
+      "word": "And",
+      "start": 103.179405,
+      "end": 103.47941
+    },
+    {
+      "word": "now",
+      "start": 103.47941,
+      "end": 103.859406
+    },
+    {
+      "word": "I",
+      "start": 103.859406,
+      "end": 104.07941
+    },
+    {
+      "word": "think",
+      "start": 104.07941,
+      "end": 104.219406
+    },
+    {
+      "word": "I",
+      "start": 104.219406,
+      "end": 104.319405
+    },
+    {
+      "word": "need",
+      "start": 104.319405,
+      "end": 104.45941
+    },
+    {
+      "word": "to",
+      "start": 104.45941,
+      "end": 104.57941
+    },
+    {
+      "word": "fast",
+      "start": 104.57941,
+      "end": 104.819405
+    },
+    {
+      "word": "forward,",
+      "start": 104.819405,
+      "end": 105.319405
+    },
+    {
+      "word": "right?",
+      "start": 105.319405,
+      "end": 105.59941
+    },
+    {
+      "word": "Yeah,",
+      "start": 105.73941,
+      "end": 106.39941
+    },
+    {
+      "word": "there",
+      "start": 106.39941,
+      "end": 106.65941
+    },
+    {
+      "word": "it",
+      "start": 106.65941,
+      "end": 106.79941
+    },
+    {
+      "word": "is.",
+      "start": 106.79941,
+      "end": 107.29941
+    },
+    {
+      "word": "Can",
+      "start": 107.83941,
+      "end": 107.97941
+    },
+    {
+      "word": "you",
+      "start": 107.97941,
+      "end": 108.139404
+    },
+    {
+      "word": "imagine",
+      "start": 108.139404,
+      "end": 108.639404
+    },
+    {
+      "word": "this",
+      "start": 108.639404,
+      "end": 108.89941
+    },
+    {
+      "word": "for",
+      "start": 108.89941,
+      "end": 109.07941
+    },
+    {
+      "word": "product",
+      "start": 109.07941,
+      "end": 109.45941
+    },
+    {
+      "word": "design?",
+      "start": 109.45941,
+      "end": 109.83941
+    },
+    {
+      "word": "I'm",
+      "start": 110.2794,
+      "end": 110.55941
+    },
+    {
+      "word": "telling",
+      "start": 110.55941,
+      "end": 110.73941
+    },
+    {
+      "word": "you,",
+      "start": 110.73941,
+      "end": 111.179405
+    },
+    {
+      "word": "again,",
+      "start": 111.179405,
+      "end": 111.57941
+    },
+    {
+      "word": "that",
+      "start": 111.57941,
+      "end": 111.95941
+    },
+    {
+      "word": "full",
+      "start": 111.95941,
+      "end": 112.19941
+    },
+    {
+      "word": "control,",
+      "start": 112.19941,
+      "end": 112.69941
+    },
+    {
+      "word": "that's",
+      "start": 112.83941,
+      "end": 113.139404
+    },
+    {
+      "word": "been",
+      "start": 113.139404,
+      "end": 113.2794
+    },
+    {
+      "word": "the",
+      "start": 113.2794,
+      "end": 113.4194
+    },
+    {
+      "word": "theme",
+      "start": 113.4194,
+      "end": 113.639404
+    },
+    {
+      "word": "throughout",
+      "start": 113.639404,
+      "end": 113.87941
+    },
+    {
+      "word": "the",
+      "start": 113.87941,
+      "end": 114.09941
+    },
+    {
+      "word": "night.",
+      "start": 114.09941,
+      "end": 114.29941
+    },
+    {
+      "word": "Wow.",
+      "start": 114.43941,
+      "end": 115.2794
+    },
+    {
+      "word": "But",
+      "start": 115.65941,
+      "end": 115.7794
+    },
+    {
+      "word": "this",
+      "start": 115.7794,
+      "end": 115.95941
+    },
+    {
+      "word": "is",
+      "start": 115.95941,
+      "end": 116.11941
+    },
+    {
+      "word": "not",
+      "start": 116.11941,
+      "end": 116.499405
+    },
+    {
+      "word": "just",
+      "start": 116.499405,
+      "end": 116.69941
+    },
+    {
+      "word": "for",
+      "start": 116.69941,
+      "end": 116.859406
+    },
+    {
+      "word": "shapes.",
+      "start": 116.859406,
+      "end": 117.47941
+    },
+    {
+      "word": "So",
+      "start": 117.7794,
+      "end": 117.9194
+    },
+    {
+      "word": "if",
+      "start": 117.9194,
+      "end": 118.25941
+    },
+    {
+      "word": "I",
+      "start": 118.25941,
+      "end": 118.33941
+    },
+    {
+      "word": "open",
+      "start": 118.33941,
+      "end": 118.59941
+    },
+    {
+      "word": "this",
+      "start": 118.59941,
+      "end": 118.819405
+    },
+    {
+      "word": "photo,",
+      "start": 118.819405,
+      "end": 119.23941
+    },
+    {
+      "word": "the",
+      "start": 119.23941,
+      "end": 119.719406
+    },
+    {
+      "word": "image",
+      "start": 119.719406,
+      "end": 119.999405
+    },
+    {
+      "word": "analysis",
+      "start": 119.999405,
+      "end": 120.37941
+    },
+    {
+      "word": "for",
+      "start": 120.37941,
+      "end": 120.73941
+    },
+    {
+      "word": "this",
+      "start": 120.73941,
+      "end": 121.0594
+    },
+    {
+      "word": "couch",
+      "start": 121.0594,
+      "end": 121.31941
+    },
+    {
+      "word": "will",
+      "start": 121.31941,
+      "end": 121.51941
+    },
+    {
+      "word": "be",
+      "start": 121.51941,
+      "end": 121.61941
+    },
+    {
+      "word": "different.",
+      "start": 121.61941,
+      "end": 121.999405
+    },
+    {
+      "word": "And",
+      "start": 122.37941,
+      "end": 122.51941
+    },
+    {
+      "word": "we",
+      "start": 122.51941,
+      "end": 122.61941
+    },
+    {
+      "word": "provide",
+      "start": 122.61941,
+      "end": 122.95941
+    },
+    {
+      "word": "different",
+      "start": 122.95941,
+      "end": 123.31941
+    },
+    {
+      "word": "properties.",
+      "start": 123.31941,
+      "end": 123.83941
+    },
+    {
+      "word": "So",
+      "start": 123.999405,
+      "end": 124.219406
+    },
+    {
+      "word": "let's",
+      "start": 124.219406,
+      "end": 124.7794
+    },
+    {
+      "word": "say",
+      "start": 124.7794,
+      "end": 124.9194
+    },
+    {
+      "word": "that",
+      "start": 124.9194,
+      "end": 125.139404
+    },
+    {
+      "word": "I",
+      "start": 125.139404,
+      "end": 125.33941
+    },
+    {
+      "word": "select",
+      "start": 125.33941,
+      "end": 125.81941
+    },
+    {
+      "word": "couch",
+      "start": 125.81941,
+      "end": 126.2794
+    },
+    {
+      "word": "length,",
+      "start": 126.2794,
+      "end": 127.11941
+    },
+    {
+      "word": "which",
+      "start": 127.11941,
+      "end": 127.87941
+    },
+    {
+      "word": "gives",
+      "start": 127.87941,
+      "end": 128.4194
+    },
+    {
+      "word": "me",
+      "start": 128.4194,
+      "end": 128.59941
+    },
+    {
+      "word": "this",
+      "start": 128.59941,
+      "end": 128.87941
+    },
+    {
+      "word": "dynamic",
+      "start": 128.87941,
+      "end": 129.23941
+    },
+    {
+      "word": "UI.",
+      "start": 129.23941,
+      "end": 129.5594
+    },
+    {
+      "word": "And",
+      "start": 129.6394,
+      "end": 129.79941
+    },
+    {
+      "word": "now",
+      "start": 129.79941,
+      "end": 129.9394
+    },
+    {
+      "word": "I",
+      "start": 129.9394,
+      "end": 130.2194
+    },
+    {
+      "word": "can",
+      "start": 130.2194,
+      "end": 130.37941
+    },
+    {
+      "word": "actually",
+      "start": 130.37941,
+      "end": 130.65941
+    },
+    {
+      "word": "drag",
+      "start": 130.65941,
+      "end": 131.17941
+    },
+    {
+      "word": "one",
+      "start": 131.17941,
+      "end": 131.51941
+    },
+    {
+      "word": "of",
+      "start": 131.51941,
+      "end": 131.61942
+    },
+    {
+      "word": "the",
+      "start": 131.61942,
+      "end": 131.7594
+    },
+    {
+      "word": "sides.",
+      "start": 131.7594,
+      "end": 132.1394
+    },
+    {
+      "word": "Oh,",
+      "start": 132.23941,
+      "end": 133.0794
+    },
+    {
+      "word": "man!",
+      "start": 133.0794,
+      "end": 133.5794
+    },
+    {
+      "word": "And",
+      "start": 134.61942,
+      "end": 134.7594
+    },
+    {
+      "word": "we",
+      "start": 134.7594,
+      "end": 134.87941
+    },
+    {
+      "word": "have",
+      "start": 134.87941,
+      "end": 135.01941
+    },
+    {
+      "word": "a",
+      "start": 135.01941,
+      "end": 135.15941
+    },
+    {
+      "word": "simulation",
+      "start": 135.15941,
+      "end": 135.5594
+    },
+    {
+      "word": "of",
+      "start": 135.5594,
+      "end": 136.09941
+    },
+    {
+      "word": "the",
+      "start": 136.09941,
+      "end": 136.2594
+    },
+    {
+      "word": "real-time",
+      "start": 136.2594,
+      "end": 136.61942
+    },
+    {
+      "word": "editing.",
+      "start": 136.61942,
+      "end": 136.9794
+    },
+    {
+      "word": "It's",
+      "start": 137.01941,
+      "end": 137.1994
+    },
+    {
+      "word": "not",
+      "start": 137.1994,
+      "end": 137.29941
+    },
+    {
+      "word": "perfect,",
+      "start": 137.29941,
+      "end": 137.87941
+    },
+    {
+      "word": "right?",
+      "start": 137.87941,
+      "end": 138.01941
+    },
+    {
+      "word": "It's",
+      "start": 138.4394,
+      "end": 138.67941
+    },
+    {
+      "word": "just",
+      "start": 138.67941,
+      "end": 138.7794
+    },
+    {
+      "word": "a",
+      "start": 138.7794,
+      "end": 138.9794
+    },
+    {
+      "word": "preview.",
+      "start": 138.9794,
+      "end": 139.2794
+    },
+    {
+      "word": "And",
+      "start": 139.95941,
+      "end": 140.11942
+    },
+    {
+      "word": "then",
+      "start": 140.11942,
+      "end": 140.2794
+    },
+    {
+      "word": "when",
+      "start": 140.2794,
+      "end": 140.5594
+    },
+    {
+      "word": "I",
+      "start": 140.5594,
+      "end": 140.65941
+    },
+    {
+      "word": "click",
+      "start": 140.65941,
+      "end": 140.9194
+    },
+    {
+      "word": "Apply,",
+      "start": 140.9194,
+      "end": 141.2594
+    },
+    {
+      "word": "we",
+      "start": 141.2594,
+      "end": 142.1394
+    },
+    {
+      "word": "send",
+      "start": 142.1394,
+      "end": 142.39941
+    },
+    {
+      "word": "that",
+      "start": 142.39941,
+      "end": 142.5594
+    },
+    {
+      "word": "information",
+      "start": 142.5594,
+      "end": 142.83942
+    },
+    {
+      "word": "again",
+      "start": 142.83942,
+      "end": 143.2794
+    },
+    {
+      "word": "to",
+      "start": 143.2794,
+      "end": 143.5394
+    },
+    {
+      "word": "the",
+      "start": 143.5394,
+      "end": 143.65941
+    },
+    {
+      "word": "image",
+      "start": 143.65941,
+      "end": 143.81941
+    },
+    {
+      "word": "models.",
+      "start": 143.81941,
+      "end": 144.7594
+    },
+    {
+      "word": "and",
+      "start": 144.59941,
+      "end": 144.7194
+    },
+    {
+      "word": "the",
+      "start": 144.7194,
+      "end": 144.83942
+    },
+    {
+      "word": "result",
+      "start": 144.83942,
+      "end": 145.15941
+    },
+    {
+      "word": "is",
+      "start": 145.15941,
+      "end": 145.4194
+    },
+    {
+      "word": "pixel",
+      "start": 145.4194,
+      "end": 145.67941
+    },
+    {
+      "word": "perfect.",
+      "start": 145.67941,
+      "end": 146.2794
+    },
+    {
+      "word": "What?",
+      "start": 146.37941,
+      "end": 146.61942
+    },
+    {
+      "word": "Kelsey,",
+      "start": 148.79941,
+      "end": 149.51941
+    },
+    {
+      "word": "I",
+      "start": 149.51941,
+      "end": 149.5794
+    },
+    {
+      "word": "design",
+      "start": 149.5794,
+      "end": 149.9394
+    },
+    {
+      "word": "furniture.",
+      "start": 149.9394,
+      "end": 150.5594
+    },
+    {
+      "word": "Yeah.",
+      "start": 150.9394,
+      "end": 151.09941
+    },
+    {
+      "word": "And",
+      "start": 151.23941,
+      "end": 151.4194
+    },
+    {
+      "word": "usually",
+      "start": 151.4194,
+      "end": 151.7794
+    },
+    {
+      "word": "trying",
+      "start": 151.7794,
+      "end": 152.17941
+    },
+    {
+      "word": "to",
+      "start": 152.17941,
+      "end": 152.33942
+    },
+    {
+      "word": "change",
+      "start": 152.33942,
+      "end": 152.67941
+    },
+    {
+      "word": "a",
+      "start": 152.67941,
+      "end": 152.9194
+    },
+    {
+      "word": "sofa",
+      "start": 152.9194,
+      "end": 153.2194
+    },
+    {
+      "word": "to",
+      "start": 153.2194,
+      "end": 153.4394
+    },
+    {
+      "word": "a",
+      "start": 153.4394,
+      "end": 153.5794
+    },
+    {
+      "word": "chair",
+      "start": 153.5794,
+      "end": 153.8194
+    },
+    {
+      "word": "takes",
+      "start": 153.89941,
+      "end": 154.2194
+    },
+    {
+      "word": "a",
+      "start": 154.2194,
+      "end": 154.39941
+    },
+    {
+      "word": "room",
+      "start": 154.39941,
+      "end": 154.61942
+    },
+    {
+      "word": "full",
+      "start": 154.61942,
+      "end": 154.7194
+    },
+    {
+      "word": "of",
+      "start": 154.7194,
+      "end": 154.8594
+    },
+    {
+      "word": "people",
+      "start": 154.8594,
+      "end": 155.2194
+    },
+    {
+      "word": "and",
+      "start": 155.2194,
+      "end": 155.5794
+    },
+    {
+      "word": "agreements",
+      "start": 155.5794,
+      "end": 155.9194
+    },
+    {
+      "word": "and",
+      "start": 155.9194,
+      "end": 156.3194
+    },
+    {
+      "word": "all",
+      "start": 156.3194,
+      "end": 156.4794
+    },
+    {
+      "word": "this",
+      "start": 156.4794,
+      "end": 156.6394
+    },
+    {
+      "word": "stuff.",
+      "start": 156.6394,
+      "end": 157.01941
+    },
+    {
+      "word": "But",
+      "start": 157.2794,
+      "end": 157.4194
+    },
+    {
+      "word": "to",
+      "start": 157.4194,
+      "end": 157.55942
+    },
+    {
+      "word": "be",
+      "start": 157.55942,
+      "end": 157.67941
+    },
+    {
+      "word": "able",
+      "start": 157.67941,
+      "end": 157.8594
+    },
+    {
+      "word": "to",
+      "start": 157.8594,
+      "end": 157.9994
+    },
+    {
+      "word": "do",
+      "start": 157.9994,
+      "end": 158.17941
+    },
+    {
+      "word": "it",
+      "start": 158.17941,
+      "end": 158.2794
+    },
+    {
+      "word": "with",
+      "start": 158.2794,
+      "end": 158.4194
+    },
+    {
+      "word": "a...",
+      "start": 158.4194,
+      "end": 159.01941
+    },
+    {
+      "word": "Imagine.",
+      "start": 159.1994,
+      "end": 160.39941
+    },
+    {
+      "word": "Time",
+      "start": 160.67941,
+      "end": 160.89941
+    },
+    {
+      "word": "to",
+      "start": 160.89941,
+      "end": 161.01941
+    },
+    {
+      "word": "make",
+      "start": 161.01941,
+      "end": 161.17941
+    },
+    {
+      "word": "a",
+      "start": 161.17941,
+      "end": 161.29941
+    },
+    {
+      "word": "new",
+      "start": 161.29941,
+      "end": 161.37941
+    },
+    {
+      "word": "furniture",
+      "start": 161.37941,
+      "end": 161.73941
+    },
+    {
+      "word": "collection.",
+      "start": 161.73941,
+      "end": 162.2194
+    },
+    {
+      "word": "Just",
+      "start": 162.5394,
+      "end": 162.67941
+    },
+    {
+      "word": "to",
+      "start": 162.67941,
+      "end": 162.83942
+    },
+    {
+      "word": "drag",
+      "start": 162.83942,
+      "end": 163.17941
+    },
+    {
+      "word": "it",
+      "start": 163.17941,
+      "end": 163.55942
+    },
+    {
+      "word": "into",
+      "start": 163.55942,
+      "end": 163.9194
+    },
+    {
+      "word": "a",
+      "start": 163.9194,
+      "end": 164.4394
+    },
+    {
+      "word": "chair.",
+      "start": 164.4394,
+      "end": 164.67941
+    },
+    {
+      "word": "It's",
+      "start": 164.9794,
+      "end": 165.2594
+    },
+    {
+      "word": "crazy.",
+      "start": 165.2594,
+      "end": 165.67941
+    },
+    {
+      "word": "This",
+      "start": 166.1394,
+      "end": 166.3594
+    },
+    {
+      "word": "is",
+      "start": 166.3594,
+      "end": 166.4994
+    },
+    {
+      "word": "also",
+      "start": 166.4994,
+      "end": 166.7594
+    },
+    {
+      "word": "great",
+      "start": 166.7594,
+      "end": 167.4194
+    },
+    {
+      "word": "for",
+      "start": 167.4194,
+      "end": 167.6994
+    },
+    {
+      "word": "body",
+      "start": 167.6994,
+      "end": 168.09941
+    },
+    {
+      "word": "posing.",
+      "start": 168.09941,
+      "end": 168.4794
+    },
+    {
+      "word": "So",
+      "start": 169.0394,
+      "end": 169.2194
+    },
+    {
+      "word": "let's",
+      "start": 169.2194,
+      "end": 169.61942
+    },
+    {
+      "word": "say",
+      "start": 169.61942,
+      "end": 169.7594
+    },
+    {
+      "word": "I",
+      "start": 169.7594,
+      "end": 169.9994
+    },
+    {
+      "word": "have",
+      "start": 169.9994,
+      "end": 170.1994
+    },
+    {
+      "word": "this",
+      "start": 170.1994,
+      "end": 170.45941
+    },
+    {
+      "word": "image.",
+      "start": 170.45941,
+      "end": 170.8194
+    },
+    {
+      "word": "It's",
+      "start": 171.17941,
+      "end": 171.4394
+    },
+    {
+      "word": "almost",
+      "start": 171.4394,
+      "end": 171.7594
+    },
+    {
+      "word": "perfect.",
+      "start": 171.7594,
+      "end": 172.2594
+    },
+    {
+      "word": "But",
+      "start": 171.7594,
+      "end": 172.8194
+    },
+    {
+      "word": "to",
+      "start": 172.8194,
+      "end": 173.09941
+    },
+    {
+      "word": "do",
+      "start": 173.09941,
+      "end": 173.2794
+    },
+    {
+      "word": "small",
+      "start": 173.2794,
+      "end": 173.7194
+    },
+    {
+      "word": "tweaks,",
+      "start": 173.7194,
+      "end": 174.2194
+    },
+    {
+      "word": "I",
+      "start": 174.2794,
+      "end": 174.4394
+    },
+    {
+      "word": "can",
+      "start": 174.4394,
+      "end": 174.59941
+    },
+    {
+      "word": "go",
+      "start": 174.59941,
+      "end": 174.7194
+    },
+    {
+      "word": "to",
+      "start": 174.7194,
+      "end": 174.89941
+    },
+    {
+      "word": "the",
+      "start": 174.89941,
+      "end": 175.01941
+    },
+    {
+      "word": "person,",
+      "start": 175.01941,
+      "end": 175.6994
+    },
+    {
+      "word": "select",
+      "start": 175.6994,
+      "end": 176.15941
+    },
+    {
+      "word": "Arms",
+      "start": 176.15941,
+      "end": 176.55942
+    },
+    {
+      "word": "Position,",
+      "start": 176.55942,
+      "end": 177.2194
+    },
+    {
+      "word": "and",
+      "start": 176.9794,
+      "end": 177.65941
+    },
+    {
+      "word": "then",
+      "start": 177.65941,
+      "end": 177.79941
+    },
+    {
+      "word": "we",
+      "start": 177.79941,
+      "end": 178.09941
+    },
+    {
+      "word": "create",
+      "start": 178.09941,
+      "end": 178.65941
+    },
+    {
+      "word": "control",
+      "start": 178.65941,
+      "end": 179.0794
+    },
+    {
+      "word": "points.",
+      "start": 179.0794,
+      "end": 179.4994
+    },
+    {
+      "word": "Almost",
+      "start": 179.4394,
+      "end": 180.05942
+    },
+    {
+      "word": "like",
+      "start": 180.05942,
+      "end": 180.3594
+    },
+    {
+      "word": "a",
+      "start": 180.3594,
+      "end": 180.5794
+    },
+    {
+      "word": "light",
+      "start": 180.5794,
+      "end": 180.9794
+    },
+    {
+      "word": "version",
+      "start": 180.9794,
+      "end": 181.3194
+    },
+    {
+      "word": "of",
+      "start": 181.3194,
+      "end": 181.65941
+    },
+    {
+      "word": "Puppet",
+      "start": 181.65941,
+      "end": 182.15941
+    },
+    {
+      "word": "Warp.",
+      "start": 182.15941,
+      "end": 183.3594
+    },
+    {
+      "word": "What?",
+      "start": 182.87941,
+      "end": 184.17941
+    },
+    {
+      "word": "And",
+      "start": 184.9194,
+      "end": 185.15941
+    },
+    {
+      "word": "it's",
+      "start": 185.19882,
+      "end": 185.43881
+    },
+    {
+      "word": "fun.",
+      "start": 185.43881,
+      "end": 185.73882
+    },
+    {
+      "word": "It's",
+      "start": 185.37881,
+      "end": 185.85881
+    },
+    {
+      "word": "like",
+      "start": 185.85881,
+      "end": 186.01881
+    },
+    {
+      "word": "those",
+      "start": 186.01881,
+      "end": 186.27881
+    },
+    {
+      "word": "paper",
+      "start": 186.27881,
+      "end": 186.65881
+    },
+    {
+      "word": "dolls,",
+      "start": 186.65881,
+      "end": 187.07881
+    },
+    {
+      "word": "right,",
+      "start": 187.07881,
+      "end": 187.29881
+    },
+    {
+      "word": "that",
+      "start": 187.29881,
+      "end": 187.45882
+    },
+    {
+      "word": "people",
+      "start": 187.45882,
+      "end": 187.77881
+    },
+    {
+      "word": "play",
+      "start": 187.77881,
+      "end": 188.03882
+    },
+    {
+      "word": "with.",
+      "start": 188.03882,
+      "end": 188.45882
+    },
+    {
+      "word": "And",
+      "start": 188.37881,
+      "end": 188.97882
+    },
+    {
+      "word": "then",
+      "start": 188.97882,
+      "end": 189.17882
+    },
+    {
+      "word": "also",
+      "start": 189.17882,
+      "end": 189.49881
+    },
+    {
+      "word": "this",
+      "start": 189.49881,
+      "end": 189.81882
+    },
+    {
+      "word": "side,",
+      "start": 189.81882,
+      "end": 190.0588
+    },
+    {
+      "word": "let's",
+      "start": 190.0588,
+      "end": 190.25882
+    },
+    {
+      "word": "change",
+      "start": 190.25882,
+      "end": 190.53882
+    },
+    {
+      "word": "a",
+      "start": 190.53882,
+      "end": 190.67882
+    },
+    {
+      "word": "little",
+      "start": 190.67882,
+      "end": 190.81882
+    },
+    {
+      "word": "bit.",
+      "start": 190.81882,
+      "end": 191.33882
+    },
+    {
+      "word": "Again,",
+      "start": 191.87881,
+      "end": 192.41881
+    },
+    {
+      "word": "it's",
+      "start": 192.41881,
+      "end": 192.49881
+    },
+    {
+      "word": "not",
+      "start": 192.49881,
+      "end": 192.63881
+    },
+    {
+      "word": "perfect,",
+      "start": 192.63881,
+      "end": 193.21881
+    },
+    {
+      "word": "but",
+      "start": 193.21881,
+      "end": 193.35881
+    },
+    {
+      "word": "it's",
+      "start": 193.35881,
+      "end": 193.57881
+    },
+    {
+      "word": "just",
+      "start": 193.57881,
+      "end": 193.69882
+    },
+    {
+      "word": "a",
+      "start": 193.69882,
+      "end": 193.83882
+    },
+    {
+      "word": "preview",
+      "start": 193.83882,
+      "end": 194.19882
+    },
+    {
+      "word": "that",
+      "start": 194.19882,
+      "end": 194.89882
+    },
+    {
+      "word": "we",
+      "start": 194.89882,
+      "end": 195.13881
+    },
+    {
+      "word": "send",
+      "start": 195.13881,
+      "end": 195.37881
+    },
+    {
+      "word": "all",
+      "start": 195.37881,
+      "end": 195.67882
+    },
+    {
+      "word": "the",
+      "start": 195.67882,
+      "end": 195.77881
+    },
+    {
+      "word": "information",
+      "start": 195.77881,
+      "end": 196.17882
+    },
+    {
+      "word": "to",
+      "start": 196.17882,
+      "end": 196.41882
+    },
+    {
+      "word": "the",
+      "start": 196.41882,
+      "end": 196.53882
+    },
+    {
+      "word": "image",
+      "start": 196.53882,
+      "end": 196.73882
+    },
+    {
+      "word": "models,",
+      "start": 196.73882,
+      "end": 197.3388
+    },
+    {
+      "word": "and",
+      "start": 197.3388,
+      "end": 197.75882
+    },
+    {
+      "word": "the",
+      "start": 197.75882,
+      "end": 197.85881
+    },
+    {
+      "word": "result",
+      "start": 197.85881,
+      "end": 198.19882
+    },
+    {
+      "word": "follows.",
+      "start": 198.19882,
+      "end": 198.8388
+    },
+    {
+      "word": "What?",
+      "start": 198.77881,
+      "end": 199.79881
+    },
+    {
+      "word": "That",
+      "start": 200.91882,
+      "end": 201.13881
+    },
+    {
+      "word": "control",
+      "start": 201.13881,
+      "end": 201.67882
+    },
+    {
+      "word": "is",
+      "start": 201.67882,
+      "end": 201.95882
+    },
+    {
+      "word": "insane.",
+      "start": 201.95882,
+      "end": 202.91882
+    },
+    {
+      "word": "Can",
+      "start": 204.51881,
+      "end": 204.67882
+    },
+    {
+      "word": "you",
+      "start": 204.67882,
+      "end": 204.79881
+    },
+    {
+      "word": "give",
+      "start": 204.79881,
+      "end": 204.97882
+    },
+    {
+      "word": "me",
+      "start": 204.97882,
+      "end": 205.13881
+    },
+    {
+      "word": "more",
+      "start": 205.13881,
+      "end": 205.43881
+    },
+    {
+      "word": "muscles?",
+      "start": 205.43881,
+      "end": 206.17882
+    },
+    {
+      "word": "I",
+      "start": 206.87881,
+      "end": 206.89882
+    },
+    {
+      "word": "want",
+      "start": 206.89882,
+      "end": 206.91882
+    },
+    {
+      "word": "more",
+      "start": 206.91882,
+      "end": 207.17882
+    },
+    {
+      "word": "muscles",
+      "start": 207.17882,
+      "end": 207.5588
+    },
+    {
+      "word": "on",
+      "start": 207.5588,
+      "end": 207.77881
+    },
+    {
+      "word": "my",
+      "start": 207.77881,
+      "end": 207.93881
+    },
+    {
+      "word": "pictures.",
+      "start": 207.93881,
+      "end": 208.47882
+    },
+    {
+      "word": "Okay,",
+      "start": 208.57881,
+      "end": 209.27881
+    },
+    {
+      "word": "you",
+      "start": 209.27881,
+      "end": 209.29881
+    },
+    {
+      "word": "got",
+      "start": 209.29881,
+      "end": 209.43881
+    },
+    {
+      "word": "it.",
+      "start": 209.43881,
+      "end": 209.79881
+    },
+    {
+      "word": "So",
+      "start": 209.41882,
+      "end": 210.23882
+    },
+    {
+      "word": "for",
+      "start": 210.23882,
+      "end": 211.07881
+    },
+    {
+      "word": "this",
+      "start": 211.07881,
+      "end": 211.45882
+    },
+    {
+      "word": "one,",
+      "start": 211.45882,
+      "end": 212.35881
+    },
+    {
+      "word": "I'm",
+      "start": 212.35881,
+      "end": 213.01881
+    },
+    {
+      "word": "doing",
+      "start": 213.01881,
+      "end": 213.21881
+    },
+    {
+      "word": "an",
+      "start": 213.21881,
+      "end": 213.37881
+    },
+    {
+      "word": "advertisement",
+      "start": 213.37881,
+      "end": 213.87881
+    },
+    {
+      "word": "for",
+      "start": 213.87881,
+      "end": 214.09882
+    },
+    {
+      "word": "a",
+      "start": 214.09882,
+      "end": 214.23882
+    },
+    {
+      "word": "gym.",
+      "start": 214.23882,
+      "end": 214.65881
+    },
+    {
+      "word": "This",
+      "start": 215.95882,
+      "end": 216.17882
+    },
+    {
+      "word": "is",
+      "start": 216.17882,
+      "end": 216.29881
+    },
+    {
+      "word": "the",
+      "start": 216.29881,
+      "end": 216.43881
+    },
+    {
+      "word": "second",
+      "start": 216.43881,
+      "end": 216.57881
+    },
+    {
+      "word": "time",
+      "start": 216.57881,
+      "end": 216.91882
+    },
+    {
+      "word": "you've",
+      "start": 216.91882,
+      "end": 217.11882
+    },
+    {
+      "word": "done",
+      "start": 217.11882,
+      "end": 217.23882
+    },
+    {
+      "word": "that.",
+      "start": 217.23882,
+      "end": 217.39882
+    },
+    {
+      "word": "I",
+      "start": 216.97882,
+      "end": 217.5588
+    },
+    {
+      "word": "know.",
+      "start": 217.5588,
+      "end": 218.0588
+    },
+    {
+      "word": "You",
+      "start": 217.89882,
+      "end": 218.51881
+    },
+    {
+      "word": "got",
+      "start": 218.51881,
+      "end": 218.73882
+    },
+    {
+      "word": "it.",
+      "start": 218.73882,
+      "end": 219.5588
+    },
+    {
+      "word": "Then",
+      "start": 219.5588,
+      "end": 220.25882
+    },
+    {
+      "word": "they",
+      "start": 220.25882,
+      "end": 220.5588
+    },
+    {
+      "word": "want",
+      "start": 220.5588,
+      "end": 220.71881
+    },
+    {
+      "word": "to",
+      "start": 220.71881,
+      "end": 220.85881
+    },
+    {
+      "word": "change",
+      "start": 220.85881,
+      "end": 221.13881
+    },
+    {
+      "word": "his",
+      "start": 221.13881,
+      "end": 221.57881
+    },
+    {
+      "word": "muscles.",
+      "start": 221.57881,
+      "end": 222.31882
+    },
+    {
+      "word": "So",
+      "start": 222.09882,
+      "end": 222.37881
+    },
+    {
+      "word": "I",
+      "start": 222.37881,
+      "end": 222.63881
+    },
+    {
+      "word": "click",
+      "start": 222.63881,
+      "end": 223.21881
+    },
+    {
+      "word": "on",
+      "start": 223.21881,
+      "end": 223.41882
+    },
+    {
+      "word": "the",
+      "start": 223.41882,
+      "end": 223.51881
+    },
+    {
+      "word": "person",
+      "start": 223.51881,
+      "end": 223.93881
+    },
+    {
+      "word": "and",
+      "start": 223.93881,
+      "end": 224.47882
+    },
+    {
+      "word": "select",
+      "start": 224.47882,
+      "end": 224.8388
+    },
+    {
+      "word": "biceps",
+      "start": 224.8388,
+      "end": 225.57881
+    },
+    {
+      "word": "size.",
+      "start": 225.57881,
+      "end": 226.35881
+    },
+    {
+      "word": "Yeah,",
+      "start": 225.77881,
+      "end": 226.67882
+    },
+    {
+      "word": "that's",
+      "start": 226.67882,
+      "end": 226.97882
+    },
+    {
+      "word": "the",
+      "start": 226.97882,
+      "end": 226.99881
+    },
+    {
+      "word": "first",
+      "start": 226.99881,
+      "end": 227.29881
+    },
+    {
+      "word": "thing",
+      "start": 227.29881,
+      "end": 227.43881
+    },
+    {
+      "word": "I",
+      "start": 227.43881,
+      "end": 227.59882
+    },
+    {
+      "word": "thought",
+      "start": 227.59882,
+      "end": 227.8388
+    },
+    {
+      "word": "of.",
+      "start": 227.8388,
+      "end": 228.25882
+    },
+    {
+      "word": "So",
+      "start": 228.61882,
+      "end": 229.29881
+    },
+    {
+      "word": "here",
+      "start": 229.29881,
+      "end": 229.5588
+    },
+    {
+      "word": "we",
+      "start": 229.5588,
+      "end": 229.71881
+    },
+    {
+      "word": "have",
+      "start": 229.71881,
+      "end": 229.89882
+    },
+    {
+      "word": "two",
+      "start": 229.89882,
+      "end": 230.17882
+    },
+    {
+      "word": "different",
+      "start": 230.17882,
+      "end": 231.19882
+    },
+    {
+      "word": "dynamic",
+      "start": 231.19882,
+      "end": 231.71881
+    },
+    {
+      "word": "QI.",
+      "start": 231.71881,
+      "end": 232.13881
+    },
+    {
+      "word": "They",
+      "start": 232.09882,
+      "end": 232.73882
+    },
+    {
+      "word": "want",
+      "start": 232.73882,
+      "end": 232.91882
+    },
+    {
+      "word": "something",
+      "start": 232.91882,
+      "end": 233.19882
+    },
+    {
+      "word": "different",
+      "start": 233.19882,
+      "end": 233.53882
+    },
+    {
+      "word": "here,",
+      "start": 233.53882,
+      "end": 233.99881
+    },
+    {
+      "word": "okay?",
+      "start": 233.99881,
+      "end": 234.35881
+    },
+    {
+      "word": "The",
+      "start": 234.81882,
+      "end": 234.99881
+    },
+    {
+      "word": "one",
+      "start": 234.99881,
+      "end": 235.3388
+    },
+    {
+      "word": "side",
+      "start": 235.3388,
+      "end": 235.65881
+    },
+    {
+      "word": "will",
+      "start": 235.65881,
+      "end": 235.87881
+    },
+    {
+      "word": "be",
+      "start": 235.87881,
+      "end": 235.97882
+    },
+    {
+      "word": "small,",
+      "start": 235.97882,
+      "end": 236.57881
+    },
+    {
+      "word": "the",
+      "start": 236.57881,
+      "end": 236.97882
+    },
+    {
+      "word": "other",
+      "start": 236.97882,
+      "end": 237.3388
+    },
+    {
+      "word": "one",
+      "start": 237.3388,
+      "end": 237.5588
+    },
+    {
+      "word": "will",
+      "start": 237.5588,
+      "end": 237.69882
+    },
+    {
+      "word": "be",
+      "start": 237.69882,
+      "end": 237.79881
+    },
+    {
+      "word": "bigger.",
+      "start": 237.79881,
+      "end": 238.31882
+    },
+    {
+      "word": "When",
+      "start": 240.37881,
+      "end": 240.59882
+    },
+    {
+      "word": "we",
+      "start": 240.59882,
+      "end": 240.73882
+    },
+    {
+      "word": "click",
+      "start": 240.73882,
+      "end": 240.95882
+    },
+    {
+      "word": "Apply,",
+      "start": 240.95882,
+      "end": 241.53882
+    },
+    {
+      "word": "we're",
+      "start": 241.53882,
+      "end": 241.8388
+    },
+    {
+      "word": "sending",
+      "start": 241.8388,
+      "end": 242.13881
+    },
+    {
+      "word": "those",
+      "start": 242.13881,
+      "end": 242.47882
+    },
+    {
+      "word": "different",
+      "start": 242.47882,
+      "end": 243.01881
+    },
+    {
+      "word": "instructions",
+      "start": 243.01881,
+      "end": 244.25882
+    },
+    {
+      "word": "for",
+      "start": 244.25882,
+      "end": 244.59882
+    },
+    {
+      "word": "the",
+      "start": 244.59882,
+      "end": 244.73882
+    },
+    {
+      "word": "image",
+      "start": 244.73882,
+      "end": 244.8988
+    },
+    {
+      "word": "model.",
+      "start": 244.8988,
+      "end": 245.31882
+    },
+    {
+      "word": "And",
+      "start": 245.53882,
+      "end": 245.69882
+    },
+    {
+      "word": "there",
+      "start": 245.69882,
+      "end": 245.87881
+    },
+    {
+      "word": "you",
+      "start": 245.87881,
+      "end": 245.95882
+    },
+    {
+      "word": "go.",
+      "start": 245.95882,
+      "end": 246.07881
+    },
+    {
+      "word": "You",
+      "start": 246.41882,
+      "end": 246.79881
+    },
+    {
+      "word": "know,",
+      "start": 246.79881,
+      "end": 247.53882
+    },
+    {
+      "word": "it's",
+      "start": 247.53882,
+      "end": 247.91882
+    },
+    {
+      "word": "crazy.",
+      "start": 247.91882,
+      "end": 248.17882
+    },
+    {
+      "word": "I",
+      "start": 248.53882,
+      "end": 248.73882
+    },
+    {
+      "word": "thought",
+      "start": 248.73882,
+      "end": 249.1188
+    },
+    {
+      "word": "about",
+      "start": 249.1188,
+      "end": 249.43881
+    },
+    {
+      "word": "it,",
+      "start": 249.43881,
+      "end": 249.69882
+    },
+    {
+      "word": "and",
+      "start": 249.69882,
+      "end": 249.8988
+    },
+    {
+      "word": "he",
+      "start": 249.8988,
+      "end": 250.03882
+    },
+    {
+      "word": "had",
+      "start": 250.03882,
+      "end": 250.31882
+    },
+    {
+      "word": "it",
+      "start": 250.31882,
+      "end": 250.45882
+    },
+    {
+      "word": "up",
+      "start": 250.45882,
+      "end": 250.63882
+    },
+    {
+      "word": "next.",
+      "start": 250.63882,
+      "end": 250.95882
+    },
+    {
+      "word": "This",
+      "start": 250.53882,
+      "end": 251.15881
+    },
+    {
+      "word": "is",
+      "start": 251.15881,
+      "end": 251.6188
+    },
+    {
+      "word": "crazy.",
+      "start": 251.6188,
+      "end": 251.8988
+    },
+    {
+      "word": "I",
+      "start": 252.51881,
+      "end": 252.67882
+    },
+    {
+      "word": "swear,",
+      "start": 252.67882,
+      "end": 253.25882
+    },
+    {
+      "word": "I",
+      "start": 253.25882,
+      "end": 253.47882
+    },
+    {
+      "word": "didn't",
+      "start": 253.47882,
+      "end": 253.71881
+    },
+    {
+      "word": "know",
+      "start": 253.71881,
+      "end": 253.85883
+    },
+    {
+      "word": "anything",
+      "start": 253.85883,
+      "end": 254.15881
+    },
+    {
+      "word": "about",
+      "start": 254.15881,
+      "end": 254.45882
+    },
+    {
+      "word": "this.",
+      "start": 254.45882,
+      "end": 254.73882
+    },
+    {
+      "word": "This",
+      "start": 254.21881,
+      "end": 254.85883
+    },
+    {
+      "word": "is",
+      "start": 254.85883,
+      "end": 255.01881
+    },
+    {
+      "word": "nuts.",
+      "start": 255.01881,
+      "end": 255.17882
+    },
+    {
+      "word": "I",
+      "start": 254.77881,
+      "end": 255.37881
+    },
+    {
+      "word": "want",
+      "start": 255.37881,
+      "end": 255.53882
+    },
+    {
+      "word": "more",
+      "start": 255.53882,
+      "end": 255.69882
+    },
+    {
+      "word": "muscles",
+      "start": 255.69882,
+      "end": 256.0188
+    },
+    {
+      "word": "in",
+      "start": 256.0188,
+      "end": 256.35883
+    },
+    {
+      "word": "all",
+      "start": 256.35883,
+      "end": 256.6188
+    },
+    {
+      "word": "my",
+      "start": 256.6188,
+      "end": 256.75882
+    },
+    {
+      "word": "photos.",
+      "start": 256.75882,
+      "end": 257.0588
+    },
+    {
+      "word": "Nice.",
+      "start": 260.13882,
+      "end": 260.3788
+    },
+    {
+      "word": "So,",
+      "start": 260.13882,
+      "end": 260.85883
+    },
+    {
+      "word": "the",
+      "start": 260.85883,
+      "end": 261.3388
+    },
+    {
+      "word": "last",
+      "start": 261.3388,
+      "end": 261.6588
+    },
+    {
+      "word": "one.",
+      "start": 261.6588,
+      "end": 261.85883
+    },
+    {
+      "word": "Let's",
+      "start": 261.9588,
+      "end": 262.19882
+    },
+    {
+      "word": "take",
+      "start": 262.19882,
+      "end": 262.35883
+    },
+    {
+      "word": "this",
+      "start": 262.35883,
+      "end": 262.53882
+    },
+    {
+      "word": "to",
+      "start": 262.53882,
+      "end": 262.69882
+    },
+    {
+      "word": "the",
+      "start": 262.69882,
+      "end": 262.81882
+    },
+    {
+      "word": "next",
+      "start": 262.81882,
+      "end": 262.97882
+    },
+    {
+      "word": "level.",
+      "start": 262.97882,
+      "end": 263.3388
+    },
+    {
+      "word": "by",
+      "start": 264.09882,
+      "end": 264.1588
+    },
+    {
+      "word": "performing",
+      "start": 264.1588,
+      "end": 264.6188
+    },
+    {
+      "word": "multiple",
+      "start": 264.6188,
+      "end": 264.9988
+    },
+    {
+      "word": "changes",
+      "start": 264.9988,
+      "end": 265.9988
+    },
+    {
+      "word": "at",
+      "start": 265.9988,
+      "end": 266.19882
+    },
+    {
+      "word": "the",
+      "start": 266.19882,
+      "end": 266.29883
+    },
+    {
+      "word": "same",
+      "start": 266.29883,
+      "end": 266.4588
+    },
+    {
+      "word": "time.",
+      "start": 266.4588,
+      "end": 266.8988
+    },
+    {
+      "word": "So",
+      "start": 266.8788,
+      "end": 267.23883
+    },
+    {
+      "word": "I",
+      "start": 267.23883,
+      "end": 267.2788
+    },
+    {
+      "word": "have",
+      "start": 267.2788,
+      "end": 267.3988
+    },
+    {
+      "word": "a",
+      "start": 267.3988,
+      "end": 267.4988
+    },
+    {
+      "word": "photo",
+      "start": 267.4988,
+      "end": 267.69882
+    },
+    {
+      "word": "of",
+      "start": 267.69882,
+      "end": 267.8388
+    },
+    {
+      "word": "my",
+      "start": 267.8388,
+      "end": 267.9988
+    },
+    {
+      "word": "cousin",
+      "start": 267.9988,
+      "end": 268.29883
+    },
+    {
+      "word": "here,",
+      "start": 268.29883,
+      "end": 268.73883
+    },
+    {
+      "word": "he's",
+      "start": 268.73883,
+      "end": 269.0588
+    },
+    {
+      "word": "not",
+      "start": 269.0588,
+      "end": 269.29883
+    },
+    {
+      "word": "happy",
+      "start": 269.29883,
+      "end": 269.67883
+    },
+    {
+      "word": "with",
+      "start": 269.67883,
+      "end": 269.97882
+    },
+    {
+      "word": "his",
+      "start": 269.97882,
+      "end": 270.17883
+    },
+    {
+      "word": "order,",
+      "start": 270.17883,
+      "end": 270.8388
+    },
+    {
+      "word": "so",
+      "start": 270.8388,
+      "end": 271.29883
+    },
+    {
+      "word": "let's",
+      "start": 271.29883,
+      "end": 271.8388
+    },
+    {
+      "word": "see",
+      "start": 271.8388,
+      "end": 271.9388
+    },
+    {
+      "word": "if",
+      "start": 271.9388,
+      "end": 272.0788
+    },
+    {
+      "word": "we",
+      "start": 272.0788,
+      "end": 272.1588
+    },
+    {
+      "word": "can",
+      "start": 272.1588,
+      "end": 272.29883
+    },
+    {
+      "word": "help",
+      "start": 272.29883,
+      "end": 272.5588
+    },
+    {
+      "word": "him.",
+      "start": 272.5588,
+      "end": 272.85883
+    },
+    {
+      "word": "I",
+      "start": 272.5588,
+      "end": 273.19882
+    },
+    {
+      "word": "can",
+      "start": 273.19882,
+      "end": 273.3388
+    },
+    {
+      "word": "go",
+      "start": 273.3388,
+      "end": 273.4588
+    },
+    {
+      "word": "to",
+      "start": 273.4588,
+      "end": 273.6188
+    },
+    {
+      "word": "the",
+      "start": 273.6188,
+      "end": 273.75882
+    },
+    {
+      "word": "beer",
+      "start": 273.75882,
+      "end": 273.8988
+    },
+    {
+      "word": "and",
+      "start": 273.8988,
+      "end": 274.4588
+    },
+    {
+      "word": "select",
+      "start": 274.4588,
+      "end": 274.85883
+    },
+    {
+      "word": "beer",
+      "start": 274.79822,
+      "end": 275.23822
+    },
+    {
+      "word": "volume.",
+      "start": 275.23822,
+      "end": 275.73822
+    },
+    {
+      "word": "And",
+      "start": 276.2182,
+      "end": 276.3782
+    },
+    {
+      "word": "we",
+      "start": 276.3782,
+      "end": 276.4782
+    },
+    {
+      "word": "can",
+      "start": 276.4782,
+      "end": 276.6382
+    },
+    {
+      "word": "see",
+      "start": 276.6382,
+      "end": 276.9382
+    },
+    {
+      "word": "where",
+      "start": 276.9382,
+      "end": 277.3782
+    },
+    {
+      "word": "the",
+      "start": 277.3782,
+      "end": 277.7782
+    },
+    {
+      "word": "beer",
+      "start": 277.7782,
+      "end": 278.01822
+    },
+    {
+      "word": "is",
+      "start": 278.01822,
+      "end": 278.4182
+    },
+    {
+      "word": "and",
+      "start": 278.4182,
+      "end": 278.9782
+    },
+    {
+      "word": "then",
+      "start": 278.9782,
+      "end": 279.0982
+    },
+    {
+      "word": "just",
+      "start": 279.0982,
+      "end": 279.29822
+    },
+    {
+      "word": "move",
+      "start": 279.29822,
+      "end": 279.5582
+    },
+    {
+      "word": "it",
+      "start": 279.5582,
+      "end": 279.6582
+    },
+    {
+      "word": "up.",
+      "start": 279.6582,
+      "end": 279.9182
+    },
+    {
+      "word": "For",
+      "start": 280.7182,
+      "end": 280.9382
+    },
+    {
+      "word": "the",
+      "start": 280.9382,
+      "end": 281.2182
+    },
+    {
+      "word": "burger,",
+      "start": 281.2182,
+      "end": 282.01822
+    },
+    {
+      "word": "just",
+      "start": 282.01822,
+      "end": 282.1782
+    },
+    {
+      "word": "like",
+      "start": 282.1782,
+      "end": 282.35822
+    },
+    {
+      "word": "the",
+      "start": 282.35822,
+      "end": 282.4982
+    },
+    {
+      "word": "couch,",
+      "start": 282.4982,
+      "end": 282.9782
+    },
+    {
+      "word": "I",
+      "start": 282.9782,
+      "end": 283.2782
+    },
+    {
+      "word": "can",
+      "start": 283.2782,
+      "end": 283.4182
+    },
+    {
+      "word": "change",
+      "start": 283.4182,
+      "end": 283.6582
+    },
+    {
+      "word": "the",
+      "start": 283.6582,
+      "end": 283.85822
+    },
+    {
+      "word": "size",
+      "start": 283.85822,
+      "end": 284.2182
+    },
+    {
+      "word": "of",
+      "start": 284.2182,
+      "end": 284.6182
+    },
+    {
+      "word": "the",
+      "start": 284.6182,
+      "end": 284.73822
+    },
+    {
+      "word": "object.",
+      "start": 284.73822,
+      "end": 285.5982
+    },
+    {
+      "word": "And",
+      "start": 285.8782,
+      "end": 286.0582
+    },
+    {
+      "word": "here,",
+      "start": 286.0582,
+      "end": 286.3982
+    },
+    {
+      "word": "a",
+      "start": 286.3982,
+      "end": 286.6982
+    },
+    {
+      "word": "new",
+      "start": 286.6982,
+      "end": 286.8182
+    },
+    {
+      "word": "feature,",
+      "start": 286.8182,
+      "end": 287.3782
+    },
+    {
+      "word": "head",
+      "start": 287.3782,
+      "end": 287.6582
+    },
+    {
+      "word": "orientation.",
+      "start": 287.6582,
+      "end": 288.23822
+    },
+    {
+      "word": "We",
+      "start": 288.85822,
+      "end": 289.01822
+    },
+    {
+      "word": "can",
+      "start": 289.01822,
+      "end": 289.1182
+    },
+    {
+      "word": "create",
+      "start": 289.1182,
+      "end": 289.3782
+    },
+    {
+      "word": "a",
+      "start": 289.3782,
+      "end": 289.5382
+    },
+    {
+      "word": "3D",
+      "start": 289.5382,
+      "end": 289.7782
+    },
+    {
+      "word": "mesh",
+      "start": 289.7782,
+      "end": 290.1582
+    },
+    {
+      "word": "of",
+      "start": 290.1582,
+      "end": 290.5382
+    },
+    {
+      "word": "the",
+      "start": 290.5382,
+      "end": 290.67822
+    },
+    {
+      "word": "head.",
+      "start": 290.67822,
+      "end": 290.9582
+    },
+    {
+      "word": "And",
+      "start": 291.4182,
+      "end": 291.57822
+    },
+    {
+      "word": "then",
+      "start": 291.57822,
+      "end": 291.7182
+    },
+    {
+      "word": "I",
+      "start": 291.7182,
+      "end": 291.9782
+    },
+    {
+      "word": "can",
+      "start": 291.9782,
+      "end": 292.1582
+    },
+    {
+      "word": "just",
+      "start": 292.1582,
+      "end": 292.4782
+    },
+    {
+      "word": "rotate",
+      "start": 292.4782,
+      "end": 293.3182
+    },
+    {
+      "word": "around.",
+      "start": 293.3182,
+      "end": 293.85822
+    },
+    {
+      "word": "Whoa!",
+      "start": 293.9582,
+      "end": 294.1982
+    },
+    {
+      "word": "Looks",
+      "start": 295.85822,
+      "end": 296.0982
+    },
+    {
+      "word": "a",
+      "start": 296.0982,
+      "end": 296.2782
+    },
+    {
+      "word": "little",
+      "start": 296.2782,
+      "end": 296.3182
+    },
+    {
+      "word": "funky.",
+      "start": 296.3182,
+      "end": 296.8182
+    },
+    {
+      "word": "And",
+      "start": 297.79822,
+      "end": 297.9782
+    },
+    {
+      "word": "again,",
+      "start": 297.9782,
+      "end": 298.23822
+    },
+    {
+      "word": "this",
+      "start": 298.23822,
+      "end": 298.35822
+    },
+    {
+      "word": "is",
+      "start": 298.35822,
+      "end": 298.4382
+    },
+    {
+      "word": "a",
+      "start": 298.4382,
+      "end": 298.5382
+    },
+    {
+      "word": "preview.",
+      "start": 298.5382,
+      "end": 298.79822
+    },
+    {
+      "word": "It's",
+      "start": 298.79822,
+      "end": 299.01822
+    },
+    {
+      "word": "not",
+      "start": 299.01822,
+      "end": 299.1382
+    },
+    {
+      "word": "pixel",
+      "start": 299.1382,
+      "end": 299.4182
+    },
+    {
+      "word": "perfect.",
+      "start": 299.4182,
+      "end": 299.8182
+    },
+    {
+      "word": "But",
+      "start": 300.3182,
+      "end": 300.3782
+    },
+    {
+      "word": "then",
+      "start": 300.3782,
+      "end": 300.5382
+    },
+    {
+      "word": "when",
+      "start": 300.5382,
+      "end": 300.7782
+    },
+    {
+      "word": "I",
+      "start": 300.7782,
+      "end": 300.8782
+    },
+    {
+      "word": "apply,",
+      "start": 300.8782,
+      "end": 301.29822
+    },
+    {
+      "word": "I'm",
+      "start": 301.29822,
+      "end": 301.67822
+    },
+    {
+      "word": "sending",
+      "start": 301.67822,
+      "end": 302.7782
+    },
+    {
+      "word": "all",
+      "start": 302.7782,
+      "end": 303.17822
+    },
+    {
+      "word": "those",
+      "start": 303.17822,
+      "end": 303.4582
+    },
+    {
+      "word": "three",
+      "start": 303.4582,
+      "end": 303.67822
+    },
+    {
+      "word": "instructions",
+      "start": 303.67822,
+      "end": 304.51822
+    },
+    {
+      "word": "to",
+      "start": 304.51822,
+      "end": 304.8382
+    },
+    {
+      "word": "the",
+      "start": 304.8382,
+      "end": 305.01822
+    },
+    {
+      "word": "image",
+      "start": 305.01822,
+      "end": 305.2782
+    },
+    {
+      "word": "model,",
+      "start": 305.2782,
+      "end": 305.79822
+    },
+    {
+      "word": "and",
+      "start": 305.79822,
+      "end": 306.1382
+    },
+    {
+      "word": "we",
+      "start": 306.1382,
+      "end": 306.3982
+    },
+    {
+      "word": "get",
+      "start": 306.3982,
+      "end": 306.5982
+    },
+    {
+      "word": "the",
+      "start": 306.5982,
+      "end": 306.8982
+    },
+    {
+      "word": "right",
+      "start": 306.8982,
+      "end": 307.07822
+    },
+    {
+      "word": "result.",
+      "start": 307.07822,
+      "end": 307.9582
+    },
+    {
+      "word": "Oh,",
+      "start": 306.9982,
+      "end": 307.7582
+    },
+    {
+      "word": "my",
+      "start": 307.7582,
+      "end": 307.7782
+    },
+    {
+      "word": "goodness.",
+      "start": 307.7782,
+      "end": 308.5382
+    },
+    {
+      "word": "What?",
+      "start": 310.9182,
+      "end": 311.5382
+    },
+    {
+      "word": "But",
+      "start": 313.85822,
+      "end": 314.0382
+    },
+    {
+      "word": "Projects",
+      "start": 314.0382,
+      "end": 314.5382
+    },
+    {
+      "word": "hands-on",
+      "start": 314.5382,
+      "end": 314.9982
+    },
+    {
+      "word": "can",
+      "start": 314.9982,
+      "end": 316.29822
+    },
+    {
+      "word": "go",
+      "start": 316.29822,
+      "end": 316.4582
+    },
+    {
+      "word": "deeper,",
+      "start": 316.4582,
+      "end": 316.8782
+    },
+    {
+      "word": "right?",
+      "start": 316.8782,
+      "end": 317.0382
+    },
+    {
+      "word": "So",
+      "start": 317.3982,
+      "end": 317.57822
+    },
+    {
+      "word": "let's",
+      "start": 317.57822,
+      "end": 317.7782
+    },
+    {
+      "word": "see",
+      "start": 317.7782,
+      "end": 317.8782
+    },
+    {
+      "word": "if",
+      "start": 317.8782,
+      "end": 318.01822
+    },
+    {
+      "word": "we",
+      "start": 318.01822,
+      "end": 318.0982
+    },
+    {
+      "word": "can",
+      "start": 318.0982,
+      "end": 318.1982
+    },
+    {
+      "word": "help",
+      "start": 318.1982,
+      "end": 318.4782
+    },
+    {
+      "word": "him",
+      "start": 318.4782,
+      "end": 318.6582
+    },
+    {
+      "word": "a",
+      "start": 318.6582,
+      "end": 318.8182
+    },
+    {
+      "word": "little",
+      "start": 318.8182,
+      "end": 318.8982
+    },
+    {
+      "word": "more.",
+      "start": 318.8982,
+      "end": 319.17822
+    },
+    {
+      "word": "I",
+      "start": 319.5582,
+      "end": 319.6582
+    },
+    {
+      "word": "can",
+      "start": 319.6582,
+      "end": 319.7782
+    },
+    {
+      "word": "go",
+      "start": 319.7782,
+      "end": 319.8982
+    },
+    {
+      "word": "to",
+      "start": 319.8982,
+      "end": 320.0582
+    },
+    {
+      "word": "the",
+      "start": 320.0582,
+      "end": 320.17822
+    },
+    {
+      "word": "beer",
+      "start": 320.17822,
+      "end": 320.29822
+    },
+    {
+      "word": "again",
+      "start": 320.29822,
+      "end": 320.7582
+    },
+    {
+      "word": "and",
+      "start": 320.7582,
+      "end": 321.29822
+    },
+    {
+      "word": "say,",
+      "start": 321.29822,
+      "end": 321.5982
+    },
+    {
+      "word": "now",
+      "start": 321.5982,
+      "end": 321.6982
+    },
+    {
+      "word": "I",
+      "start": 321.6982,
+      "end": 322.01822
+    },
+    {
+      "word": "want",
+      "start": 322.01822,
+      "end": 322.1982
+    },
+    {
+      "word": "the",
+      "start": 322.1982,
+      "end": 322.3982
+    },
+    {
+      "word": "foam",
+      "start": 322.3982,
+      "end": 322.7582
+    },
+    {
+      "word": "of",
+      "start": 322.7582,
+      "end": 323.4982
+    },
+    {
+      "word": "the",
+      "start": 323.4982,
+      "end": 323.6382
+    },
+    {
+      "word": "beer",
+      "start": 323.6382,
+      "end": 323.85822
+    },
+    {
+      "word": "to",
+      "start": 323.85822,
+      "end": 324.0382
+    },
+    {
+      "word": "be",
+      "start": 324.0382,
+      "end": 324.2182
+    },
+    {
+      "word": "more",
+      "start": 324.2182,
+      "end": 324.9582
+    },
+    {
+      "word": "foam.",
+      "start": 324.9582,
+      "end": 325.4382
+    },
+    {
+      "word": "I",
+      "start": 326.1382,
+      "end": 326.1582
+    },
+    {
+      "word": "can",
+      "start": 326.1582,
+      "end": 326.29822
+    },
+    {
+      "word": "go",
+      "start": 326.29822,
+      "end": 326.4182
+    },
+    {
+      "word": "to",
+      "start": 326.4182,
+      "end": 326.5582
+    },
+    {
+      "word": "the",
+      "start": 326.5582,
+      "end": 326.67822
+    },
+    {
+      "word": "burger",
+      "start": 326.67822,
+      "end": 327.01822
+    },
+    {
+      "word": "and",
+      "start": 327.01822,
+      "end": 327.3382
+    },
+    {
+      "word": "find",
+      "start": 327.3382,
+      "end": 328.01822
+    },
+    {
+      "word": "where",
+      "start": 328.01822,
+      "end": 328.4782
+    },
+    {
+      "word": "the",
+      "start": 328.4782,
+      "end": 328.73822
+    },
+    {
+      "word": "cheese",
+      "start": 328.73822,
+      "end": 329.2782
+    },
+    {
+      "word": "is",
+      "start": 329.2782,
+      "end": 329.8782
+    },
+    {
+      "word": "on",
+      "start": 329.8782,
+      "end": 330.0982
+    },
+    {
+      "word": "the",
+      "start": 330.0982,
+      "end": 330.17822
+    },
+    {
+      "word": "burger",
+      "start": 330.17822,
+      "end": 330.4182
+    },
+    {
+      "word": "and",
+      "start": 330.4182,
+      "end": 330.6382
+    },
+    {
+      "word": "then",
+      "start": 330.6382,
+      "end": 330.7782
+    },
+    {
+      "word": "smear",
+      "start": 330.7782,
+      "end": 331.1182
+    },
+    {
+      "word": "something",
+      "start": 331.1182,
+      "end": 331.3782
+    },
+    {
+      "word": "around",
+      "start": 331.3782,
+      "end": 331.6982
+    },
+    {
+      "word": "And",
+      "start": 331.3982,
+      "end": 332.4582
+    },
+    {
+      "word": "then",
+      "start": 332.4582,
+      "end": 332.6582
+    },
+    {
+      "word": "after",
+      "start": 332.6582,
+      "end": 333.07822
+    },
+    {
+      "word": "all",
+      "start": 333.07822,
+      "end": 333.2782
+    },
+    {
+      "word": "that",
+      "start": 333.2782,
+      "end": 333.4982
+    },
+    {
+      "word": "he'll",
+      "start": 333.4982,
+      "end": 333.85822
+    },
+    {
+      "word": "probably",
+      "start": 333.85822,
+      "end": 334.4582
+    },
+    {
+      "word": "be",
+      "start": 334.4582,
+      "end": 334.8982
+    },
+    {
+      "word": "happy",
+      "start": 334.8982,
+      "end": 335.23822
+    },
+    {
+      "word": "so",
+      "start": 335.23822,
+      "end": 335.4782
+    },
+    {
+      "word": "I",
+      "start": 335.4782,
+      "end": 335.9982
+    },
+    {
+      "word": "can",
+      "start": 335.9982,
+      "end": 336.11823
+    },
+    {
+      "word": "go",
+      "start": 336.11823,
+      "end": 336.2782
+    },
+    {
+      "word": "to",
+      "start": 336.2782,
+      "end": 336.4382
+    },
+    {
+      "word": "expression",
+      "start": 336.4382,
+      "end": 336.8782
+    },
+    {
+      "word": "And",
+      "start": 336.3782,
+      "end": 337.57822
+    },
+    {
+      "word": "again",
+      "start": 337.57822,
+      "end": 337.79822
+    },
+    {
+      "word": "we",
+      "start": 337.79822,
+      "end": 338.07822
+    },
+    {
+      "word": "create",
+      "start": 338.07822,
+      "end": 338.3782
+    },
+    {
+      "word": "control",
+      "start": 338.3782,
+      "end": 338.73822
+    },
+    {
+      "word": "points",
+      "start": 338.73822,
+      "end": 339.1382
+    },
+    {
+      "word": "and",
+      "start": 339.1382,
+      "end": 339.73822
+    },
+    {
+      "word": "then",
+      "start": 339.73822,
+      "end": 339.85822
+    },
+    {
+      "word": "I",
+      "start": 339.85822,
+      "end": 339.9982
+    },
+    {
+      "word": "can",
+      "start": 339.9982,
+      "end": 340.1382
+    },
+    {
+      "word": "just",
+      "start": 340.1382,
+      "end": 340.29822
+    },
+    {
+      "word": "move",
+      "start": 340.29822,
+      "end": 340.57822
+    },
+    {
+      "word": "up",
+      "start": 340.57822,
+      "end": 340.79822
+    },
+    {
+      "word": "to",
+      "start": 340.79822,
+      "end": 341.0382
+    },
+    {
+      "word": "show",
+      "start": 341.0382,
+      "end": 341.2582
+    },
+    {
+      "word": "that",
+      "start": 341.2582,
+      "end": 341.4382
+    },
+    {
+      "word": "he'll",
+      "start": 341.4382,
+      "end": 341.73822
+    },
+    {
+      "word": "be",
+      "start": 341.73822,
+      "end": 341.85822
+    },
+    {
+      "word": "smiling",
+      "start": 341.85822,
+      "end": 342.29822
+    },
+    {
+      "word": "and",
+      "start": 342.29822,
+      "end": 343.1582
+    },
+    {
+      "word": "then",
+      "start": 343.1582,
+      "end": 343.2782
+    },
+    {
+      "word": "apply",
+      "start": 343.2782,
+      "end": 343.7182
+    },
+    {
+      "word": "And",
+      "start": 344.7182,
+      "end": 345.1582
+    },
+    {
+      "word": "after",
+      "start": 345.1582,
+      "end": 345.4382
+    },
+    {
+      "word": "a",
+      "start": 345.4382,
+      "end": 345.6382
+    },
+    {
+      "word": "little",
+      "start": 345.6382,
+      "end": 345.8382
+    },
+    {
+      "word": "while",
+      "start": 345.8382,
+      "end": 346.17822
+    },
+    {
+      "word": "there",
+      "start": 346.17822,
+      "end": 346.3982
+    },
+    {
+      "word": "you",
+      "start": 346.3982,
+      "end": 346.5582
+    },
+    {
+      "word": "go",
+      "start": 346.5582,
+      "end": 346.6982
+    },
+    {
+      "word": "Foam!",
+      "start": 345.8782,
+      "end": 347.3782
+    },
+    {
+      "word": "Oh",
+      "start": 347.8782,
+      "end": 348.5582
+    },
+    {
+      "word": "my",
+      "start": 348.5582,
+      "end": 349.57822
+    },
+    {
+      "word": "goodness!",
+      "start": 349.57822,
+      "end": 350.4382
+    },
+    {
+      "word": "So",
+      "start": 352.4182,
+      "end": 352.4982
+    },
+    {
+      "word": "all",
+      "start": 352.4982,
+      "end": 352.8182
+    },
+    {
+      "word": "this",
+      "start": 352.8182,
+      "end": 353.0182
+    },
+    {
+      "word": "bad",
+      "start": 353.0182,
+      "end": 353.2182
+    },
+    {
+      "word": "thing",
+      "start": 353.2182,
+      "end": 353.4582
+    },
+    {
+      "word": "made",
+      "start": 353.4582,
+      "end": 353.73822
+    },
+    {
+      "word": "me",
+      "start": 353.73822,
+      "end": 353.9182
+    },
+    {
+      "word": "very",
+      "start": 353.9182,
+      "end": 354.17822
+    },
+    {
+      "word": "hungry,",
+      "start": 354.17822,
+      "end": 354.7782
+    },
+    {
+      "word": "so",
+      "start": 354.7782,
+      "end": 354.9382
+    },
+    {
+      "word": "I'm",
+      "start": 354.9382,
+      "end": 355.5182
+    },
+    {
+      "word": "ready",
+      "start": 355.5182,
+      "end": 355.67822
+    },
+    {
+      "word": "for",
+      "start": 355.67822,
+      "end": 355.85822
+    },
+    {
+      "word": "the",
+      "start": 355.85822,
+      "end": 355.9782
+    },
+    {
+      "word": "Max",
+      "start": 355.9782,
+      "end": 356.67822
+    },
+    {
+      "word": "McBash.",
+      "start": 356.67822,
+      "end": 357.29822
+    },
+    {
+      "word": "I",
+      "start": 357.2582,
+      "end": 357.4182
+    },
+    {
+      "word": "hope",
+      "start": 357.4182,
+      "end": 357.5382
+    },
+    {
+      "word": "everybody's",
+      "start": 357.5382,
+      "end": 358.0382
+    },
+    {
+      "word": "ready",
+      "start": 358.0382,
+      "end": 358.29822
+    },
+    {
+      "word": "to.",
+      "start": 358.29822,
+      "end": 358.4782
+    },
+    {
+      "word": "I",
+      "start": 358.8182,
+      "end": 358.9782
+    },
+    {
+      "word": "want",
+      "start": 358.9782,
+      "end": 359.3782
+    },
+    {
+      "word": "that",
+      "start": 359.3782,
+      "end": 359.6382
+    },
+    {
+      "word": "burger",
+      "start": 359.6382,
+      "end": 359.9782
+    },
+    {
+      "word": "too,",
+      "start": 359.9782,
+      "end": 360.4582
+    },
+    {
+      "word": "man.",
+      "start": 360.4582,
+      "end": 360.61823
+    },
+    {
+      "word": "I",
+      "start": 360.67822,
+      "end": 360.8182
+    },
+    {
+      "word": "want",
+      "start": 360.8182,
+      "end": 360.9982
+    },
+    {
+      "word": "that",
+      "start": 360.9982,
+      "end": 361.2582
+    },
+    {
+      "word": "burger.",
+      "start": 361.2582,
+      "end": 361.8982
+    },
+    {
+      "word": "Yeah.",
+      "start": 362.3382,
+      "end": 362.5582
+    },
+    {
+      "word": "Oh,",
+      "start": 363.1982,
+      "end": 363.4782
+    },
+    {
+      "word": "that's",
+      "start": 363.4782,
+      "end": 363.6982
+    },
+    {
+      "word": "incredible.",
+      "start": 363.6982,
+      "end": 364.2782
+    }
+  ]
+}

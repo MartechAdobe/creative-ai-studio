@@ -1,0 +1,76 @@
+{
+  "videoId": "08466af4-7529-4812-9046-88808370e9c1",
+  "createdAt": "2026-12-18T09:39:33.465Z",
+  "clips": [
+    {
+      "title": "Dynamic UI Without Text Prompt",
+      "startTime": 27,
+      "endTime": 78.68,
+      "duration": 51.68000000000001,
+      "hook": "Experiment for Dynamic UI on canvas without text prompt",
+      "description": "Shows how the tool analyzes an image, detects objects, and offers property suggestions for dynamic UI, eliminating the need for text prompts.",
+      "reason": "Highlights the core innovation and unique selling point of the product.",
+      "score": 9,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Real‑Time Diamond Shape Editing",
+      "startTime": 107.76,
+      "endTime": 144.28,
+      "duration": 36.519999999999996,
+      "hook": "Can you imagine this for product design?",
+      "description": "Demonstrates dragging control points to create a diamond shape, applying changes, and achieving pixel‑perfect results in real time.",
+      "reason": "Shows practical application for designers and the ease of use, making it relatable and engaging.",
+      "score": 8,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Puppet‑Warp Body Posing",
+      "startTime": 166.16,
+      "endTime": 200.88,
+      "duration": 34.72,
+      "hook": "This is also great for body posing.",
+      "description": "Uses light‑weight control points to adjust arm positions, previewing changes before final rendering.",
+      "reason": "Engages artists and creators with a creative manipulation demo that feels playful and powerful.",
+      "score": 8,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Custom Muscle Adjustment for Ads",
+      "startTime": 240.14,
+      "endTime": 260.44,
+      "duration": 20.30000000000001,
+      "hook": "When we click Apply, we're sending those different instructions for the image model.",
+      "description": "Adjusts biceps size for a gym advertisement, showcasing dynamic changes to muscle definition.",
+      "reason": "Provides a relatable advertising example that demonstrates customization capabilities.",
+      "score": 7,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Multi‑Object Editing in One Shot",
+      "startTime": 267.06,
+      "endTime": 307.5,
+      "duration": 40.44,
+      "hook": "By performing multiple changes at the same time.",
+      "description": "Simultaneously adjusts beer volume, burger size, head orientation, foam, and expression to create a final polished image.",
+      "reason": "Impresses viewers with advanced multi‑object editing, showcasing the tool’s versatility.",
+      "score": 9,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    }
+  ]
+}

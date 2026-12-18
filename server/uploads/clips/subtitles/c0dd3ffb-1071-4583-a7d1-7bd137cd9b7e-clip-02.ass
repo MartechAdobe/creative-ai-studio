@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Highlight,Arial,48,&H0000D7FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,1,3,2,2,140,140,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:00.71,Highlight,,0,0,0,,{\kf20}which {\kf18}is {\kf30}our
+Dialogue: 0,0:00:00.71,0:00:02.10,Highlight,,0,0,0,,{\kf66}experiment {\kf72}for
+Dialogue: 0,0:00:02.10,0:00:03.37,Highlight,,0,0,0,,{\kf44}Dynamic {\kf24}UI {\kf60}on
+Dialogue: 0,0:00:03.37,0:00:04.98,Highlight,,0,0,0,,{\kf38}canvas {\kf70}without {\kf52}text
+Dialogue: 0,0:00:04.98,0:00:06.29,Highlight,,0,0,0,,{\kf66}prompt. {\kf18}So {\kf16}how
+Dialogue: 0,0:00:06.29,0:00:07.06,Highlight,,0,0,0,,{\kf20}does {\kf16}this {\kf40}work?
+Dialogue: 0,0:00:07.38,0:00:08.06,Highlight,,0,0,0,,{\kf24}If {\kf10}I {\kf34}open
+Dialogue: 0,0:00:08.06,0:00:09.03,Highlight,,0,0,0,,{\kf14}a {\kf38}photo, {\kf46}we
+Dialogue: 0,0:00:09.03,0:00:10.24,Highlight,,0,0,0,,{\kf36}have {\kf28}two {\kf56}image
+Dialogue: 0,0:00:10.24,0:00:12.35,Highlight,,0,0,0,,{\kf104}analysis. {\kf56}First, {\kf16}we
+Dialogue: 0,0:00:12.35,0:00:14.70,Highlight,,0,0,0,,{\kf128}detect {\kf68}objects {\kf38}like
+Dialogue: 0,0:00:14.70,0:00:14.97,Highlight,,0,0,0,,{\kf12}you {\kf118}And {\kf16}see
+Dialogue: 0,0:00:14.97,0:00:16.43,Highlight,,0,0,0,,{\kf38}here. {\kf12}then {\kf40}for
+Dialogue: 0,0:00:16.43,0:00:17.39,Highlight,,0,0,0,,{\kf28}each {\kf36}object, {\kf32}we
+Dialogue: 0,0:00:17.39,0:00:18.60,Highlight,,0,0,0,,{\kf34}give {\kf86}property
+Dialogue: 0,0:00:18.60,0:00:19.82,Highlight,,0,0,0,,{\kf52}suggestions {\kf70}that
+Dialogue: 0,0:00:19.82,0:00:20.78,Highlight,,0,0,0,,{\kf20}make {\kf32}sense {\kf44}for
+Dialogue: 0,0:00:20.78,0:00:22.14,Highlight,,0,0,0,,{\kf36}Dynamic {\kf36}UI. {\kf16}For
+Dialogue: 0,0:00:22.14,0:00:22.74,Highlight,,0,0,0,,{\kf36}example, {\kf14}for {\kf10}the
+Dialogue: 0,0:00:22.74,0:00:23.67,Highlight,,0,0,0,,{\kf32}bottom, {\kf42}we {\kf20}have
+Dialogue: 0,0:00:23.67,0:00:24.92,Highlight,,0,0,0,,{\kf52}shape. {\kf4}If {\kf16}I
+Dialogue: 0,0:00:24.92,0:00:25.96,Highlight,,0,0,0,,{\kf20}click {\kf70}here, {\kf14}we
+Dialogue: 0,0:00:25.96,0:00:27.20,Highlight,,0,0,0,,{\kf42}run {\kf36}image {\kf46}analysis
+Dialogue: 0,0:00:27.20,0:00:29.21,Highlight,,0,0,0,,{\kf74}that {\kf84}positions {\kf44}the
+Dialogue: 0,0:00:29.21,0:00:30.38,Highlight,,0,0,0,,{\kf34}dynamic {\kf22}UI {\kf60}on
+Dialogue: 0,0:00:30.38,0:00:31.84,Highlight,,0,0,0,,{\kf26}the {\kf74}object. {\kf56}So
+Dialogue: 0,0:00:31.84,0:00:32.11,Highlight,,0,0,0,,{\kf8}you {\kf8}don't {\kf12}have
+Dialogue: 0,0:00:32.11,0:00:32.84,Highlight,,0,0,0,,{\kf16}to {\kf20}type {\kf36}text
+Dialogue: 0,0:00:32.84,0:00:33.00,Highlight,,0,0,0,,{\kf16}anymore.

@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Highlight,Arial,48,&H0000D7FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,1,3,2,2,140,140,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.71,Highlight,,0,0,0,,{\kf18}So {\kf40}let's {\kf14}say
+Dialogue: 0,0:00:00.71,0:00:01.41,Highlight,,0,0,0,,{\kf24}I {\kf20}have {\kf26}this
+Dialogue: 0,0:00:01.41,0:00:02.71,Highlight,,0,0,0,,{\kf36}image. {\kf26}It's {\kf32}almost
+Dialogue: 0,0:00:02.71,0:00:04.05,Highlight,,0,0,0,,{\kf50}perfect. {\kf106}But {\kf28}to
+Dialogue: 0,0:00:04.05,0:00:05.17,Highlight,,0,0,0,,{\kf18}do {\kf44}small {\kf50}tweaks,
+Dialogue: 0,0:00:05.23,0:00:05.67,Highlight,,0,0,0,,{\kf16}I {\kf16}can {\kf12}go
+Dialogue: 0,0:00:05.67,0:00:06.65,Highlight,,0,0,0,,{\kf18}to {\kf12}the {\kf68}person,
+Dialogue: 0,0:00:06.65,0:00:07.51,Highlight,,0,0,0,,{\kf46}select {\kf40}Arms
+Dialogue: 0,0:00:07.51,0:00:08.75,Highlight,,0,0,0,,{\kf66}Position, {\kf68}and {\kf14}then
+Dialogue: 0,0:00:08.75,0:00:10.03,Highlight,,0,0,0,,{\kf30}we {\kf56}create {\kf42}control
+Dialogue: 0,0:00:10.03,0:00:11.31,Highlight,,0,0,0,,{\kf42}points. {\kf62}Almost {\kf30}like
+Dialogue: 0,0:00:11.31,0:00:12.27,Highlight,,0,0,0,,{\kf22}a {\kf40}light {\kf34}version
+Dialogue: 0,0:00:12.27,0:00:14.31,Highlight,,0,0,0,,{\kf34}of {\kf50}Puppet {\kf120}Warp.
+Dialogue: 0,0:00:13.83,0:00:16.39,Highlight,,0,0,0,,{\kf130}What? {\kf24}And {\kf24}it's
+Dialogue: 0,0:00:16.33,0:00:16.97,Highlight,,0,0,0,,{\kf48}It's {\kf30}fun. {\kf16}like
+Dialogue: 0,0:00:16.97,0:00:18.03,Highlight,,0,0,0,,{\kf26}those {\kf38}paper {\kf42}dolls,
+Dialogue: 0,0:00:18.03,0:00:18.73,Highlight,,0,0,0,,{\kf22}right, {\kf16}that {\kf32}people
+Dialogue: 0,0:00:18.73,0:00:19.93,Highlight,,0,0,0,,{\kf26}play {\kf42}with. {\kf60}And
+Dialogue: 0,0:00:19.93,0:00:20.77,Highlight,,0,0,0,,{\kf20}then {\kf32}also {\kf32}this
+Dialogue: 0,0:00:20.77,0:00:21.49,Highlight,,0,0,0,,{\kf24}side, {\kf20}let's {\kf28}change
+Dialogue: 0,0:00:21.49,0:00:22.29,Highlight,,0,0,0,,{\kf14}a {\kf14}little {\kf52}bit.
+Dialogue: 0,0:00:22.83,0:00:23.59,Highlight,,0,0,0,,{\kf54}Again, {\kf8}it's {\kf14}not
+Dialogue: 0,0:00:23.59,0:00:24.53,Highlight,,0,0,0,,{\kf58}perfect, {\kf14}but {\kf22}it's
+Dialogue: 0,0:00:24.53,0:00:25.15,Highlight,,0,0,0,,{\kf12}just {\kf14}a {\kf36}preview
+Dialogue: 0,0:00:25.15,0:00:26.33,Highlight,,0,0,0,,{\kf70}that {\kf24}we {\kf24}send
+Dialogue: 0,0:00:26.33,0:00:27.13,Highlight,,0,0,0,,{\kf30}all {\kf10}the {\kf40}information
+Dialogue: 0,0:00:27.13,0:00:27.69,Highlight,,0,0,0,,{\kf24}to {\kf12}the {\kf20}image
+Dialogue: 0,0:00:27.69,0:00:28.81,Highlight,,0,0,0,,{\kf60}models, {\kf42}and {\kf10}the
+Dialogue: 0,0:00:28.81,0:00:29.79,Highlight,,0,0,0,,{\kf34}result {\kf64}follows.
+Dialogue: 0,0:00:29.73,0:00:29.84,Highlight,,0,0,0,,{\kf10}What?

@@ -1,0 +1,34 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Highlight,Arial,48,&H0000D7FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,1,3,2,2,140,140,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.23,0:00:00.81,Highlight,,0,0,0,,{\kf22}When {\kf14}we {\kf22}click
+Dialogue: 0,0:00:00.81,0:00:01.69,Highlight,,0,0,0,,{\kf58}Apply, {\kf30}we're
+Dialogue: 0,0:00:01.69,0:00:02.33,Highlight,,0,0,0,,{\kf30}sending {\kf34}those
+Dialogue: 0,0:00:02.33,0:00:02.87,Highlight,,0,0,0,,{\kf54}different
+Dialogue: 0,0:00:02.87,0:00:04.45,Highlight,,0,0,0,,{\kf124}instructions {\kf34}for
+Dialogue: 0,0:00:04.45,0:00:05.17,Highlight,,0,0,0,,{\kf14}the {\kf16}image {\kf42}model.
+Dialogue: 0,0:00:05.39,0:00:05.81,Highlight,,0,0,0,,{\kf16}And {\kf18}there {\kf8}you
+Dialogue: 0,0:00:05.81,0:00:07.39,Highlight,,0,0,0,,{\kf12}go. {\kf38}You {\kf74}know,
+Dialogue: 0,0:00:07.39,0:00:08.59,Highlight,,0,0,0,,{\kf38}it's {\kf26}crazy. {\kf20}I
+Dialogue: 0,0:00:08.59,0:00:09.55,Highlight,,0,0,0,,{\kf38}thought {\kf32}about {\kf26}it,
+Dialogue: 0,0:00:09.55,0:00:10.17,Highlight,,0,0,0,,{\kf20}and {\kf14}he {\kf28}had
+Dialogue: 0,0:00:10.17,0:00:11.01,Highlight,,0,0,0,,{\kf14}it {\kf18}up {\kf62}This
+Dialogue: 0,0:00:10.49,0:00:11.75,Highlight,,0,0,0,,{\kf32}next. {\kf46}is {\kf28}crazy.
+Dialogue: 0,0:00:12.37,0:00:13.33,Highlight,,0,0,0,,{\kf16}I {\kf58}swear, {\kf22}I
+Dialogue: 0,0:00:13.33,0:00:13.71,Highlight,,0,0,0,,{\kf24}didn't {\kf14}know
+Dialogue: 0,0:00:13.71,0:00:14.71,Highlight,,0,0,0,,{\kf30}anything {\kf30}about {\kf64}This
+Dialogue: 0,0:00:14.31,0:00:14.87,Highlight,,0,0,0,,{\kf28}this. {\kf60}I {\kf16}is
+Dialogue: 0,0:00:14.87,0:00:15.55,Highlight,,0,0,0,,{\kf16}nuts. {\kf16}want {\kf16}more
+Dialogue: 0,0:00:15.55,0:00:16.47,Highlight,,0,0,0,,{\kf32}muscles {\kf34}in {\kf26}all
+Dialogue: 0,0:00:16.47,0:00:20.23,Highlight,,0,0,0,,{\kf14}my {\kf30}photos. {\kf24}Nice.
+Dialogue: 0,0:00:19.99,0:00:20.30,Highlight,,0,0,0,,{\kf30}So,

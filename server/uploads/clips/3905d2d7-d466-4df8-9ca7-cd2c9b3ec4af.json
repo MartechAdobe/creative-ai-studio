@@ -1,0 +1,81 @@
+{
+  "videoId": "3905d2d7-d466-4df8-9ca7-cd2c9b3ec4af",
+  "createdAt": "2026-12-18T09:53:10.034Z",
+  "clips": [
+    {
+      "title": "Dynamic UI Without Text Prompt",
+      "startTime": 32.92,
+      "endTime": 60.76,
+      "duration": 27.839999999999996,
+      "hook": "If I open a photo, we have two image analysis.",
+      "description": "Demonstrates how the tool automatically detects objects and offers property suggestions for dynamic UI, eliminating the need for text prompts.",
+      "reason": "Shows the core innovation of the product—automatic UI placement—making it instantly useful for creators.",
+      "score": 9,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts",
+        "TikTok"
+      ]
+    },
+    {
+      "title": "Diamond Shape Demo",
+      "startTime": 64.44,
+      "endTime": 107.38,
+      "duration": 42.94,
+      "hook": "Let's say I want to do something like a diamond shape.",
+      "description": "Walks through creating a custom diamond shape on an image, highlighting the drag‑and‑drop control points and the speed of image model generation.",
+      "reason": "Provides a clear, step‑by‑step example that viewers can replicate, showcasing the tool’s flexibility.",
+      "score": 9,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts",
+        "TikTok"
+      ]
+    },
+    {
+      "title": "Couch Transformation",
+      "startTime": 117.82,
+      "endTime": 146.16,
+      "duration": 28.340000000000003,
+      "hook": "So if I open this photo, the image analysis for this couch will be different.",
+      "description": "Illustrates how the system adapts to different objects, letting users adjust couch length and see real‑time previews before final rendering.",
+      "reason": "Shows object‑specific customization, a key selling point for designers and product creators.",
+      "score": 8.5,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts",
+        "TikTok"
+      ]
+    },
+    {
+      "title": "Body Posing Control Points",
+      "startTime": 169.04,
+      "endTime": 198.88,
+      "duration": 29.840000000000003,
+      "hook": "So let's say I have this image. It's almost perfect.",
+      "description": "Demonstrates fine‑tuning a person’s pose by selecting arms position and adjusting control points, akin to a lightweight Puppet Warp.",
+      "reason": "Highlights the creative freedom for character illustration and photo editing, appealing to artists and marketers.",
+      "score": 8,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts",
+        "TikTok"
+      ]
+    },
+    {
+      "title": "Multi‑Object Edit: Beer & Burger",
+      "startTime": 263.3,
+      "endTime": 307.5,
+      "duration": 44.19999999999999,
+      "hook": "So I have a photo of my cousin here he not happy with his order so let see if we can help him.",
+      "description": "Shows simultaneous edits—moving beer, resizing burger, adjusting head orientation—before applying to generate a cohesive image.",
+      "reason": "Demonstrates the tool’s power to handle complex, multi‑object edits quickly, a compelling visual for content creators.",
+      "score": 9,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts",
+        "TikTok"
+      ]
+    }
+  ]
+}

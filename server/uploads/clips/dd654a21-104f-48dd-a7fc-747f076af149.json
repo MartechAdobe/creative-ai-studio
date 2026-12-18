@@ -1,0 +1,76 @@
+{
+  "videoId": "dd654a21-104f-48dd-a7fc-747f076af149",
+  "createdAt": "2026-12-18T10:07:16.301Z",
+  "clips": [
+    {
+      "title": "Meet Project Hands On: No More Text Prompts",
+      "startTime": 0,
+      "endTime": 27.44,
+      "duration": 27.44,
+      "hook": "Have you ever tried to describe exactly what you want?",
+      "description": "Presenter Celso Gomes introduces Project Hands On, showcasing a dynamic UI that eliminates the need for text prompts by using image analysis and drag‑and‑drop controls.",
+      "reason": "Strong opening hook that immediately addresses a common pain point and sets the stage for the demo.",
+      "score": 8,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Drag‑and‑Drop UI Shapes in Minutes",
+      "startTime": 32.92,
+      "endTime": 60.76,
+      "duration": 27.839999999999996,
+      "hook": "So you don't have to type text anymore.",
+      "description": "Demonstrates opening a photo, detecting objects, receiving property suggestions, and using control points to create a diamond shape without writing code.",
+      "reason": "Shows the core feature in a concise, visually engaging workflow that viewers can easily replicate.",
+      "score": 9,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Re‑Shape Furniture Instantly",
+      "startTime": 117.819,
+      "endTime": 146.159,
+      "duration": 28.33999999999999,
+      "hook": "So if I open this photo, the image analysis for this couch will be different.",
+      "description": "Illustrates dynamic UI for furniture: selecting couch length, dragging a side, previewing, and achieving a pixel‑perfect result after applying changes.",
+      "reason": "Real‑world application that highlights tangible benefits for designers and product developers.",
+      "score": 9,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Fine‑Tuning Body Poses",
+      "startTime": 169.039,
+      "endTime": 191.878,
+      "duration": 22.839,
+      "hook": "Almost perfect. But to do small tweaks...",
+      "description": "Shows how to select a person’s arms, create control points like a light Puppet Warp, and preview subtle pose adjustments.",
+      "reason": "Demonstrates versatility and creative control beyond simple shape editing, appealing to artists and illustrators.",
+      "score": 8,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "One‑Click Multi‑Object Editing",
+      "startTime": 263.298,
+      "endTime": 307.498,
+      "duration": 44.19999999999999,
+      "hook": "by performing multiple changes at the same time.",
+      "description": "Edits beer volume, burger size, head orientation, foam, and expression all in one session, then applies to generate a cohesive, pixel‑perfect image.",
+      "reason": "Showcases advanced capabilities and wow factor, encouraging viewers to explore complex edits.",
+      "score": 10,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "videoId": "933beeec-e737-4500-a9b4-386a68a183e3",
+  "createdAt": "2026-12-15T17:13:23.568Z",
+  "clips": [
+    {
+      "title": "Dynamic UI Demo: No Text Needed",
+      "startTime": 32.92,
+      "endTime": 60.76,
+      "duration": 27.839999999999996,
+      "hook": "So how does this work?",
+      "description": "Shows how the system detects objects and offers property suggestions for dynamic UI without typing any text.",
+      "reason": "Introduces the core concept with a clear hook and demonstrates the UI in action, making it immediately useful for creators.",
+      "score": 9,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Drag & Drop Diamond Shape",
+      "startTime": 64.44,
+      "endTime": 107.38,
+      "duration": 42.94,
+      "hook": "Let's say I want to do something like a diamond shape.",
+      "description": "Demonstrates dragging control points to shape an object, applying changes, and seeing the image generation result.",
+      "reason": "Highlights the ease of visual editing and the instant feedback loop, which is compelling for short‑form audiences.",
+      "score": 8,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Furniture Design in Real Time",
+      "startTime": 117.82,
+      "endTime": 144.28,
+      "duration": 26.460000000000008,
+      "hook": "So if I open this photo, the image analysis for this couch will be different.",
+      "description": "Shows selecting couch length, dragging a side, previewing, and applying to get a pixel‑perfect result.",
+      "reason": "Shows a practical use case for designers, illustrating real‑time editing and tangible outcomes.",
+      "score": 9,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Body Posing with Puppet Warp",
+      "startTime": 166.16,
+      "endTime": 203.88,
+      "duration": 37.72,
+      "hook": "This is also great for body posing.",
+      "description": "Illustrates adjusting arm position with control points, previewing changes, and applying them to the image.",
+      "reason": "Provides a fun, relatable example that showcases the tool’s versatility beyond objects.",
+      "score": 8,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Multi‑Change Editing: Beer & Burger",
+      "startTime": 267.06,
+      "endTime": 307.5,
+      "duration": 40.44,
+      "hook": "So I have a photo of my cousin here he not happy with his order so let see if we can help him.",
+      "description": "Demonstrates simultaneous edits—beer volume, burger size, head orientation—followed by preview and final application.",
+      "reason": "Shows advanced capabilities and the power of editing multiple elements at once, keeping viewers engaged.",
+      "score": 9,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Highlight,Arial,48,&H0000D7FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,1,3,2,2,140,140,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.00,0:00:03.50,Highlight,,0,0,0,,{\kf4}Have {\kf14}you {\kf32}ever
+Dialogue: 0,0:00:03.50,0:00:05.00,Highlight,,0,0,0,,{\kf84}tried {\kf28}to {\kf38}describe
+Dialogue: 0,0:00:05.00,0:00:06.04,Highlight,,0,0,0,,{\kf44}exactly {\kf46}what {\kf14}you
+Dialogue: 0,0:00:06.04,0:00:07.20,Highlight,,0,0,0,,{\kf50}want? {\kf42}Sneak {\kf24}number
+Dialogue: 0,0:00:07.20,0:00:08.25,Highlight,,0,0,0,,{\kf30}10 {\kf54}skips {\kf22}that
+Dialogue: 0,0:00:08.25,0:00:09.38,Highlight,,0,0,0,,{\kf44}part. {\kf38}Let's {\kf10}give
+Dialogue: 0,0:00:09.38,0:00:09.72,Highlight,,0,0,0,,{\kf10}it {\kf8}up {\kf16}for
+Dialogue: 0,0:00:09.72,0:00:10.82,Highlight,,0,0,0,,{\kf10}our {\kf46}final {\kf54}presenter
+Dialogue: 0,0:00:10.82,0:00:12.01,Highlight,,0,0,0,,{\kf56}Celso {\kf36}Gomes {\kf28}with
+Dialogue: 0,0:00:12.01,0:00:13.43,Highlight,,0,0,0,,{\kf42}Project {\kf42}Hands {\kf58}On!
+Dialogue: 0,0:00:13.50,0:00:15.09,Highlight,,0,0,0,,{\kf58}Yeah! {\kf88}Let's {\kf14}give
+Dialogue: 0,0:00:15.09,0:00:16.21,Highlight,,0,0,0,,{\kf10}it {\kf76}up! {\kf26}Final!
+Dialogue: 0,0:00:16.50,0:00:17.60,Highlight,,0,0,0,,{\kf12}Let's {\kf18}go {\kf80}Celso!
+Dialogue: 0,0:00:18.00,0:00:18.62,Highlight,,0,0,0,,{\kf24}Thanks {\kf18}so {\kf20}much
+Dialogue: 0,0:00:18.62,0:00:20.42,Highlight,,0,0,0,,{\kf82}Kelsey, {\kf96}Terry, {\kf2}you
+Dialogue: 0,0:00:20.42,0:00:20.92,Highlight,,0,0,0,,{\kf12}guys {\kf22}so {\kf16}much
+Dialogue: 0,0:00:20.92,0:00:22.35,Highlight,,0,0,0,,{\kf50}energy {\kf72}and {\kf22}I'm
+Dialogue: 0,0:00:22.35,0:00:22.85,Highlight,,0,0,0,,{\kf12}so {\kf20}glad {\kf18}to
+Dialogue: 0,0:00:22.85,0:00:24.21,Highlight,,0,0,0,,{\kf14}be {\kf22}here {\kf100}closing
+Dialogue: 0,0:00:24.21,0:00:25.19,Highlight,,0,0,0,,{\kf34}the {\kf26}Max {\kf38}Sneaks
+Dialogue: 0,0:00:25.19,0:00:26.35,Highlight,,0,0,0,,{\kf50}with {\kf34}Project {\kf32}Hands
+Dialogue: 0,0:00:26.35,0:00:27.42,Highlight,,0,0,0,,{\kf32}On {\kf20}which {\kf18}is
+Dialogue: 0,0:00:27.42,0:00:27.44,Highlight,,0,0,0,,{\kf2}our

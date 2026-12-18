@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Highlight,Arial,48,&H0000D7FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,1,3,2,2,140,140,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.52,Highlight,,0,0,0,,{\kf10}So {\kf34}if {\kf8}I
+Dialogue: 0,0:00:00.52,0:00:01.42,Highlight,,0,0,0,,{\kf26}open {\kf22}this {\kf42}photo,
+Dialogue: 0,0:00:01.42,0:00:02.56,Highlight,,0,0,0,,{\kf48}the {\kf28}image {\kf38}analysis
+Dialogue: 0,0:00:02.56,0:00:03.50,Highlight,,0,0,0,,{\kf36}for {\kf32}this {\kf26}couch
+Dialogue: 0,0:00:03.50,0:00:04.18,Highlight,,0,0,0,,{\kf20}will {\kf10}be {\kf38}different.
+Dialogue: 0,0:00:04.56,0:00:05.14,Highlight,,0,0,0,,{\kf14}And {\kf10}we {\kf34}provide
+Dialogue: 0,0:00:05.14,0:00:05.50,Highlight,,0,0,0,,{\kf36}different
+Dialogue: 0,0:00:05.50,0:00:06.40,Highlight,,0,0,0,,{\kf52}properties. {\kf22}So
+Dialogue: 0,0:00:06.40,0:00:07.32,Highlight,,0,0,0,,{\kf56}let's {\kf14}say {\kf22}that
+Dialogue: 0,0:00:07.32,0:00:08.46,Highlight,,0,0,0,,{\kf20}I {\kf48}select {\kf46}couch
+Dialogue: 0,0:00:08.46,0:00:10.60,Highlight,,0,0,0,,{\kf84}length, {\kf76}which {\kf54}gives
+Dialogue: 0,0:00:10.60,0:00:11.42,Highlight,,0,0,0,,{\kf18}me {\kf28}this {\kf36}dynamic
+Dialogue: 0,0:00:11.42,0:00:12.12,Highlight,,0,0,0,,{\kf32}UI. {\kf16}And {\kf14}now
+Dialogue: 0,0:00:12.12,0:00:12.84,Highlight,,0,0,0,,{\kf28}I {\kf16}can {\kf28}actually
+Dialogue: 0,0:00:12.84,0:00:13.80,Highlight,,0,0,0,,{\kf52}drag {\kf34}one {\kf10}of
+Dialogue: 0,0:00:13.80,0:00:15.26,Highlight,,0,0,0,,{\kf14}the {\kf38}sides. {\kf84}Oh,
+Dialogue: 0,0:00:15.26,0:00:17.06,Highlight,,0,0,0,,{\kf50}man! {\kf14}And {\kf12}we
+Dialogue: 0,0:00:17.06,0:00:17.74,Highlight,,0,0,0,,{\kf14}have {\kf14}a {\kf40}simulation
+Dialogue: 0,0:00:17.74,0:00:18.80,Highlight,,0,0,0,,{\kf54}of {\kf16}the {\kf36}real-time
+Dialogue: 0,0:00:18.80,0:00:19.48,Highlight,,0,0,0,,{\kf36}editing. {\kf18}It's {\kf10}not
+Dialogue: 0,0:00:19.48,0:00:20.20,Highlight,,0,0,0,,{\kf58}perfect, {\kf14}right?
+Dialogue: 0,0:00:20.62,0:00:21.16,Highlight,,0,0,0,,{\kf24}It's {\kf10}just {\kf20}a
+Dialogue: 0,0:00:21.16,0:00:22.46,Highlight,,0,0,0,,{\kf30}preview. {\kf16}And {\kf16}then
+Dialogue: 0,0:00:22.46,0:00:23.10,Highlight,,0,0,0,,{\kf28}when {\kf10}I {\kf26}click
+Dialogue: 0,0:00:23.10,0:00:24.58,Highlight,,0,0,0,,{\kf34}Apply, {\kf88}we {\kf26}send
+Dialogue: 0,0:00:24.58,0:00:25.02,Highlight,,0,0,0,,{\kf16}that {\kf28}information
+Dialogue: 0,0:00:25.02,0:00:25.84,Highlight,,0,0,0,,{\kf44}again {\kf26}to {\kf12}the
+Dialogue: 0,0:00:25.84,0:00:26.90,Highlight,,0,0,0,,{\kf16}image {\kf94}models. {\kf12}and
+Dialogue: 0,0:00:26.90,0:00:27.60,Highlight,,0,0,0,,{\kf12}the {\kf32}result {\kf26}is
+Dialogue: 0,0:00:27.60,0:00:28.33,Highlight,,0,0,0,,{\kf26}pixel {\kf48}perfect.

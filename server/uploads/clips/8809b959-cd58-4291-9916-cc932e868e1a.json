@@ -1,0 +1,76 @@
+{
+  "videoId": "8809b959-cd58-4291-9916-cc932e868e1a",
+  "createdAt": "2026-12-15T17:27:25.921Z",
+  "clips": [
+    {
+      "title": "Dynamic UI Demo: No Text Prompt Needed",
+      "startTime": 27,
+      "endTime": 60.76,
+      "duration": 33.76,
+      "hook": "which is our experiment for Dynamic UI on canvas without text prompt",
+      "description": "Demonstrates how the system detects objects and offers property suggestions, allowing users to drag control points instead of typing prompts.",
+      "reason": "Engages viewers with the promise of a prompt‑free workflow, a key innovation.",
+      "score": 9,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Creating a Diamond Shape in Seconds",
+      "startTime": 68.16,
+      "endTime": 107.38,
+      "duration": 39.22,
+      "hook": "Let's say I want to do something like a diamond shape",
+      "description": "Shows how to shape an object into a diamond and apply it, highlighting the ease of creating complex shapes.",
+      "reason": "Visual transformation grabs attention and showcases tangible results.",
+      "score": 8,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Transforming Furniture on the Fly",
+      "startTime": 117.82,
+      "endTime": 145,
+      "duration": 27.180000000000007,
+      "hook": "So if I open this photo, the image analysis for this couch will be different",
+      "description": "Walks through adjusting a couch's length and previewing the change before finalizing, illustrating product design flexibility.",
+      "reason": "Relatable product design scenario that appeals to designers and creators.",
+      "score": 8,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Multi-Object Editing: Beer & Burger",
+      "startTime": 263.3,
+      "endTime": 285.12,
+      "duration": 21.819999999999993,
+      "hook": "by performing multiple changes at the same time",
+      "description": "Combines several edits—beer volume, burger size—showing simultaneous multi-object manipulation.",
+      "reason": "Demonstrates power of editing multiple objects, a compelling feature.",
+      "score": 9,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Deep Customization: Foam, Cheese, Smiles",
+      "startTime": 313.56,
+      "endTime": 346.38,
+      "duration": 32.81999999999999,
+      "hook": "I can go to the beer again and say, now I want the foam of the beer to be more foam",
+      "description": "Layers multiple edits—beer foam, burger cheese, expression—demonstrating depth of control and creative possibilities.",
+      "reason": "Highlights advanced customization, appealing to creative professionals.",
+      "score": 9,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Highlight,Arial,48,&H0000D7FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,1,3,2,2,140,140,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.40,Highlight,,0,0,0,,{\kf12}And {\kf14}you {\kf14}know
+Dialogue: 0,0:00:00.40,0:00:01.15,Highlight,,0,0,0,,{\kf36}it {\kf30}will {\kf10}be
+Dialogue: 0,0:00:01.15,0:00:01.70,Highlight,,0,0,0,,{\kf24}hard {\kf18}to {\kf12}do
+Dialogue: 0,0:00:01.70,0:00:02.56,Highlight,,0,0,0,,{\kf30}this {\kf36}with {\kf20}this
+Dialogue: 0,0:00:02.56,0:00:03.38,Highlight,,0,0,0,,{\kf24}level {\kf18}of {\kf40}detail
+Dialogue: 0,0:00:03.38,0:00:05.07,Highlight,,0,0,0,,{\kf78}with {\kf34}text {\kf58}prompt.
+Dialogue: 0,0:00:04.98,0:00:05.93,Highlight,,0,0,0,,{\kf64}So {\kf20}when {\kf12}I
+Dialogue: 0,0:00:05.93,0:00:07.12,Highlight,,0,0,0,,{\kf18}click {\kf56}apply, {\kf44}we
+Dialogue: 0,0:00:07.12,0:00:07.88,Highlight,,0,0,0,,{\kf36}send {\kf24}all {\kf16}that
+Dialogue: 0,0:00:07.88,0:00:08.74,Highlight,,0,0,0,,{\kf44}information {\kf30}to {\kf12}the
+Dialogue: 0,0:00:08.74,0:00:10.56,Highlight,,0,0,0,,{\kf34}image {\kf80}models. {\kf4}And
+Dialogue: 0,0:00:10.56,0:00:11.14,Highlight,,0,0,0,,{\kf12}you {\kf30}know, {\kf16}image
+Dialogue: 0,0:00:11.14,0:00:11.88,Highlight,,0,0,0,,{\kf32}generation {\kf28}takes {\kf14}a
+Dialogue: 0,0:00:11.88,0:00:12.88,Highlight,,0,0,0,,{\kf16}little {\kf40}while, {\kf44}so
+Dialogue: 0,0:00:12.88,0:00:13.54,Highlight,,0,0,0,,{\kf30}I {\kf20}will {\kf16}wait
+Dialogue: 0,0:00:13.54,0:00:14.10,Highlight,,0,0,0,,{\kf18}for {\kf18}this {\kf20}first
+Dialogue: 0,0:00:14.10,0:00:14.84,Highlight,,0,0,0,,{\kf64}one, {\kf28}then {\kf10}but
+Dialogue: 0,0:00:14.96,0:00:15.78,Highlight,,0,0,0,,{\kf34}later {\kf34}we {\kf14}will
+Dialogue: 0,0:00:15.78,0:00:16.64,Highlight,,0,0,0,,{\kf32}fast {\kf24}forward {\kf30}just
+Dialogue: 0,0:00:16.64,0:00:17.34,Highlight,,0,0,0,,{\kf26}for {\kf18}the {\kf26}sake
+Dialogue: 0,0:00:17.34,0:00:18.78,Highlight,,0,0,0,,{\kf20}of {\kf74}time. {\kf64}And,
+Dialogue: 0,0:00:18.78,0:00:20.76,Highlight,,0,0,0,,{\kf106}oops, {\kf14}of {\kf78}course.
+Dialogue: 0,0:00:20.50,0:00:21.84,Highlight,,0,0,0,,{\kf60}So, {\kf14}my {\kf60}demo,
+Dialogue: 0,0:00:21.84,0:00:22.78,Highlight,,0,0,0,,{\kf36}guys. {\kf54}Yeah, {\kf10}the
+Dialogue: 0,0:00:22.78,0:00:23.32,Highlight,,0,0,0,,{\kf14}last {\kf18}one {\kf22}has
+Dialogue: 0,0:00:23.32,0:00:23.95,Highlight,,0,0,0,,{\kf14}to {\kf2}all {\kf6}right.
+Dialogue: 0,0:00:24.61,0:00:26.55,Highlight,,0,0,0,,{\kf60}So {\kf120}again, {\kf14}we
+Dialogue: 0,0:00:26.55,0:00:27.29,Highlight,,0,0,0,,{\kf42}go {\kf16}to {\kf16}the
+Dialogue: 0,0:00:27.29,0:00:28.29,Highlight,,0,0,0,,{\kf44}shape, {\kf44}and {\kf12}I
+Dialogue: 0,0:00:28.29,0:00:29.77,Highlight,,0,0,0,,{\kf16}do {\kf22}my {\kf110}diamond.
+Dialogue: 0,0:00:30.03,0:00:30.97,Highlight,,0,0,0,,{\kf24}Sorry {\kf18}about {\kf52}that.
+Dialogue: 0,0:00:31.23,0:00:33.17,Highlight,,0,0,0,,{\kf40}You're {\kf2}okay. {\kf72}Here,
+Dialogue: 0,0:00:33.17,0:00:33.95,Highlight,,0,0,0,,{\kf18}and {\kf14}we {\kf46}apply.
+Dialogue: 0,0:00:35.01,0:00:35.91,Highlight,,0,0,0,,{\kf30}And {\kf38}now {\kf22}I
+Dialogue: 0,0:00:35.91,0:00:36.29,Highlight,,0,0,0,,{\kf14}think {\kf10}I {\kf14}need
+Dialogue: 0,0:00:36.29,0:00:37.15,Highlight,,0,0,0,,{\kf12}to {\kf24}fast {\kf50}forward,
+Dialogue: 0,0:00:37.15,0:00:38.49,Highlight,,0,0,0,,{\kf28}right? {\kf66}Yeah, {\kf26}there
+Dialogue: 0,0:00:38.49,0:00:39.13,Highlight,,0,0,0,,{\kf14}it {\kf50}is.

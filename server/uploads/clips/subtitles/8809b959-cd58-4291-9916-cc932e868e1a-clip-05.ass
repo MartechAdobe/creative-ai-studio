@@ -1,0 +1,49 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Highlight,Arial,48,&H0000D7FF,&H00FFFFFF,&H00000000,&H80000000,-1,0,1,3,2,2,140,140,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.29,0:00:00.97,Highlight,,0,0,0,,{\kf18}But {\kf50}Projects
+Dialogue: 0,0:00:00.97,0:00:02.89,Highlight,,0,0,0,,{\kf46}hands-on {\kf130}can {\kf16}go
+Dialogue: 0,0:00:02.89,0:00:04.01,Highlight,,0,0,0,,{\kf42}deeper, {\kf16}right? {\kf18}So
+Dialogue: 0,0:00:04.01,0:00:04.45,Highlight,,0,0,0,,{\kf20}let's {\kf10}see {\kf14}if
+Dialogue: 0,0:00:04.45,0:00:04.91,Highlight,,0,0,0,,{\kf8}we {\kf10}can {\kf28}help
+Dialogue: 0,0:00:04.91,0:00:05.33,Highlight,,0,0,0,,{\kf18}him {\kf16}a {\kf8}little
+Dialogue: 0,0:00:05.33,0:00:06.21,Highlight,,0,0,0,,{\kf28}more. {\kf10}I {\kf12}can
+Dialogue: 0,0:00:06.21,0:00:06.61,Highlight,,0,0,0,,{\kf12}go {\kf16}to {\kf12}the
+Dialogue: 0,0:00:06.61,0:00:07.73,Highlight,,0,0,0,,{\kf12}beer {\kf46}again {\kf54}and
+Dialogue: 0,0:00:07.73,0:00:08.45,Highlight,,0,0,0,,{\kf30}say, {\kf10}now {\kf32}I
+Dialogue: 0,0:00:08.45,0:00:09.19,Highlight,,0,0,0,,{\kf18}want {\kf20}the {\kf36}foam
+Dialogue: 0,0:00:09.19,0:00:10.29,Highlight,,0,0,0,,{\kf74}of {\kf14}the {\kf22}beer
+Dialogue: 0,0:00:10.29,0:00:11.39,Highlight,,0,0,0,,{\kf18}to {\kf18}be {\kf74}more
+Dialogue: 0,0:00:11.39,0:00:12.73,Highlight,,0,0,0,,{\kf48}foam. {\kf2}I {\kf14}can
+Dialogue: 0,0:00:12.73,0:00:13.11,Highlight,,0,0,0,,{\kf12}go {\kf14}to {\kf12}the
+Dialogue: 0,0:00:13.11,0:00:14.45,Highlight,,0,0,0,,{\kf34}burger {\kf32}and {\kf68}find
+Dialogue: 0,0:00:14.45,0:00:15.71,Highlight,,0,0,0,,{\kf46}where {\kf26}the {\kf54}cheese
+Dialogue: 0,0:00:15.71,0:00:16.61,Highlight,,0,0,0,,{\kf60}is {\kf22}on {\kf8}the
+Dialogue: 0,0:00:16.61,0:00:17.21,Highlight,,0,0,0,,{\kf24}burger {\kf22}and {\kf14}then
+Dialogue: 0,0:00:17.21,0:00:17.81,Highlight,,0,0,0,,{\kf34}smear {\kf26}something
+Dialogue: 0,0:00:17.81,0:00:19.09,Highlight,,0,0,0,,{\kf32}around {\kf106}And {\kf20}then
+Dialogue: 0,0:00:19.09,0:00:19.93,Highlight,,0,0,0,,{\kf42}after {\kf20}all {\kf22}that
+Dialogue: 0,0:00:19.93,0:00:21.33,Highlight,,0,0,0,,{\kf36}he'll {\kf60}probably {\kf44}be
+Dialogue: 0,0:00:21.33,0:00:22.43,Highlight,,0,0,0,,{\kf34}happy {\kf24}so {\kf52}I
+Dialogue: 0,0:00:22.43,0:00:22.87,Highlight,,0,0,0,,{\kf12}can {\kf16}go {\kf16}to
+Dialogue: 0,0:00:22.81,0:00:23.31,Highlight,,0,0,0,,{\kf120}And {\kf44}expression
+Dialogue: 0,0:00:24.01,0:00:24.81,Highlight,,0,0,0,,{\kf22}again {\kf28}we {\kf30}create
+Dialogue: 0,0:00:24.81,0:00:26.17,Highlight,,0,0,0,,{\kf36}control {\kf40}points {\kf60}and
+Dialogue: 0,0:00:26.17,0:00:26.57,Highlight,,0,0,0,,{\kf12}then {\kf14}I {\kf14}can
+Dialogue: 0,0:00:26.57,0:00:27.23,Highlight,,0,0,0,,{\kf16}just {\kf28}move {\kf22}up
+Dialogue: 0,0:00:27.23,0:00:27.87,Highlight,,0,0,0,,{\kf24}to {\kf22}show {\kf18}that
+Dialogue: 0,0:00:27.87,0:00:28.73,Highlight,,0,0,0,,{\kf30}he'll {\kf12}be {\kf44}smiling
+Dialogue: 0,0:00:28.73,0:00:30.15,Highlight,,0,0,0,,{\kf86}and {\kf12}then {\kf44}apply
+Dialogue: 0,0:00:31.15,0:00:32.07,Highlight,,0,0,0,,{\kf44}And {\kf28}after {\kf20}a
+Dialogue: 0,0:00:32.07,0:00:32.81,Highlight,,0,0,0,,{\kf20}little {\kf34}while {\kf50}Foam!
+Dialogue: 0,0:00:32.61,0:00:32.81,Highlight,,0,0,0,,{\kf20}there

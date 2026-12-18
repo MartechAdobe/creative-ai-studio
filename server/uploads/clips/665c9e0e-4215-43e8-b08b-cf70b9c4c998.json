@@ -1,0 +1,90 @@
+{
+  "videoId": "665c9e0e-4215-43e8-b08b-cf70b9c4c998",
+  "createdAt": "2026-12-15T11:12:40.252Z",
+  "clips": [
+    {
+      "title": "How It Works: Dynamic UI Demo",
+      "startTime": 32.92,
+      "endTime": 60.76,
+      "duration": 27.84,
+      "hook": "So how does this work?",
+      "description": "A quick walkthrough of the image analysis pipeline that detects objects and suggests dynamic UI properties, all without typing a single prompt.",
+      "reason": "Shows the core tech in action, giving viewers a clear, visual explanation of the system’s foundation.",
+      "score": 9,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "From Click to Creation",
+      "startTime": 60.76,
+      "endTime": 83,
+      "duration": 22.24,
+      "hook": "So when I click apply, we send all that information to the image models.",
+      "description": "Demonstrates the moment the UI sends data to the image model and the waiting period before the new image is generated.",
+      "reason": "Highlights the real-time feel of the tool and the tangible impact of user input on the final image.",
+      "score": 8,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Couch to Chair Transformation",
+      "startTime": 117.819,
+      "endTime": 139.599,
+      "duration": 21.78,
+      "hook": "So if I open this photo, the image analysis for this couch will be different.",
+      "description": "Shows how the system adapts property suggestions for different objects, letting users tweak couch length and see instant previews.",
+      "reason": "Illustrates object-specific customization, making the tech feel intuitive and powerful for designers.",
+      "score": 8,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Puppet‑Warp Body Posing",
+      "startTime": 169.039,
+      "endTime": 198.878,
+      "duration": 29.839,
+      "hook": "I can go to the person, select Arms Position, and then we create control points.",
+      "description": "Explores the light‑weight puppet‑warp feature that lets users adjust body poses with control points, previewing changes before final generation.",
+      "reason": "Shows a playful, creative use case that resonates with artists and hobbyists alike.",
+      "score": 9,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Muscle Customization on Demand",
+      "startTime": 206.878,
+      "endTime": 240.138,
+      "duration": 33.26,
+      "hook": "I want more muscles on my pictures.",
+      "description": "Demonstrates how users can fine‑tune specific body parts—like biceps size—by selecting properties and applying them to the image model.",
+      "reason": "Highlights the tool’s flexibility for detailed, personalized edits, appealing to fitness and modeling communities.",
+      "score": 8,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    },
+    {
+      "title": "Multi‑Change Mastery",
+      "startTime": 263.298,
+      "endTime": 307.498,
+      "duration": 44.2,
+      "hook": "by performing multiple changes at the same time.",
+      "description": "Shows a complex edit: adjusting beer volume, burger size, head orientation, and expression all in one go, then applying the changes for a final, pixel‑perfect image.",
+      "reason": "Demonstrates the platform’s advanced capabilities and the power of simultaneous edits, wow‑factor for tech enthusiasts.",
+      "score": 9,
+      "platforms": [
+        "Instagram Reels",
+        "YouTube Shorts"
+      ]
+    }
+  ]
+}
